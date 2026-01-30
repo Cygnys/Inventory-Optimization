@@ -1,0 +1,201 @@
+Transaction_ID,restaurant_name,Vegetable_name,price,total_quantity,Festival,total_cost
+1,Royal Tandoor,Peas (Matar),21.08,19,Baisakhi,400.52
+2,Tandoori Flames,Snake Gourd (Chura),24.12,14,Pongal,337.68
+3,Saffron Kitchen,Bitter Gourd (Karela),28.88,25,Holi,722.0
+4,Biryani House,Bottle Gourd (Lauki),30.0,25,Baisakhi,750.0
+5,Royal Tandoor,Tindora (Tinday),27.87,28,Baisakhi,780.36
+6,Spice Route,Okra (Bhindi),24.84,22,Navratri,546.48
+7,Saffron Kitchen,Tindora (Tinday),22.51,13,Holi,292.63
+8,Royal Tandoor,Amaranth Leaves (Chaulai),22.29,10,Makar Sankranti,222.9
+9,Spice Route,Kohlrabi (Gogri),21.75,21,Onam,456.75
+10,Saffron Kitchen,Pumpkin (Kaddu),27.25,22,Diwali,599.5
+11,Mughal Darbar,Coriander Leaves (Dhaniya),29.8,23,Baisakhi,685.4
+12,Annapurna Bhavan,Ridge Gourd (Turai),20.99,28,Baisakhi,587.72
+13,Tandoori Flames,Mint Leaves (Pudina),25.05,11,Baisakhi,275.55
+14,Tandoori Flames,Potato (Aloo),22.86,10,Diwali,228.6
+15,Saffron Kitchen,Fenugreek Leaves (Methi),20.26,15,Makar Sankranti,303.9
+16,Annapurna Bhavan,Carrot (Gajar),22.18,16,Baisakhi,354.88
+17,Mughal Darbar,Brinjal (Baingan),23.16,18,Diwali,416.88
+18,Tandoori Flames,Sweet Potato (Shakarkandi),26.47,29,Onam,767.63
+19,Annapurna Bhavan,Coriander Leaves (Dhaniya),29.83,19,Baisakhi,566.77
+20,Spice Route,Okra (Bhindi),22.35,16,Diwali,357.6
+21,Annapurna Bhavan,Okra (Bhindi),23.92,10,Holi,239.2
+22,Namak Mandi,Ridge Gourd (Turai),26.69,12,Diwali,320.28
+23,Namak Mandi,Colocasia (Arbi),22.36,13,Diwali,290.68
+24,Biryani House,Okra (Bhindi),29.9,26,Makar Sankranti,777.4
+25,Annapurna Bhavan,Okra (Bhindi),27.02,22,Holi,594.44
+26,Namak Mandi,Coriander Leaves (Dhaniya),25.43,10,Baisakhi,254.3
+27,Annapurna Bhavan,Tindora (Tinday),27.14,12,Onam,325.68
+28,Tandoori Flames,Kohlrabi (Gogri),21.18,19,Baisakhi,402.42
+29,Curry Junction,Amaranth Leaves (Chaulai),27.32,19,Pongal,519.08
+30,Masala Garden,Bottle Gourd (Lauki),27.06,18,Makar Sankranti,487.08
+31,Mughal Darbar,Cabbage (Patta Gobi),22.68,21,Baisakhi,476.28
+32,Masala Garden,Green Beans (French Beans),20.79,26,Baisakhi,540.54
+33,Namak Mandi,Ash Gourd (Petha),23.47,29,Holi,680.63
+34,Spice Route,Fenugreek Leaves (Methi),23.02,28,Onam,644.56
+35,Masala Garden,Fenugreek Leaves (Methi),26.74,19,Onam,508.06
+36,Saffron Kitchen,Bottle Gourd (Lauki),28.74,22,Baisakhi,632.28
+37,Spice Route,Fenugreek Leaves (Methi),28.7,16,Pongal,459.2
+38,Curry Junction,Ash Gourd (Petha),20.78,11,Makar Sankranti,228.58
+39,Annapurna Bhavan,Mint Leaves (Pudina),20.23,10,Baisakhi,202.3
+40,Saffron Kitchen,Sweet Potato (Shakarkandi),26.69,23,Onam,613.87
+41,Mughal Darbar,Green Beans (French Beans),28.27,25,Onam,706.75
+42,Namak Mandi,Mint Leaves (Pudina),25.53,26,Holi,663.78
+43,Saffron Kitchen,Bitter Gourd (Karela),23.04,30,Makar Sankranti,691.2
+44,Royal Tandoor,Coriander Leaves (Dhaniya),27.11,13,Holi,352.43
+45,Namak Mandi,Spinach (Palak),29.99,15,Onam,449.85
+46,Curry Junction,Drumstick (Sahjan),23.97,20,Makar Sankranti,479.4
+47,Mughal Darbar,Ridge Gourd (Turai),23.42,22,Baisakhi,515.24
+48,Namak Mandi,Bitter Gourd (Karela),27.03,18,Pongal,486.54
+49,Mughal Darbar,Brinjal (Baingan),24.55,26,Baisakhi,638.3
+50,Tandoori Flames,Tindora (Tinday),26.12,18,Makar Sankranti,470.16
+51,Curry Junction,Kohlrabi (Gogri),21.13,24,Baisakhi,507.12
+52,Annapurna Bhavan,Brinjal (Baingan),20.75,12,Navratri,249.0
+53,Royal Tandoor,Cabbage (Patta Gobi),29.2,14,Onam,408.8
+54,Mughal Darbar,Spinach (Palak),26.0,13,Makar Sankranti,338.0
+55,Spice Route,Fenugreek Leaves (Methi),28.39,10,Pongal,283.9
+56,Annapurna Bhavan,Peas (Matar),27.96,17,Pongal,475.32
+57,Annapurna Bhavan,Cabbage (Patta Gobi),24.38,14,Onam,341.32
+58,Annapurna Bhavan,Colocasia (Arbi),26.04,17,Baisakhi,442.68
+59,Spice Route,Radish (Muli),25.1,25,Makar Sankranti,627.5
+60,Biryani House,Snake Gourd (Chura),26.2,30,Holi,786.0
+61,Saffron Kitchen,Radish (Muli),25.08,18,Makar Sankranti,451.44
+62,Namak Mandi,Drumstick (Sahjan),24.94,18,Pongal,448.92
+63,Tandoori Flames,Drumstick (Sahjan),25.42,15,Diwali,381.3
+64,Masala Garden,Mint Leaves (Pudina),28.87,30,Navratri,866.1
+65,Annapurna Bhavan,Cabbage (Patta Gobi),21.66,30,Diwali,649.8
+66,Saffron Kitchen,Cauliflower (Gobi),21.02,19,Diwali,399.38
+67,Curry Junction,Mint Leaves (Pudina),29.2,11,Pongal,321.2
+68,Biryani House,Peas (Matar),28.31,26,Diwali,736.06
+69,Saffron Kitchen,Green Beans (French Beans),22.44,22,Onam,493.68
+70,Annapurna Bhavan,Carrot (Gajar),22.73,18,Holi,409.14
+71,Mughal Darbar,Cauliflower (Gobi),29.97,20,Holi,599.4
+72,Royal Tandoor,Bitter Gourd (Karela),22.62,14,Pongal,316.68
+73,Spice Route,Fenugreek Leaves (Methi),26.88,27,Onam,725.76
+74,Royal Tandoor,Carrot (Gajar),26.62,28,Holi,745.36
+75,Biryani House,Curry Leaves (Kadi Patta),23.27,23,Navratri,535.21
+76,Biryani House,Brinjal (Baingan),29.95,10,Makar Sankranti,299.5
+77,Mughal Darbar,Green Beans (French Beans),24.73,10,Makar Sankranti,247.3
+78,Annapurna Bhavan,Tomato (Tamatar),28.0,15,Makar Sankranti,420.0
+79,Mughal Darbar,Snake Gourd (Chura),29.93,16,Makar Sankranti,478.88
+80,Spice Route,Green Beans (French Beans),24.81,15,Diwali,372.15
+81,Curry Junction,Spinach (Palak),23.29,13,Pongal,302.77
+82,Annapurna Bhavan,Curry Leaves (Kadi Patta),20.68,12,Makar Sankranti,248.16
+83,Royal Tandoor,Cauliflower (Gobi),26.18,17,Makar Sankranti,445.06
+84,Saffron Kitchen,Okra (Bhindi),25.35,23,Makar Sankranti,583.05
+85,Spice Route,Ridge Gourd (Turai),21.78,10,Makar Sankranti,217.8
+86,Royal Tandoor,Ridge Gourd (Turai),24.47,28,Pongal,685.16
+87,Saffron Kitchen,Pumpkin (Kaddu),25.12,25,Pongal,628.0
+88,Saffron Kitchen,Bitter Gourd (Karela),29.61,20,Baisakhi,592.2
+89,Curry Junction,Cauliflower (Gobi),29.04,15,Diwali,435.6
+90,Royal Tandoor,Pumpkin (Kaddu),23.36,16,Holi,373.76
+91,Mughal Darbar,Brinjal (Baingan),26.57,29,Pongal,770.53
+92,Annapurna Bhavan,Bitter Gourd (Karela),28.27,29,Holi,819.83
+93,Royal Tandoor,Sweet Potato (Shakarkandi),25.51,22,Baisakhi,561.22
+94,Spice Route,Colocasia (Arbi),27.6,20,Pongal,552.0
+95,Curry Junction,Pumpkin (Kaddu),29.17,28,Diwali,816.76
+96,Biryani House,Onion (Pyaaz),27.63,21,Onam,580.23
+97,Masala Garden,Spinach (Palak),21.48,23,Pongal,494.04
+98,Masala Garden,Sweet Potato (Shakarkandi),24.81,15,Makar Sankranti,372.15
+99,Masala Garden,Onion (Pyaaz),20.89,30,Baisakhi,626.7
+100,Tandoori Flames,Ash Gourd (Petha),20.58,16,Navratri,329.28
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,

@@ -1,0 +1,1001 @@
+Transaction_ID,Restaurant_Name,Vegetable_Name,Price_Per_KG,Total_Quantity,Season,Purchase_Date,Month_Name,Year,Total_Cost
+1bd75e76-e9de-44bd-b02f-3382eff4d80a,"Hancock, Weaver and Ross",Mint Leaves (Pudina),29.31,17,Winter,2023-01-27,January,2023,498.27
+28af84ce-8087-4f60-9212-de00aebc1f8f,"Hernandez, Myers and Baker",Onion,24.78,24,Year-Round,2024-03-17,March,2024,594.72
+b6d49350-fb2b-43c7-b3c2-de03577cc826,"Hines, Woods and Graham",Spinach (Palak),11.41,18,Winter,2022-12-22,December,2022,205.38
+0d60c751-f11e-4d4e-b2f2-437dac12b7a9,Jones Group,Coriander Leaves (Dhaniya),17.98,20,Winter/Spring,2024-09-28,September,2024,359.6
+6627b687-3107-4726-bd88-baa26cd0de07,Gilbert-Holland,Pumpkin (Kaddu),20.68,24,Autumn/Winter,2023-05-01,May,2023,496.32
+232949e0-c25b-4f46-9e2c-0e2b5b7561c0,"Gutierrez, Webb and Carson",Cauliflower,33.8,15,Winter,2021-12-30,December,2021,507.0
+dee57e2c-aa03-4747-8d40-04d87cbd1f94,Stewart PLC,Cabbage,24.27,31,Winter,2022-11-16,November,2022,752.37
+5da8f638-211b-4b3e-b8d4-49361b714741,"Smith, Ryan and Rosario",Cauliflower,42.43,28,Winter,2022-10-02,October,2022,1188.04
+789eba67-fbe4-454e-ab83-1be9884ba6af,Jones Inc,Tomato,50.0,31,Summer,2020-12-18,December,2020,1550.0
+8bd15cf8-895c-42dc-9c8c-3608022caaf2,Cooper Ltd,Cabbage,23.38,30,Winter,2021-10-16,October,2021,701.4
+85f294d8-9bf5-43a6-9ac4-df8d81cb9fef,"Hughes, Lopez and Small",Cabbage,22.52,22,Winter,2024-01-13,January,2024,495.44
+b9e81ee2-5e07-4d2f-bd11-dfb484b342f7,"Walker, Howard and Strickland",Cauliflower,36.35,41,Winter,2021-08-08,August,2021,1490.35
+0deb07c4-d046-4729-b119-dc56f469a786,"Barnes, Crawford and Meyer",Carrot,33.76,15,Winter,2023-05-28,May,2023,506.4
+4590273b-e0b8-4c27-ad2f-3337dfad351c,Adams LLC,Onion,30.3,13,Year-Round,2020-07-03,July,2020,393.9
+38e7627d-670d-49e7-95af-aecc5cc47f33,Mccarthy and Sons,Onion,32.52,11,Year-Round,2020-05-16,May,2020,357.72
+11a244b6-b01f-4e8e-a0ae-288063b0c1b9,Lewis-Moran,Spinach (Palak),12.31,15,Winter,2025-02-13,February,2025,184.65
+b5fff959-9626-4fc1-9ec4-fa6ed56e2b71,Parker-Moore,Carrot,34.53,24,Winter,2022-06-21,June,2022,828.72
+54a54d31-b821-45a9-a53d-51615669765d,Singh-Ford,Cabbage,22.48,14,Winter,2023-08-06,August,2023,314.72
+8c1745ee-c064-40d0-ae4b-e7029752faa5,Shah-James,Tomato,47.28,27,Summer,2022-05-15,May,2022,1276.56
+73a5f3ba-0356-4f32-b6b8-506d61e69c9c,Wong-Lynch,Cabbage,16.57,15,Winter,2023-05-20,May,2023,248.55
+0a05f486-5e71-4065-b56b-d64f5c1d070c,Adams-Braun,Cabbage,22.26,31,Winter,2023-03-21,March,2023,690.06
+187cf8fa-4347-49da-9c3e-057280213533,Strickland-Becker,Coriander Leaves (Dhaniya),18.78,14,Winter/Spring,2021-12-23,December,2021,262.92
+91a4684a-ac00-490d-aa1a-05135776590a,Morgan-Stewart,Cabbage,17.75,15,Winter,2022-04-16,April,2022,266.25
+c51f0cb9-73b7-41f8-99a5-fd0879fa3144,Kelley-Rose,Cabbage,20.16,28,Winter,2024-09-21,September,2024,564.48
+6acd7661-d399-47a9-87c6-7910a12fba90,Pratt LLC,Mint Leaves (Pudina),24.72,40,Winter,2021-07-01,July,2021,988.8
+2ede7635-9a7b-4813-b14c-d1aaadc82609,Phillips LLC,Cauliflower,37.65,50,Winter,2021-02-09,February,2021,1882.5
+ad3d2efd-87b3-44e0-ac97-abf31a221376,Peterson-Eaton,Potato,27.99,49,Year-Round,2021-06-23,June,2021,1371.51
+980ea3ef-eb88-47d6-a04b-e3ad2b1cff08,Mcconnell-Simon,Potato,23.59,13,Year-Round,2021-07-02,July,2021,306.67
+60f64e9a-b621-4b87-b2a9-fd18f947b98c,Fox-Parker,Pumpkin (Kaddu),27.38,37,Autumn/Winter,2020-09-13,September,2020,1013.06
+96346baa-a4a1-4859-81e9-0923efcfed13,Zamora-Hernandez,Pumpkin (Kaddu),25.89,30,Autumn/Winter,2023-05-14,May,2023,776.7
+e30279c2-12e0-4c38-a0b5-2aa51ba9d21e,"Miller, Watkins and Saunders",Tomato,49.44,10,Summer,2020-08-19,August,2020,494.4
+38cd8742-784c-4916-b3d3-6b5adf33c667,Hill and Sons,Pumpkin (Kaddu),22.28,41,Autumn/Winter,2020-06-05,June,2020,913.48
+46de151c-c4e0-4869-ac56-e4c376f2a238,"Smith, Bennett and Wu",Cauliflower,35.8,10,Winter,2021-02-24,February,2021,358.0
+3a9f0a04-93cc-401c-ae3f-c9b5b04be1b6,Robinson and Sons,Coriander Leaves (Dhaniya),22.64,10,Winter/Spring,2024-08-10,August,2024,226.4
+14825ff6-5a49-4faa-88e1-d6c3db68bf3f,"Osborn, Ramos and Smith",Cabbage,22.0,10,Winter,2021-06-13,June,2021,220.0
+f1a70fe2-9558-4157-bfff-085f058a3418,Burns-Gonzalez,Coriander Leaves (Dhaniya),23.39,28,Winter/Spring,2020-01-14,January,2020,654.92
+bcee5977-5a76-4008-8059-1489352d224e,"Robinson, Fitzgerald and Snyder",Mint Leaves (Pudina),21.23,47,Winter,2021-08-12,August,2021,997.81
+e2d7e0f1-725b-4b2c-a311-a1e3bd78b899,Davis Inc,Coriander Leaves (Dhaniya),16.14,31,Winter/Spring,2024-08-04,August,2024,500.34
+b54d45e3-294f-4ca7-8b78-01f0eaac0eec,Peters-Cook,Potato,24.03,36,Year-Round,2021-08-05,August,2021,865.08
+86e3a6f6-3439-4551-8022-05a97d1419fe,"Williams, Moore and Flores",Onion,31.45,24,Year-Round,2021-03-05,March,2021,754.8
+950280dd-ac7c-49e2-a2af-90e22f557361,"Gardner, Morris and Edwards",Carrot,37.46,27,Winter,2024-07-14,July,2024,1011.42
+0f7b9c4d-2d4a-4c03-9a65-7bcaa7cf4e2c,Jordan Inc,Mint Leaves (Pudina),20.71,32,Winter,2021-02-09,February,2021,662.72
+a4bbe691-d38b-49e3-ba72-37429f375760,"Gonzales, Blanchard and Copeland",Coriander Leaves (Dhaniya),15.49,46,Winter/Spring,2023-07-06,July,2023,712.54
+9809b731-d53a-4e3f-a0c9-c919e5fb0c2b,Cruz and Sons,Onion,23.34,19,Year-Round,2020-08-27,August,2020,443.46
+ea219fb9-eaac-483b-8590-b8dd18089ad2,"Molina, Dean and Johnson",Mint Leaves (Pudina),21.16,42,Winter,2023-08-28,August,2023,888.72
+81232be9-7d39-4ba2-a568-3ae5d26dea7b,Maldonado-Lewis,Pumpkin (Kaddu),29.31,34,Autumn/Winter,2022-04-09,April,2022,996.54
+d771da61-3010-46e1-a305-99f0b6286f36,Arellano-Griffith,Pumpkin (Kaddu),23.15,39,Autumn/Winter,2023-08-13,August,2023,902.85
+cc97b2ba-e2dd-4a4a-adcc-6676d199abf8,"Cook, Vang and Wilson",Coriander Leaves (Dhaniya),22.33,17,Winter/Spring,2020-09-21,September,2020,379.61
+57f98b62-38eb-47e0-854f-ccfa4cdca450,"Jacobs, Leonard and Porter",Carrot,29.49,44,Winter,2023-10-16,October,2023,1297.56
+d4c0da44-2c1b-48d6-9d25-b14f9b74f11c,"Terrell, Williams and Torres",Carrot,34.4,26,Winter,2024-06-16,June,2024,894.4
+e6b4b2a0-886e-4a2e-8215-64fe9ec36219,Davis-Carr,Onion,22.64,39,Year-Round,2022-12-11,December,2022,882.96
+90010636-78c2-43b7-8de4-b6a10a70572d,Salinas-Carr,Spinach (Palak),13.3,47,Winter,2025-03-22,March,2025,625.1
+1b883b56-6830-4944-80a5-d0486789c766,Allen-Gutierrez,Cabbage,15.69,22,Winter,2021-12-01,December,2021,345.18
+bee4bf0e-c7db-4492-acba-888ab61c0bbf,Atkinson-Anderson,Cauliflower,44.63,13,Winter,2020-03-07,March,2020,580.19
+e4763cb3-8d99-444a-86f6-4ec4fac48c99,Harris Group,Potato,36.89,37,Year-Round,2022-02-17,February,2022,1364.93
+16ffaddd-6922-410a-a68f-8b1389b2a13d,Miles-Garcia,Cabbage,17.82,28,Winter,2020-11-10,November,2020,498.96
+1a9c0c58-482b-4fe6-82ee-c003d4994ac8,"Moore, Shelton and Trevino",Onion,26.59,29,Year-Round,2022-10-09,October,2022,771.11
+708b68e7-3aba-45f6-9d46-36172b46ad0e,Collins-Cowan,Carrot,32.93,45,Winter,2022-11-23,November,2022,1481.85
+0adc2325-41af-4cb3-a615-0aa0f3dc17a8,Cox-Larson,Potato,25.59,50,Year-Round,2024-04-28,April,2024,1279.5
+d96d4275-529d-4d63-b102-66fc0adf35dd,Kerr Inc,Pumpkin (Kaddu),20.44,28,Autumn/Winter,2024-12-29,December,2024,572.32
+97212d9a-9c8a-4a96-a13a-f0aaa72920b8,Young-Collins,Mint Leaves (Pudina),23.46,47,Winter,2022-10-02,October,2022,1102.62
+15b7f70a-73db-4297-b314-d81ff21990a8,"Graham, Stafford and Patrick",Cabbage,23.54,13,Winter,2022-10-08,October,2022,306.02
+70f65694-4acb-4d35-876e-ee77984bb99b,Powell LLC,Pumpkin (Kaddu),20.91,18,Autumn/Winter,2023-12-06,December,2023,376.38
+29706475-ffb0-4d37-a576-0b4cc4b29b4b,Marshall-Riley,Mint Leaves (Pudina),22.96,41,Winter,2021-09-18,September,2021,941.36
+4417c74f-2a2c-49b5-887c-a6b044ce992d,Alexander Inc,Onion,27.15,35,Year-Round,2020-08-26,August,2020,950.25
+7460c95e-ad14-4775-8430-e37cd6f4ef55,Davis-Reese,Onion,29.81,14,Year-Round,2021-07-25,July,2021,417.34
+1ae5d165-e38a-4985-bfa7-712105edcc18,"Cohen, Bowen and Dawson",Onion,26.72,49,Year-Round,2023-02-11,February,2023,1309.28
+2b08bd23-9f09-4b18-afe4-68d0b82c332f,"Lawson, Anderson and Garcia",Cabbage,21.37,21,Winter,2023-04-07,April,2023,448.77
+02dd818b-e1b6-4bea-87fd-32d7cb110b7a,Williams Group,Pumpkin (Kaddu),15.74,26,Autumn/Winter,2024-01-17,January,2024,409.24
+2962903c-608b-490e-a65e-99c73332adee,"Hawkins, Lawrence and Scott",Spinach (Palak),13.69,42,Winter,2021-05-13,May,2021,574.98
+0721fcf2-6b8f-410b-a8ee-6446f44f811c,Byrd and Sons,Mint Leaves (Pudina),26.35,30,Winter,2023-04-21,April,2023,790.5
+06811dcb-3f45-40af-83a0-4e2fb86ab321,Ford LLC,Carrot,42.47,39,Winter,2021-01-18,January,2021,1656.33
+210fa4e2-46d4-445b-8ca3-96fa286f912b,Ray-Watts,Coriander Leaves (Dhaniya),21.43,32,Winter/Spring,2023-03-26,March,2023,685.76
+8dc95ad0-a499-4ac9-a9de-6fa9f2fdbd5a,Monroe-Perry,Tomato,45.99,12,Summer,2022-01-02,January,2022,551.88
+a109c7b3-679c-4a5d-bea4-4b26b27997fc,Parrish Ltd,Cauliflower,33.44,28,Winter,2024-03-31,March,2024,936.32
+ef6436c9-5e62-4864-8cfe-64c37d0fb2ae,Kirby Ltd,Spinach (Palak),11.1,25,Winter,2024-11-04,November,2024,277.5
+940267e0-a431-4420-8282-8422eee7b51f,Dean-Anderson,Cauliflower,33.77,36,Winter,2022-02-15,February,2022,1215.72
+32775319-b9a6-453b-96fd-17e8f9c93ece,Wood LLC,Onion,28.34,36,Year-Round,2021-10-05,October,2021,1020.24
+f1106645-c007-432e-8ff7-0df234686654,"Woods, Frederick and Krause",Mint Leaves (Pudina),29.43,23,Winter,2020-03-24,March,2020,676.89
+699d4ace-5a0a-4265-bba4-b456db9c1a91,Richardson PLC,Onion,23.01,34,Year-Round,2023-02-01,February,2023,782.34
+1d4da75e-006f-4c4e-822f-34effa0cc169,Griffin-James,Onion,31.78,25,Year-Round,2022-11-07,November,2022,794.5
+956dbd36-b078-4b8b-8b06-7dbbfd15a265,Hanson-Collins,Mint Leaves (Pudina),27.93,20,Winter,2020-10-31,October,2020,558.6
+153f31ca-2c0d-4ac0-b337-e2af0d1971a2,Navarro PLC,Pumpkin (Kaddu),20.65,12,Autumn/Winter,2023-03-06,March,2023,247.8
+0315594d-732d-48d2-b8cb-aad1ca7689f0,Yang Ltd,Carrot,39.22,26,Winter,2020-04-08,April,2020,1019.72
+e26062af-d4b9-45cf-ae8f-cc36dcf07af6,Hernandez-Powell,Onion,30.77,17,Year-Round,2020-03-16,March,2020,523.09
+6d7837f3-815b-4bb6-93c9-48278e62a1a4,"Gibson, Daniel and Mccormick",Carrot,44.79,29,Winter,2024-04-29,April,2024,1298.91
+86388bda-a68a-4048-9e10-485d4d0aca0f,"Bennett, Meyer and Shepard",Pumpkin (Kaddu),29.11,46,Autumn/Winter,2024-06-08,June,2024,1339.06
+597f9875-01ea-4859-96c6-09de2d57a347,"Mendez, Sullivan and Moore",Tomato,48.47,37,Summer,2020-03-27,March,2020,1793.39
+19ff2fe2-4aeb-4a95-b5bf-756087f88e3e,"Case, Torres and Medina",Spinach (Palak),11.26,39,Winter,2021-05-13,May,2021,439.14
+ed5cfdab-6062-42cc-b385-b5038b03ddc2,Thomas-Dominguez,Spinach (Palak),13.78,36,Winter,2025-01-05,January,2025,496.08
+ffad1904-13e5-431e-90fb-54e38c9f9f8f,"Martin, Christensen and Pierce",Pumpkin (Kaddu),23.54,36,Autumn/Winter,2022-12-05,December,2022,847.44
+62337793-3f2e-4fed-9cf1-7bf41cc91c5b,"Robinson, French and Rogers",Onion,34.34,15,Year-Round,2021-07-07,July,2021,515.1
+973fe546-2589-4d73-b9d7-e7f24b2dd4df,"Nichols, Turner and Smith",Tomato,46.9,11,Summer,2024-03-27,March,2024,515.9
+a1bfffbe-6f11-4c21-8ba0-61e9daf55ca8,Hicks-Pratt,Mint Leaves (Pudina),23.41,50,Winter,2022-07-20,July,2022,1170.5
+0168a079-fe11-4b71-a6e7-59ade6ec9b76,Rodgers-Sullivan,Cabbage,24.52,38,Winter,2022-07-23,July,2022,931.76
+89971d08-ea3d-420e-8065-dc398d683a50,"Fowler, Smith and Murphy",Spinach (Palak),12.08,39,Winter,2023-03-10,March,2023,471.12
+57b52e7e-f0f0-407f-b3f7-0da21831404a,"Gamble, Simmons and Grant",Tomato,30.04,39,Summer,2020-04-27,April,2020,1171.56
+0f381845-08a8-4366-b1b0-6b27792f7e23,"Williams, Williams and Parrish",Carrot,40.44,11,Winter,2020-05-22,May,2020,444.84
+bf55e95e-2ec4-45f3-9aee-48604641439d,"Silva, Rogers and Mcguire",Cauliflower,30.92,26,Winter,2024-02-17,February,2024,803.92
+29cb8a91-6a1d-4ce6-91a1-7e6515a01c31,"Reed, White and Gonzalez",Tomato,31.28,28,Summer,2020-01-09,January,2020,875.84
+977b7d75-11a0-4d5a-949a-eeebf7ae85b3,Gentry and Sons,Cauliflower,47.3,32,Winter,2020-04-03,April,2020,1513.6
+ab2df5b3-b91a-4280-9f52-8f1fcce9dc0d,Kerr-Young,Spinach (Palak),10.03,38,Winter,2022-03-01,March,2022,381.14
+4551124d-5113-4c75-8490-65909d916c10,Coffey LLC,Coriander Leaves (Dhaniya),16.34,32,Winter/Spring,2023-11-07,November,2023,522.88
+36d8c040-4cdc-4cab-947c-45599865ebd7,"Watson, Hill and Jones",Cabbage,24.03,26,Winter,2022-08-09,August,2022,624.78
+261199f0-82cb-4293-95ca-bdf3410eb364,Wilson LLC,Spinach (Palak),13.95,40,Winter,2024-03-21,March,2024,558.0
+8f91cd85-d370-4a57-bbeb-bc49b03f399c,"Williams, Meadows and Lee",Spinach (Palak),13.29,43,Winter,2023-03-27,March,2023,571.47
+e48c8d8e-3daf-4d3e-afab-fb242ab355d2,Ford-Lin,Carrot,25.6,46,Winter,2024-05-15,May,2024,1177.6
+b9c7e5ea-daba-491b-859f-1ce0a1752b05,Jacobs Inc,Cauliflower,34.96,42,Winter,2021-10-01,October,2021,1468.32
+9511fdf3-3d25-4ebf-a818-7f55f4f73257,Fox Inc,Spinach (Palak),12.62,36,Winter,2023-05-22,May,2023,454.32
+56748995-d83e-41ad-b84d-b3385011175a,"Garcia, Shelton and Morrow",Potato,33.88,47,Year-Round,2022-10-05,October,2022,1592.36
+97687a6f-a23b-4f3c-a4dd-312c81540afc,Schneider-Diaz,Potato,24.15,38,Year-Round,2023-03-12,March,2023,917.7
+87d47b31-c9f5-4b84-ae1b-f8a9da72a673,"White, Moyer and Quinn",Mint Leaves (Pudina),20.51,36,Winter,2022-08-06,August,2022,738.36
+6855a182-c444-47c6-b57a-5ea1edd4c24f,"Bailey, Vang and Mcdonald",Pumpkin (Kaddu),26.62,17,Autumn/Winter,2024-04-13,April,2024,452.54
+63bbfdb8-926f-4003-bb7b-7e2e2e86adfe,Estes and Sons,Potato,25.22,35,Year-Round,2022-03-06,March,2022,882.7
+ee183ad8-54cb-484d-a138-98a742d8db38,"Hansen, Rivers and Lopez",Coriander Leaves (Dhaniya),22.87,27,Winter/Spring,2020-09-06,September,2020,617.49
+a1396e70-57d7-44fe-9655-6839c7b4f69d,Johnson-Townsend,Spinach (Palak),11.86,35,Winter,2024-08-28,August,2024,415.1
+a1e6b581-5afd-4627-8d43-8fbe586c126c,"Martin, Carter and Buckley",Carrot,29.95,28,Winter,2020-08-31,August,2020,838.6
+0d621be3-b218-4a25-a458-6fff81efae38,"Smith, Norman and Chambers",Tomato,43.42,20,Summer,2020-04-20,April,2020,868.4
+59bad3ea-f15a-4ab0-8d5e-43cda14f84ca,Mcintyre and Sons,Spinach (Palak),10.47,33,Winter,2021-02-12,February,2021,345.51
+68d09ef4-bc87-4193-87f4-cd537624e70b,Mann Inc,Cauliflower,47.54,43,Winter,2022-03-20,March,2022,2044.22
+66f99e11-a610-4d41-b63b-9998971e3baf,Leon LLC,Carrot,29.13,10,Winter,2021-03-16,March,2021,291.3
+56521885-b56a-4a03-9aa3-4edfa712ffdf,Moran-Smith,Coriander Leaves (Dhaniya),24.45,26,Winter/Spring,2024-04-27,April,2024,635.7
+5f1b80b7-852e-460b-97fc-d37066909e34,Armstrong Inc,Tomato,37.38,28,Summer,2022-02-21,February,2022,1046.64
+47966e70-e255-40b4-91f6-5a421f70aa55,Mckinney-Vega,Mint Leaves (Pudina),21.22,36,Winter,2022-09-07,September,2022,763.92
+396ae3f1-5f72-44f7-8439-8472ea5ff01b,"Floyd, Cruz and Warner",Cabbage,24.8,30,Winter,2024-03-25,March,2024,744.0
+d747eb7f-9c39-4486-8419-06ffe91079f0,Barnett-Moore,Tomato,46.58,15,Summer,2023-09-15,September,2023,698.7
+30e496bd-dab9-4f57-9e84-c683365353c6,Pacheco Inc,Spinach (Palak),12.26,20,Winter,2021-08-14,August,2021,245.2
+a08aaa6a-520f-422e-85d1-eb7be315e681,Morris-Graves,Onion,28.99,31,Year-Round,2023-12-12,December,2023,898.69
+28793542-e197-4908-8e80-9ab1ac97847e,Velez Ltd,Coriander Leaves (Dhaniya),16.44,38,Winter/Spring,2021-03-13,March,2021,624.72
+518a8b3d-360b-4bb6-ac4f-159dca0198f2,Sheppard-Mendoza,Tomato,47.84,17,Summer,2023-04-19,April,2023,813.28
+96efc9df-5598-41c9-b025-f025d31a897c,"Bell, Nash and Lin",Tomato,42.81,26,Summer,2024-09-28,September,2024,1113.06
+98e0b58c-3187-4436-b480-459c5911be65,Clark-Rodriguez,Spinach (Palak),14.58,33,Winter,2025-01-17,January,2025,481.14
+061921ab-3b45-4edd-83a4-59b7db9c963c,"Tanner, Johnson and May",Coriander Leaves (Dhaniya),20.4,35,Winter/Spring,2025-03-22,March,2025,714.0
+2da286ff-34f9-428e-8375-ad22f9c1b476,"Acosta, Woodward and Harris",Onion,30.88,13,Year-Round,2020-04-30,April,2020,401.44
+f0229741-4f0b-4882-b99a-7e210b352bdd,White-Rodriguez,Pumpkin (Kaddu),25.79,26,Autumn/Winter,2020-03-06,March,2020,670.54
+fe9d017c-35f7-439c-ad4b-921b60cbd933,Hubbard-Brooks,Pumpkin (Kaddu),17.52,33,Autumn/Winter,2023-04-12,April,2023,578.16
+46aeb0f1-968c-4550-a0e6-dcee875413b2,Roach Group,Cauliflower,38.95,12,Winter,2025-03-12,March,2025,467.4
+9778553b-4b60-4d18-bff4-f498616199b4,Parker Ltd,Cabbage,15.47,11,Winter,2020-11-01,November,2020,170.17
+62c3adeb-cd58-4dfe-8dfb-45c5beb58fe6,"Mcmillan, Martinez and Diaz",Potato,36.71,34,Year-Round,2023-06-11,June,2023,1248.14
+291a76dd-b6d0-4a10-9646-cb9d0ea20f32,"Hood, Gonzalez and Clay",Spinach (Palak),12.46,25,Winter,2022-10-29,October,2022,311.5
+3bfb9707-be1b-4903-80f4-1f574d2bd5fc,Chambers Inc,Spinach (Palak),11.39,45,Winter,2022-01-31,January,2022,512.55
+06f52211-cf00-4021-8a3d-f83216b147fb,Hatfield Ltd,Spinach (Palak),10.96,49,Winter,2021-05-03,May,2021,537.04
+0f0a1384-8823-4a63-8fb7-dd845ff44923,Levine-Bradshaw,Cabbage,24.22,23,Winter,2022-08-05,August,2022,557.06
+97464824-4f9e-404c-823c-9f1cc72af7b8,Martinez and Sons,Pumpkin (Kaddu),20.31,36,Autumn/Winter,2022-09-04,September,2022,731.16
+b1237f3a-c99e-413f-9ef7-f38e4877c9eb,Long-Gill,Mint Leaves (Pudina),21.16,49,Winter,2020-09-12,September,2020,1036.84
+96abf572-03a3-455a-a90a-7b5d0ad89d57,"Rodriguez, Ortiz and Anderson",Pumpkin (Kaddu),24.32,38,Autumn/Winter,2022-05-20,May,2022,924.16
+1d72dc95-fb91-4f59-aae4-551f23749211,Keller PLC,Spinach (Palak),11.96,39,Winter,2024-12-01,December,2024,466.44
+75ce85ab-8228-498d-9f33-12d15e3e8c57,Briggs LLC,Cabbage,19.71,24,Winter,2020-02-24,February,2020,473.04
+5d71aa8b-4014-4ea9-a977-1842baaadbdf,Munoz PLC,Cauliflower,49.01,24,Winter,2021-08-30,August,2021,1176.24
+8526de79-e8d6-44ec-b674-689faf2f4c29,Baker-Kelley,Mint Leaves (Pudina),29.7,35,Winter,2021-06-01,June,2021,1039.5
+21c6dae9-3599-4e20-bf17-4c08e853610e,Robertson LLC,Coriander Leaves (Dhaniya),18.24,10,Winter/Spring,2023-03-31,March,2023,182.4
+9b1763a0-c238-41c9-8e33-0575f619b31c,Collins-Cook,Cabbage,15.41,29,Winter,2024-07-07,July,2024,446.89
+faa0fdec-b8d0-4834-9886-78b1c8a42bb5,Campbell Inc,Coriander Leaves (Dhaniya),24.84,36,Winter/Spring,2023-12-10,December,2023,894.24
+1d71a8f4-eede-44b3-904e-1424a94ab04f,Young Ltd,Potato,33.96,16,Year-Round,2020-07-23,July,2020,543.36
+0192477c-1a72-49da-b067-95c8f9076c80,Andrews-Holt,Cauliflower,34.49,33,Winter,2020-06-08,June,2020,1138.17
+edc734eb-98bd-41af-8999-8737038f402e,Brock Group,Pumpkin (Kaddu),15.69,12,Autumn/Winter,2021-04-02,April,2021,188.28
+9b76d38b-5b4e-4ca3-8a0c-02c297059a17,Lee Group,Potato,26.73,33,Year-Round,2024-07-25,July,2024,882.09
+06203ce2-8f08-4478-8a57-f2d2553cce8d,Cooper Ltd,Cabbage,23.87,19,Winter,2020-01-10,January,2020,453.53
+3fcedcae-ae70-4140-8e95-680a77ac2321,Martin-Klein,Tomato,37.14,37,Summer,2022-10-18,October,2022,1374.18
+88caf652-ef9d-4d67-9da5-8195ccd5f778,Taylor-Rodriguez,Onion,28.46,35,Year-Round,2022-06-25,June,2022,996.1
+03c04436-2516-4526-83ac-3d5d9d059a94,Collins PLC,Cabbage,15.66,24,Winter,2020-03-18,March,2020,375.84
+2a602963-5337-4dba-92c5-c5bedd96394f,"Moore, Rodriguez and Johnson",Spinach (Palak),12.84,24,Winter,2020-05-05,May,2020,308.16
+ac43651e-64e5-4b6b-af5c-471f4c4854ad,"Phillips, Walker and Watkins",Onion,22.21,50,Year-Round,2023-04-01,April,2023,1110.5
+e0fe8c45-53ad-492f-a277-3d6d63502dac,Long Inc,Onion,22.37,23,Year-Round,2021-12-08,December,2021,514.51
+85551c1d-387d-4341-9077-88d67fe087d9,Gonzalez PLC,Mint Leaves (Pudina),29.15,13,Winter,2024-06-07,June,2024,378.95
+a2b18b0f-83a1-4f61-b221-a60e6b4eafed,"Turner, Ramos and Nixon",Coriander Leaves (Dhaniya),17.45,45,Winter/Spring,2020-01-16,January,2020,785.25
+3b478d76-726d-4b2f-923f-4007eeb6b647,Hicks-Hardin,Spinach (Palak),12.66,28,Winter,2021-01-06,January,2021,354.48
+da1bb4b0-93b5-4979-9b95-82d4e860dbea,Flores PLC,Cabbage,19.48,36,Winter,2023-09-19,September,2023,701.28
+9cacda98-7974-45bc-8780-ef7844cff222,"Brown, Hardy and Solomon",Pumpkin (Kaddu),16.21,30,Autumn/Winter,2023-02-09,February,2023,486.3
+82ef7114-fbe5-4065-b4ea-62a7b5c97528,Lindsey-Choi,Cabbage,21.57,25,Winter,2023-01-30,January,2023,539.25
+52a5f9ca-3a11-42f2-93d2-4cb980b372b0,Gonzalez and Sons,Potato,22.42,37,Year-Round,2020-04-22,April,2020,829.54
+36339db0-ba49-47bc-9884-1e8ce186ad16,"Vasquez, Harper and Collier",Cauliflower,30.96,46,Winter,2024-05-23,May,2024,1424.16
+e6e9856f-31af-4c28-988b-938b597dc976,Kent LLC,Spinach (Palak),10.85,21,Winter,2021-04-29,April,2021,227.85
+46434d0f-abce-4c1a-8a85-652790955bc7,Davis-Sheppard,Onion,33.9,44,Year-Round,2020-02-10,February,2020,1491.6
+b0e291a9-1255-497e-be49-e319d7f38c36,Alexander-Molina,Spinach (Palak),14.14,46,Winter,2023-12-12,December,2023,650.44
+a3b032e0-c80a-4632-958f-04a6ee7dc361,"Martin, Vazquez and Williams",Spinach (Palak),14.37,15,Winter,2021-11-13,November,2021,215.55
+b7f99f08-6413-4166-8199-e71bfa969abe,"Melendez, Robles and Miller",Potato,39.43,29,Year-Round,2024-05-27,May,2024,1143.47
+0bd71085-7ea9-4969-824f-b19ad07360e9,"Baker, Floyd and Hill",Spinach (Palak),12.8,18,Winter,2024-08-19,August,2024,230.4
+14dde6df-ecad-415e-b1fc-ebaa74941467,"Davis, Crawford and Weber",Pumpkin (Kaddu),25.43,46,Autumn/Winter,2020-08-18,August,2020,1169.78
+2de76779-dff3-4111-9de3-e5cbc73f6697,"Mckinney, Blackwell and Navarro",Carrot,32.29,40,Winter,2024-12-16,December,2024,1291.6
+36379704-b45a-4d18-99dd-f1b4929139e9,"Larson, Kane and Valdez",Pumpkin (Kaddu),24.39,47,Autumn/Winter,2024-10-17,October,2024,1146.33
+ce9206dd-4f72-4c15-b804-d78d376ca4b7,"Wood, Gutierrez and Miller",Cabbage,19.63,21,Winter,2023-05-15,May,2023,412.23
+5af45c33-94ea-475b-a2b6-f0456c1bf61f,"Thompson, Brown and Turner",Mint Leaves (Pudina),27.09,36,Winter,2023-11-12,November,2023,975.24
+2b87a481-215f-48a8-923b-1679f0b2d213,Michael-Mcintyre,Tomato,47.11,34,Summer,2024-09-28,September,2024,1601.74
+9fa10dda-3c1f-40bf-b092-d40268f18088,"Torres, Greene and Kelly",Tomato,32.32,13,Summer,2024-06-16,June,2024,420.16
+3857f827-ecfb-4db8-a002-730d6bd7071f,Schwartz Group,Mint Leaves (Pudina),26.33,26,Winter,2022-02-05,February,2022,684.58
+773e305f-22c5-44ca-97d0-8cd93b7eea99,Scott-Walker,Mint Leaves (Pudina),29.74,35,Winter,2021-06-14,June,2021,1040.9
+faef74db-8a4e-4ca7-b3c0-6ee5259c0f02,Mccormick-Poole,Coriander Leaves (Dhaniya),21.91,23,Winter/Spring,2022-01-10,January,2022,503.93
+b5810ee6-2fc3-4331-bc7a-bdaace766fe8,Gray Group,Mint Leaves (Pudina),23.96,15,Winter,2020-04-10,April,2020,359.4
+c07e5e79-4b67-4218-96e4-d5a6ef309dcb,Strickland LLC,Tomato,33.48,24,Summer,2022-07-15,July,2022,803.52
+6c86fef9-7a13-4348-b2d7-199944e6a29e,Schmidt-Evans,Carrot,39.0,31,Winter,2021-10-14,October,2021,1209.0
+966f04b9-886a-40c3-990a-49c7adef1189,"Rivera, Brown and Jimenez",Pumpkin (Kaddu),15.01,43,Autumn/Winter,2024-03-04,March,2024,645.43
+55f4a0d3-b33f-49d4-bcfd-d9a7643418bf,Middleton-Gonzalez,Onion,31.79,50,Year-Round,2020-12-19,December,2020,1589.5
+66d53c48-df41-410e-a4fa-6680140e5756,Allen-Gonzalez,Onion,23.49,34,Year-Round,2020-07-19,July,2020,798.66
+96cddd98-fa24-4687-9b32-8dc94b480885,Ashley-Russell,Cabbage,20.87,10,Winter,2020-10-01,October,2020,208.7
+0725bdfd-6cda-449d-ab3e-e7648dda0054,Jones-Taylor,Cabbage,20.24,16,Winter,2021-11-22,November,2021,323.84
+171663b8-4c7f-4ba1-9f37-4a9b3bfa3e2d,"Franklin, Smith and Parks",Potato,39.91,10,Year-Round,2024-08-06,August,2024,399.1
+07c48d76-eac9-4d72-9357-abb6381f821d,"Harris, Dickerson and Lewis",Onion,28.11,27,Year-Round,2020-01-18,January,2020,758.97
+0ba2786f-02b7-4f4b-bb99-81934e6ede67,Hale Group,Mint Leaves (Pudina),25.24,36,Winter,2020-04-30,April,2020,908.64
+e1e00f73-b1a7-4002-affa-af7330a90a91,Jones-Cooper,Carrot,39.42,19,Winter,2022-08-30,August,2022,748.98
+6648a709-7cfb-4714-9625-6c10ee8108e7,Johnson Inc,Pumpkin (Kaddu),22.07,35,Autumn/Winter,2020-04-27,April,2020,772.45
+e233dfff-ff2f-4cbd-b173-28a14e5ebae6,"Banks, Johnson and Evans",Tomato,34.27,24,Summer,2022-05-25,May,2022,822.48
+3b8ac52c-9734-42cd-8c65-c8220fd38783,Mason-Bowen,Cabbage,20.36,48,Winter,2022-11-25,November,2022,977.28
+4e37b108-b9d9-4684-a833-95bf4424930e,Green Group,Spinach (Palak),14.4,32,Winter,2020-09-07,September,2020,460.8
+db3b491c-b661-4aaa-a8a2-75ad1f479738,Hampton-Hernandez,Coriander Leaves (Dhaniya),24.79,48,Winter/Spring,2023-01-17,January,2023,1189.92
+303665e2-17a3-4842-adfa-d333327d9168,Adkins-Zavala,Cabbage,24.03,26,Winter,2024-05-31,May,2024,624.78
+b217765b-9247-4aa9-a49d-6cbcf0e0851d,"Gordon, Mccoy and Reid",Cabbage,24.48,18,Winter,2020-05-03,May,2020,440.64
+74d69123-fa71-4bf8-966c-83b37360c2cb,English and Sons,Tomato,47.35,23,Summer,2025-01-11,January,2025,1089.05
+a3a54f41-fd8e-451f-94ff-ec2605fb10c9,"Reed, Brown and Parsons",Coriander Leaves (Dhaniya),20.03,45,Winter/Spring,2022-07-08,July,2022,901.35
+95667aab-a769-4f0e-a2e7-9b57400c4cc6,Burch Group,Cauliflower,34.74,38,Winter,2020-01-14,January,2020,1320.12
+07698dd3-feae-4669-892a-a03b765653fc,Martin-Hart,Spinach (Palak),13.21,37,Winter,2021-03-29,March,2021,488.77
+62e88311-e721-44a3-9af9-658796adb13a,"Montgomery, Fleming and Campbell",Tomato,41.93,34,Summer,2021-02-27,February,2021,1425.62
+a24706d8-b27e-49d3-a47a-323f60bc0336,Cobb-Chapman,Cabbage,15.3,10,Winter,2024-01-16,January,2024,153.0
+7e66d1f0-ee20-4225-8801-e8fbe5d669cf,Perez Group,Potato,34.46,30,Year-Round,2022-01-08,January,2022,1033.8
+b2695036-3263-4e17-8b90-ad900f0c9776,Rasmussen and Sons,Mint Leaves (Pudina),20.24,29,Winter,2023-11-13,November,2023,586.96
+62cb4dc4-7455-46e9-ae24-a0081fcfd178,Williams and Sons,Cabbage,16.36,22,Winter,2020-10-13,October,2020,359.92
+6088739f-e926-4242-89f1-3e3feb2dcf43,"Jones, Bolton and Simmons",Cabbage,16.09,28,Winter,2022-02-27,February,2022,450.52
+d4faffa4-cbbc-41d0-b9ac-2223f26c7eb8,"Miller, Washington and Taylor",Coriander Leaves (Dhaniya),17.37,24,Winter/Spring,2023-03-01,March,2023,416.88
+f86ff144-a405-4497-8be9-8cbeb56ae0ea,Bryan and Sons,Cauliflower,39.41,48,Winter,2023-09-27,September,2023,1891.68
+c7ff541e-be02-41cf-8339-0cf2d023ab35,"Schultz, Zamora and Martinez",Spinach (Palak),14.09,43,Winter,2021-03-03,March,2021,605.87
+6e7f58fe-6617-4ef5-bc9a-90e02d6574a8,Tran-Warren,Onion,24.37,46,Year-Round,2022-07-08,July,2022,1121.02
+ed3e1a7b-18ac-4188-a072-16524ee5850b,"Thomas, Stewart and Thompson",Pumpkin (Kaddu),23.67,42,Autumn/Winter,2023-05-07,May,2023,994.14
+5b9bd758-ff22-4a76-bb19-327604aaa95c,Harmon-Kim,Cauliflower,39.26,44,Winter,2020-12-17,December,2020,1727.44
+db1c8e78-7b32-45b1-ae0a-7ae566c20c21,"Mullen, Graves and Proctor",Potato,39.56,40,Year-Round,2022-07-28,July,2022,1582.4
+de8808da-145e-43e4-a695-ed5d136093c8,"Woods, Larson and Klein",Onion,21.6,21,Year-Round,2021-07-16,July,2021,453.6
+738df4b1-702d-4ae8-8d98-c78d55dfd05f,Watts PLC,Mint Leaves (Pudina),25.78,18,Winter,2023-02-15,February,2023,464.04
+3b0cb545-2590-480b-a475-f0482e8cf627,"Thomas, Steele and Gonzalez",Onion,20.79,11,Year-Round,2024-06-06,June,2024,228.69
+d4f72dbf-eee5-4d98-b12a-1f0c91ea72d3,Harrison-Winters,Pumpkin (Kaddu),28.92,36,Autumn/Winter,2024-08-11,August,2024,1041.12
+25a3c83d-fa85-4ca3-9d08-b8aca3b932dc,"Ross, Bell and Simpson",Onion,31.86,42,Year-Round,2024-04-01,April,2024,1338.12
+8937d639-19f8-4658-8231-c82840233b7f,Greene Ltd,Coriander Leaves (Dhaniya),16.48,15,Winter/Spring,2021-10-18,October,2021,247.2
+b9011b75-1eda-455b-a33b-8e0938c97e76,"Munoz, Smith and Martin",Mint Leaves (Pudina),23.7,20,Winter,2021-07-19,July,2021,474.0
+401c40e1-2407-4168-a4f7-2fef8eb3c987,"Morales, Christensen and Wilson",Cauliflower,38.61,46,Winter,2022-05-18,May,2022,1776.06
+b961f2aa-fb3a-4d37-8bb3-a792d3483e16,"Dennis, Chang and Chen",Onion,29.0,25,Year-Round,2022-09-18,September,2022,725.0
+32b36644-83a5-4be6-bdc6-5965246d1d1e,Martinez-Bradley,Coriander Leaves (Dhaniya),18.93,12,Winter/Spring,2020-12-05,December,2020,227.16
+7eec19ac-1b59-4b89-8173-0f849886bfce,White Inc,Coriander Leaves (Dhaniya),15.18,29,Winter/Spring,2021-01-17,January,2021,440.22
+0794c8fd-26a6-4c61-a577-30aaec4827b9,Malone-Moreno,Potato,23.65,14,Year-Round,2024-06-24,June,2024,331.1
+6201a45d-ddbe-46ba-806b-6b8bc55d7684,Hensley and Sons,Cabbage,15.16,20,Winter,2020-07-12,July,2020,303.2
+77b81b03-ca46-4a90-a162-3865c6822284,"Roberts, Mueller and Moore",Spinach (Palak),14.9,13,Winter,2023-09-25,September,2023,193.7
+8aa6d722-92fe-4d8e-8bec-e6aa4546a5dd,"Stein, Harris and Williams",Pumpkin (Kaddu),21.1,41,Autumn/Winter,2023-07-08,July,2023,865.1
+02b8c5cd-c071-477c-88fd-0fd3d7ae9eb7,Martinez-Davis,Carrot,39.11,50,Winter,2023-01-17,January,2023,1955.5
+67b73fc8-c5bb-424f-84cb-4580d543aceb,Ramirez and Sons,Pumpkin (Kaddu),20.69,39,Autumn/Winter,2024-07-07,July,2024,806.91
+57e33723-22fe-4091-b02d-63805cf956d7,"Chambers, Nelson and Campbell",Spinach (Palak),13.78,18,Winter,2022-11-08,November,2022,248.04
+0b209e79-c979-4470-93b2-906225b25a4d,Friedman-Castillo,Cabbage,19.29,33,Winter,2021-01-22,January,2021,636.57
+9e66c097-61bb-47b6-9a27-b0c457019d28,"Yang, Hunt and Mitchell",Cauliflower,30.44,18,Winter,2020-06-13,June,2020,547.92
+798201d1-ba19-4de7-8c8d-2d973d9d751b,"Powers, Smith and Smith",Pumpkin (Kaddu),25.26,19,Autumn/Winter,2021-07-08,July,2021,479.94
+0c2d7855-ec08-4156-9716-12c2eef440de,Potter-Hernandez,Onion,34.98,50,Year-Round,2022-11-14,November,2022,1749.0
+ca347864-5cea-4313-8b6b-c300242ff10c,"Lee, Bailey and Nash",Tomato,42.7,16,Summer,2023-10-06,October,2023,683.2
+14a65d61-61cd-45a5-832a-e56d1281c3a6,"Lawson, Aguirre and Walter",Mint Leaves (Pudina),29.53,38,Winter,2024-06-30,June,2024,1122.14
+bc61c409-114e-4061-8bf8-3feb71e93af8,Bell Group,Cabbage,18.3,34,Winter,2025-01-23,January,2025,622.2
+279d8a43-983e-4b73-acd8-e6649d149bcf,West-Walters,Onion,34.96,40,Year-Round,2022-08-15,August,2022,1398.4
+65ee3d74-0c60-45c4-8f9c-a2267b210832,"Burgess, Young and Medina",Cabbage,21.96,32,Winter,2021-07-28,July,2021,702.72
+21e4e41d-0510-4057-993c-83c274de9687,"Williams, Leon and Sloan",Mint Leaves (Pudina),25.43,31,Winter,2020-09-29,September,2020,788.33
+1ed065fe-0a95-454c-b90a-c9cf26fb208e,Williams-Floyd,Potato,21.99,11,Year-Round,2021-04-11,April,2021,241.89
+2e5dce81-28d2-4d98-a905-36d294027991,Allen Inc,Pumpkin (Kaddu),25.42,50,Autumn/Winter,2022-08-12,August,2022,1271.0
+1ff8ac12-001e-4138-9f46-0f1d7dac2b16,Mccoy PLC,Pumpkin (Kaddu),27.66,50,Autumn/Winter,2023-09-02,September,2023,1383.0
+7f215e8f-2ebb-4039-8a29-8fb57fc78820,Stewart-Smith,Potato,26.83,17,Year-Round,2022-11-16,November,2022,456.11
+ec8c51f1-6371-40e7-892d-123b38f5bc8f,Griffith PLC,Cabbage,20.98,39,Winter,2020-11-02,November,2020,818.22
+992fe67d-3a52-4911-9e5e-6d998e592425,Hayes-Hernandez,Onion,22.0,20,Year-Round,2024-05-26,May,2024,440.0
+ecd6fdd6-1d39-467f-9203-d7034003e891,"Joseph, Goodwin and Baker",Tomato,45.52,20,Summer,2024-10-17,October,2024,910.4
+8b4683b1-cbab-4ab9-b9c7-d4417702597d,Juarez-Rodriguez,Mint Leaves (Pudina),25.31,23,Winter,2023-06-04,June,2023,582.13
+54346f47-1c59-44b4-999c-691389b46634,"Prince, Martin and Evans",Coriander Leaves (Dhaniya),21.39,24,Winter/Spring,2022-07-27,July,2022,513.36
+ced4deb4-83d0-40a3-bb1e-3592b24870db,Hurst Group,Cauliflower,45.79,29,Winter,2023-06-12,June,2023,1327.91
+3e7f4da2-1e93-4c7c-a073-ab20499a240a,King-Williams,Spinach (Palak),11.19,13,Winter,2021-11-03,November,2021,145.47
+007e2ed3-d9fb-4c22-9fa5-9dddcf11d2bb,Jordan Ltd,Potato,20.22,24,Year-Round,2021-07-08,July,2021,485.28
+34ca6bea-3196-46e9-8e9d-72879728e5fa,Smith and Sons,Pumpkin (Kaddu),24.33,33,Autumn/Winter,2020-12-03,December,2020,802.89
+43e13752-f2d0-482a-9862-111c9138799f,Saunders Group,Onion,28.91,30,Year-Round,2021-01-07,January,2021,867.3
+32095a38-b7c8-40f9-ba5f-88861cbf0adc,Miller-Frederick,Spinach (Palak),13.26,49,Winter,2020-09-10,September,2020,649.74
+9d7f6bed-d602-460b-b781-47da4467f178,Sullivan LLC,Spinach (Palak),14.48,35,Winter,2022-06-09,June,2022,506.8
+562ced35-f509-457c-82f6-1fb51b60a244,Dominguez-Clark,Tomato,31.17,11,Summer,2023-11-04,November,2023,342.87
+da7b76ee-5cec-4fae-9d10-f7577d8ea77c,Daniels-Williams,Pumpkin (Kaddu),16.13,32,Autumn/Winter,2024-01-19,January,2024,516.16
+f645338b-09bb-452a-96bf-b5519830485c,Le-Ellis,Pumpkin (Kaddu),23.17,20,Autumn/Winter,2021-09-26,September,2021,463.4
+5e1c20c3-5392-43b7-aa74-65e7e0808b7d,Smith-Webb,Onion,28.46,43,Year-Round,2024-08-12,August,2024,1223.78
+aa19ded7-6cdb-42f2-ab19-70e39c549069,Wallace-Rivera,Carrot,37.17,50,Winter,2024-02-18,February,2024,1858.5
+490a977e-e713-42ec-994d-ffce6bc76720,Patton Group,Pumpkin (Kaddu),28.31,44,Autumn/Winter,2021-11-30,November,2021,1245.64
+997c8504-8e2a-4e85-8f32-8a6429d0a7fb,"Green, Vasquez and Lawrence",Cabbage,16.29,27,Winter,2020-02-11,February,2020,439.83
+9e09bca6-c621-498a-8486-72ba8ae5600b,Thornton LLC,Potato,39.76,48,Year-Round,2023-03-20,March,2023,1908.48
+4dceced7-736a-46cf-8fe6-e1eed8df7130,Gomez Inc,Cauliflower,48.9,12,Winter,2024-08-24,August,2024,586.8
+3aafa241-f6d0-4892-9308-e8437b848fa7,Rodriguez-Diaz,Carrot,37.15,42,Winter,2021-10-25,October,2021,1560.3
+b62d149b-c52c-4728-a775-42fde77d08d4,Cole Ltd,Cauliflower,34.05,47,Winter,2023-04-16,April,2023,1600.35
+9895d248-534d-4a40-884f-796c4a07d386,Ramsey LLC,Potato,30.98,46,Year-Round,2024-06-13,June,2024,1425.08
+59ab7e3a-cf82-451c-bdee-b072aab6d75f,"Brown, Greene and Bell",Spinach (Palak),12.41,18,Winter,2020-08-22,August,2020,223.38
+e07d58c5-49e7-43b2-aa37-8ae479e304e9,Sharp Ltd,Mint Leaves (Pudina),29.31,15,Winter,2023-10-28,October,2023,439.65
+36396506-075f-4b07-8b70-de8126860671,Contreras-Watkins,Carrot,27.84,26,Winter,2020-11-17,November,2020,723.84
+c94d68ad-025c-45ee-8a90-02f0a06e08f3,Shah-Dunn,Pumpkin (Kaddu),24.25,26,Autumn/Winter,2023-06-18,June,2023,630.5
+4c788512-4a55-4322-89cf-06afb7fcadee,"Richard, White and Everett",Spinach (Palak),13.76,10,Winter,2023-03-18,March,2023,137.6
+b3ed0eff-e99d-4e1d-848c-815c5bade17d,Hudson-Mejia,Onion,32.58,19,Year-Round,2023-12-07,December,2023,619.02
+b0c0084d-c121-4790-a5d6-3d194917dd53,Jackson Ltd,Mint Leaves (Pudina),25.77,34,Winter,2023-06-30,June,2023,876.18
+b46757dc-ba76-4e9a-ad11-b29e9698f2d7,"Burns, Montoya and Smith",Potato,29.03,21,Year-Round,2023-11-09,November,2023,609.63
+ffa22450-a497-45bd-8264-2b5e03c963c1,Williams Ltd,Cabbage,22.1,19,Winter,2024-08-31,August,2024,419.9
+9c186da8-6fd8-4c7c-9276-2963b93b07d4,Jenkins-Bradley,Cauliflower,48.5,32,Winter,2023-11-14,November,2023,1552.0
+fe3a487f-004c-47e5-b24f-62e2538ef0da,Phillips-Miller,Mint Leaves (Pudina),22.3,44,Winter,2022-06-22,June,2022,981.2
+251b4e1c-17f1-44f4-ba82-c5353ce56693,Gregory-Molina,Mint Leaves (Pudina),23.36,42,Winter,2024-04-09,April,2024,981.12
+b7688893-77fb-4fe4-a837-3d1c67ea3fee,Hart Inc,Tomato,39.98,22,Summer,2023-04-06,April,2023,879.56
+cf1a7b9f-05c9-4dd5-85d0-1103c5258abe,Peterson-Jackson,Tomato,32.76,39,Summer,2023-01-31,January,2023,1277.64
+2414026b-3644-41fd-b6d9-aa942c827493,Suarez-Cochran,Onion,27.77,16,Year-Round,2024-10-27,October,2024,444.32
+3735f9a8-cf78-4aff-94cc-7f30190a73ac,Green-Guzman,Spinach (Palak),14.58,40,Winter,2020-11-24,November,2020,583.2
+0cba4edd-9f9d-4e7d-b776-fa63daa33dd1,Pitts-Jones,Coriander Leaves (Dhaniya),16.5,27,Winter/Spring,2022-03-14,March,2022,445.5
+01eb3814-a383-485b-a016-766e83a7df8c,Rivera-Oliver,Pumpkin (Kaddu),16.4,41,Autumn/Winter,2022-04-07,April,2022,672.4
+e52071c7-211b-4e56-b0d8-4610d2c3a723,Fisher-Brooks,Carrot,36.28,16,Winter,2020-07-23,July,2020,580.48
+8f9ecbc3-88f4-4882-8441-fc55628439af,Combs-Johnson,Onion,28.17,10,Year-Round,2021-02-04,February,2021,281.7
+30f60820-a4c6-406c-94db-a464d30b13d0,Gonzalez-Short,Pumpkin (Kaddu),17.52,20,Autumn/Winter,2023-09-21,September,2023,350.4
+7d18f7f4-bc33-40ef-bc1c-ac68ad6fecda,Phillips and Sons,Carrot,44.9,20,Winter,2023-04-26,April,2023,898.0
+b2621c25-69c7-4e06-bae3-6a4522a0d485,Oconnell-Smith,Mint Leaves (Pudina),27.64,41,Winter,2021-07-04,July,2021,1133.24
+d4eeecc9-34a0-4b7e-920b-ce20a8f9c6f8,Smith Inc,Cabbage,17.26,18,Winter,2023-08-09,August,2023,310.68
+2ccee683-b5ad-46a7-8b31-85ce766fbd53,Hughes-Dougherty,Mint Leaves (Pudina),25.64,12,Winter,2022-06-06,June,2022,307.68
+b547ae29-ca07-4166-8ca1-aa961a077c09,Shaffer-Ramirez,Mint Leaves (Pudina),20.64,22,Winter,2022-03-02,March,2022,454.08
+41b3a282-649d-4f42-97bf-cc7fbcc8f791,Watson-Black,Coriander Leaves (Dhaniya),18.63,13,Winter/Spring,2020-07-08,July,2020,242.19
+684fe704-09d8-4d1e-a582-e545302c2ca4,Roberts LLC,Onion,34.47,25,Year-Round,2024-09-15,September,2024,861.75
+99c9857b-49bc-4eb5-b861-1255119aacd0,Price-Small,Cauliflower,42.16,45,Winter,2021-06-12,June,2021,1897.2
+40477673-e0e5-4981-95d1-23ddc4f835a8,Smith Inc,Onion,27.4,21,Year-Round,2020-12-26,December,2020,575.4
+66796645-afe9-4664-b809-1cadab6da7d2,Benson-Dixon,Cauliflower,43.49,11,Winter,2023-06-14,June,2023,478.39
+dc7b8934-3b57-4627-b754-b79fc44b601f,Underwood-Pearson,Spinach (Palak),10.08,15,Winter,2024-10-10,October,2024,151.2
+ed8d38e7-141a-4d88-b446-ab7af4a18478,Mcgee-Williams,Cabbage,16.7,34,Winter,2024-07-16,July,2024,567.8
+5ca9ac9b-4489-406a-a3b7-ead9263bf6ed,Ingram-Mcbride,Carrot,44.39,19,Winter,2020-03-29,March,2020,843.41
+717b17bb-e6ff-4123-a64b-b3ab74356136,Thompson LLC,Potato,28.74,12,Year-Round,2021-03-04,March,2021,344.88
+e19042cd-9eef-4442-b4c8-33934cebb6a5,"Barber, Fisher and Miles",Pumpkin (Kaddu),15.03,21,Autumn/Winter,2023-09-22,September,2023,315.63
+1506e44f-12c5-4ace-864f-47448a5de982,Rivera-Bell,Tomato,32.72,29,Summer,2021-09-12,September,2021,948.88
+8e3d0ed5-90d5-4b99-b22e-a9afe38f78cf,Gross PLC,Coriander Leaves (Dhaniya),16.83,10,Winter/Spring,2024-11-11,November,2024,168.3
+1ed708c6-af1f-4a6f-8b68-c3d21760867a,Lambert Ltd,Coriander Leaves (Dhaniya),23.53,19,Winter/Spring,2020-01-02,January,2020,447.07
+606a12de-7503-498a-af54-db5260dcb335,Moreno LLC,Spinach (Palak),11.97,34,Winter,2023-01-26,January,2023,406.98
+e9a3fcab-ad6e-4f76-b2d2-043031143ad3,Humphrey-Martinez,Tomato,41.87,21,Summer,2024-05-25,May,2024,879.27
+ab7dfc4a-5b5c-4114-9f4f-4b18abfb64fb,"Short, Crawford and Lowe",Tomato,44.94,12,Summer,2024-12-12,December,2024,539.28
+926fab09-594e-472d-84d6-d1e88542c17e,Fields-Boone,Tomato,36.49,37,Summer,2023-07-27,July,2023,1350.13
+6ee55182-7463-40d7-976a-35e7eea207b0,Mayo Group,Carrot,36.7,40,Winter,2023-08-19,August,2023,1468.0
+0fb2bfc1-818b-43d6-a739-c0cc26af0f92,"Greene, Christensen and Davis",Cauliflower,31.61,17,Winter,2023-01-27,January,2023,537.37
+4f2abb97-24da-44f3-9800-3c2cabcb69fd,Salinas-Murphy,Mint Leaves (Pudina),21.74,46,Winter,2022-03-13,March,2022,1000.04
+6903527d-cacb-4cdc-9dbb-71d526c73aa0,Brown and Sons,Tomato,34.93,20,Summer,2020-01-30,January,2020,698.6
+f02ed460-90f6-4037-83e6-fd51def07679,Lewis-Howard,Pumpkin (Kaddu),25.07,14,Autumn/Winter,2024-09-02,September,2024,350.98
+6fa92461-56bd-4fd2-a852-ff1a21c56346,Sheppard PLC,Mint Leaves (Pudina),20.01,15,Winter,2023-07-25,July,2023,300.15
+9c08a661-b4f5-4a87-a53d-f2fe4f344695,Cooke Ltd,Onion,29.57,26,Year-Round,2021-10-25,October,2021,768.82
+19c53f78-df26-4976-a8be-2a32fb2f7145,Farmer-Smith,Spinach (Palak),10.87,45,Winter,2024-05-21,May,2024,489.15
+ba3e2c75-776c-42fb-bb67-35c1ec677f30,"Hernandez, Sanchez and Martin",Cabbage,23.36,10,Winter,2022-10-23,October,2022,233.6
+40645286-2dc8-4fbf-b55e-c8a1aea4a35c,Franklin-Padilla,Spinach (Palak),11.98,47,Winter,2020-12-17,December,2020,563.06
+6746870f-d941-4f70-93f7-aa64dfaea26b,"Jones, Brown and Wilson",Cauliflower,49.02,38,Winter,2020-02-28,February,2020,1862.76
+ff421b2d-f07a-4146-ad57-026e985e007a,Smith-Rogers,Spinach (Palak),10.62,39,Winter,2023-10-07,October,2023,414.18
+7e1e5fdf-3612-484b-9f2d-399119efd735,Martin-Miller,Cauliflower,40.02,48,Winter,2023-03-21,March,2023,1920.96
+6e4b8ef9-acc6-4389-bcf3-bddad702fc5b,Jimenez Inc,Coriander Leaves (Dhaniya),20.96,12,Winter/Spring,2023-05-02,May,2023,251.52
+94e23b78-34f0-4cf6-9ab2-0382057eb4ef,Hogan-Mcdonald,Tomato,31.55,11,Summer,2023-01-15,January,2023,347.05
+d51f8ea8-4ed4-4212-961c-b7a4f97260e0,Mccoy-Dean,Cauliflower,32.09,15,Winter,2023-08-09,August,2023,481.35
+0dbf4723-cf67-421a-8c30-95b304f13cde,Mcclain and Sons,Coriander Leaves (Dhaniya),18.39,35,Winter/Spring,2022-09-03,September,2022,643.65
+d17440aa-e67a-462b-90c4-43a40a4114d4,Gomez and Sons,Mint Leaves (Pudina),26.46,48,Winter,2021-12-22,December,2021,1270.08
+e0bee902-9c77-49b3-b304-6d4755c6727c,Murphy-Guzman,Carrot,36.06,11,Winter,2025-02-28,February,2025,396.66
+09eef488-a151-4ab2-8dca-6f7e96c78c23,Stewart PLC,Spinach (Palak),10.27,40,Winter,2021-07-01,July,2021,410.8
+8adcaa39-e269-43d4-a8c6-155d97053acd,"Knight, Lewis and Guerra",Cauliflower,30.82,42,Winter,2023-05-08,May,2023,1294.44
+9f89af8f-63c8-4c1f-ad68-c4bf18e86492,Odonnell Inc,Mint Leaves (Pudina),24.79,22,Winter,2020-03-29,March,2020,545.38
+652f7f1b-bffd-47c7-9085-0b53d21a8505,Castillo Inc,Cabbage,17.13,24,Winter,2020-09-08,September,2020,411.12
+1e7dfc8e-eb79-431b-bbd6-83023a8aba9d,Watts Group,Onion,23.25,38,Year-Round,2021-08-02,August,2021,883.5
+e24b7374-1967-4a8b-aea7-c56553c08109,Bautista Inc,Onion,30.36,12,Year-Round,2021-07-29,July,2021,364.32
+654b3f5d-b4f4-4d5b-a62e-9a3f7595ece0,Bowman-Lynch,Cauliflower,37.86,34,Winter,2021-06-04,June,2021,1287.24
+d092cd81-14af-49c6-a48a-c94411b22fc4,Mitchell-Price,Mint Leaves (Pudina),25.41,20,Winter,2020-11-25,November,2020,508.2
+bdb52948-1dad-4ea5-97e0-b3e510ded869,"Smith, Thomas and Cunningham",Carrot,30.47,46,Winter,2020-06-17,June,2020,1401.62
+6432ebd5-12e0-44c9-8863-2b67800ef106,"Morgan, Burch and Harmon",Onion,28.49,24,Year-Round,2021-10-16,October,2021,683.76
+08abf018-4eda-4dd1-8c53-115b70c22de0,"Bryant, Martinez and Griffin",Carrot,33.35,36,Winter,2021-11-02,November,2021,1200.6
+4aec8945-ea2b-47a5-9115-a296225f4441,Pacheco PLC,Cauliflower,47.95,24,Winter,2023-04-01,April,2023,1150.8
+7fe72242-db47-4069-adbb-26ef2d34ec92,"Smith, Haney and Mendez",Carrot,41.82,37,Winter,2024-09-27,September,2024,1547.34
+2ebb7cd6-08d8-4c5e-bc0f-3ece8c9e711d,Bates Ltd,Potato,22.05,26,Year-Round,2021-07-08,July,2021,573.3
+cd504034-3c73-47aa-84c2-cae69e375bfe,"Barnett, Wheeler and Webb",Cauliflower,37.74,16,Winter,2022-11-14,November,2022,603.84
+7cd2003d-0d24-49ef-abbb-58a99920ba86,"Tran, Villarreal and Powell",Coriander Leaves (Dhaniya),19.38,46,Winter/Spring,2024-02-24,February,2024,891.48
+47261ea6-0212-4994-a40a-daa591b8d17d,"Barrett, Foster and Brown",Potato,25.09,49,Year-Round,2024-02-17,February,2024,1229.41
+f55a4ca0-d383-4980-9f1b-c74598703bfb,"Hicks, Wells and Gray",Potato,30.99,15,Year-Round,2024-04-02,April,2024,464.85
+5b1a6cd4-0fc2-4754-9ccc-e29755a1a4c1,"Ramirez, Robinson and King",Tomato,40.75,30,Summer,2021-03-26,March,2021,1222.5
+eec1d41b-5fc5-4d3c-918c-a4bfc91998fd,Horton LLC,Cauliflower,36.58,35,Winter,2023-05-04,May,2023,1280.3
+7916f92c-2efc-43c1-bd8e-9b32b95f59b3,"Davis, Mata and Spencer",Mint Leaves (Pudina),22.42,18,Winter,2025-02-09,February,2025,403.56
+570619ff-2fcb-4456-8c82-d99b45128496,Ortiz-Barry,Spinach (Palak),11.42,42,Winter,2023-07-27,July,2023,479.64
+378c68a8-20a2-4110-b3aa-a6d381ff0712,"Baker, Pearson and Hernandez",Carrot,34.95,26,Winter,2020-07-12,July,2020,908.7
+01813c83-8c2a-4fc0-8f74-9895e1087b21,"Parker, Wong and Miranda",Tomato,32.4,45,Summer,2022-11-18,November,2022,1458.0
+b06a04c9-762c-43c5-9873-1b27cb054d0f,Hill-Alvarez,Pumpkin (Kaddu),21.58,15,Autumn/Winter,2023-08-08,August,2023,323.7
+6cd7c30f-83cc-4214-bc62-fe40d3079b11,"Jones, Church and Davis",Pumpkin (Kaddu),15.38,21,Autumn/Winter,2021-06-27,June,2021,322.98
+b347b0d2-1032-4dd8-9c32-a2d36075de66,Rangel Group,Cauliflower,37.45,43,Winter,2021-12-06,December,2021,1610.35
+6f8540a3-851f-438d-a394-0f35f2fe250e,Miller Group,Tomato,49.86,40,Summer,2022-02-17,February,2022,1994.4
+7c7eeedd-f99f-49e6-be8f-d7b0f8ae44fd,"Williams, Washington and Carrillo",Cauliflower,47.79,21,Winter,2024-11-11,November,2024,1003.59
+0745b0d1-68b3-4c3e-be41-3ecaffafa742,Garcia-Marshall,Onion,32.78,21,Year-Round,2020-12-30,December,2020,688.38
+3d76816d-81da-4a4e-9a9c-01bf2f271ff6,"Ellison, Young and Murray",Potato,30.6,16,Year-Round,2020-06-22,June,2020,489.6
+135c9f7d-c4b0-4d24-b70f-e16e737b8d33,Meyer-Smith,Onion,33.54,37,Year-Round,2023-05-04,May,2023,1240.98
+bc0fd383-e54f-49ec-ba58-bb7f100e675b,"Wade, Wilson and Singleton",Onion,34.36,19,Year-Round,2024-01-31,January,2024,652.84
+ebf4f716-5a1d-4faa-ba15-2587deaafde5,Holmes LLC,Pumpkin (Kaddu),23.94,41,Autumn/Winter,2022-04-08,April,2022,981.54
+a54373e1-745b-45d4-81d1-6a1ab518c1d2,Hicks and Sons,Onion,27.23,49,Year-Round,2023-06-24,June,2023,1334.27
+aeb9da07-afd4-4a24-93ec-8be03a5b0b7c,Salazar PLC,Mint Leaves (Pudina),24.8,13,Winter,2024-01-23,January,2024,322.4
+919ffe31-9bad-4ad5-952e-530064169872,"Jordan, Hill and Clark",Coriander Leaves (Dhaniya),19.66,41,Winter/Spring,2020-10-28,October,2020,806.06
+a214a8ca-a053-4ff5-b864-6b7147796b0d,Hayes-Robles,Coriander Leaves (Dhaniya),17.24,27,Winter/Spring,2020-04-21,April,2020,465.48
+e90464eb-de15-4c73-af86-2a0419f7b1a2,Gordon Inc,Cauliflower,30.35,42,Winter,2023-08-28,August,2023,1274.7
+64387b1d-e6c4-430c-b21f-c9c10fa018e4,Foster-Flynn,Coriander Leaves (Dhaniya),18.62,28,Winter/Spring,2020-11-06,November,2020,521.36
+9a61032b-f518-4534-aed7-01095f6e444e,Brown Ltd,Pumpkin (Kaddu),27.63,36,Autumn/Winter,2022-08-16,August,2022,994.68
+c8a3cad0-3b8a-4f61-8a34-bbf9ac11d263,Garcia PLC,Cabbage,18.08,50,Winter,2020-10-02,October,2020,904.0
+eda8c58b-09e8-4de9-ad29-e27abf843959,Smith Group,Cauliflower,48.12,41,Winter,2021-01-31,January,2021,1972.92
+b63fa207-4038-4059-88fa-8b93478947b4,Holmes-Phillips,Cabbage,16.12,39,Winter,2021-07-31,July,2021,628.68
+bd8104b4-3aac-4b17-923a-4aa504509081,Galloway Ltd,Cauliflower,46.78,39,Winter,2020-12-17,December,2020,1824.42
+2a34281f-65a9-45ba-a06a-197cc934c2d6,Chapman-Baker,Coriander Leaves (Dhaniya),20.06,33,Winter/Spring,2023-02-25,February,2023,661.98
+865bce46-0b1e-4d1f-a30d-68376c3a7ff0,Holt-Weaver,Coriander Leaves (Dhaniya),19.73,12,Winter/Spring,2020-05-31,May,2020,236.76
+a51086b6-5464-4b54-b4c0-060237787034,"Nelson, Watkins and Miller",Pumpkin (Kaddu),23.3,29,Autumn/Winter,2020-06-30,June,2020,675.7
+80b3ec16-feca-4aca-be84-2cdbcef64610,Olsen-Silva,Mint Leaves (Pudina),27.89,40,Winter,2021-04-26,April,2021,1115.6
+4e12a882-dcaf-4041-a07f-35c6531a35cf,Sutton Group,Carrot,31.63,38,Winter,2020-11-24,November,2020,1201.94
+ad7d3920-e9c4-4df2-845d-bc0362c7500e,Brown and Sons,Cauliflower,42.46,33,Winter,2021-01-05,January,2021,1401.18
+f7a59f67-38f9-4af9-968c-35a3de91de7e,Simmons Ltd,Mint Leaves (Pudina),22.01,47,Winter,2021-05-11,May,2021,1034.47
+87665f2c-4caf-4abb-bbe6-46e935ae3b43,Adams-Fowler,Carrot,32.95,48,Winter,2024-02-18,February,2024,1581.6
+17ea18bd-248e-405a-b8ae-e96bd3b88b37,Lyons Ltd,Coriander Leaves (Dhaniya),16.18,25,Winter/Spring,2022-08-17,August,2022,404.5
+65d5a635-99a4-4f14-866c-59e0bbbf43e9,Mcbride-Contreras,Pumpkin (Kaddu),19.15,35,Autumn/Winter,2020-12-04,December,2020,670.25
+398ba1d9-cc87-46d7-9b14-ea65524b8c00,Pope-Steele,Carrot,39.34,30,Winter,2024-11-14,November,2024,1180.2
+4ab53347-8aa7-48e8-9c21-b7126bd7f9d5,"Peterson, Mccall and Simmons",Cabbage,22.57,16,Winter,2020-06-27,June,2020,361.12
+b2c917c9-cd47-410a-b966-b2ac6e415702,Wilkinson Ltd,Mint Leaves (Pudina),21.89,39,Winter,2020-07-16,July,2020,853.71
+12a54682-03bc-4aa5-a188-0988bc1a0ab4,Smith Ltd,Spinach (Palak),11.55,21,Winter,2024-08-02,August,2024,242.55
+18fffcf9-e077-42f3-8e83-7c4448aa008e,"Scott, Henry and Galvan",Onion,21.43,35,Year-Round,2021-02-08,February,2021,750.05
+bcae6c6e-1278-4642-baf0-9c7e2a5d4876,Webster-Phillips,Coriander Leaves (Dhaniya),21.84,34,Winter/Spring,2020-12-07,December,2020,742.56
+7e732785-7fc6-45c5-bbab-c3b191cad4e5,Dominguez-Phillips,Mint Leaves (Pudina),29.23,31,Winter,2021-12-03,December,2021,906.13
+fb15eb4f-3b6a-4a23-bddb-bc55961d56e6,Marshall-Chan,Mint Leaves (Pudina),24.52,36,Winter,2024-09-16,September,2024,882.72
+f77bd36f-dd72-4980-8e44-f85705cfead4,Hamilton Group,Cauliflower,39.41,43,Winter,2020-10-20,October,2020,1694.63
+5fd21f7a-f8ad-453e-8d53-70aa317a7ba9,"Mercado, Burns and Bennett",Coriander Leaves (Dhaniya),18.9,31,Winter/Spring,2025-01-04,January,2025,585.9
+56294477-04de-4906-86e3-3d9814e08163,"Downs, Goodman and Jackson",Mint Leaves (Pudina),28.44,20,Winter,2021-09-16,September,2021,568.8
+48994763-4983-412e-a3dd-b71fa24156f5,Banks-Wolfe,Carrot,28.14,10,Winter,2020-04-17,April,2020,281.4
+7160303c-4352-4c39-a530-e7a8ab5f2ba1,"Blanchard, Kelly and Martin",Tomato,45.65,34,Summer,2022-12-11,December,2022,1552.1
+3ed97ee8-f226-4448-8780-d86d18202fa8,Johnson Inc,Cabbage,18.55,47,Winter,2020-10-23,October,2020,871.85
+bbb683e3-4ed9-434f-91c6-edec88f4f31f,Ruiz-Harris,Cauliflower,33.83,11,Winter,2020-12-01,December,2020,372.13
+dc55d6d3-c78a-41e5-8b27-496af22682ca,Alvarado-Anderson,Onion,34.03,40,Year-Round,2024-02-12,February,2024,1361.2
+54dc699e-e552-40cf-918a-80656448b22c,"Mills, Morales and Davis",Carrot,38.64,40,Winter,2022-02-21,February,2022,1545.6
+e69ba12c-b169-46f9-a943-6bff996e4998,Johnston-Stark,Spinach (Palak),13.13,16,Winter,2023-03-30,March,2023,210.08
+89b65791-29a0-44b8-a4af-ca242d108c84,Berger-Bell,Cabbage,23.77,43,Winter,2022-08-01,August,2022,1022.11
+18b514e5-9fbb-4792-925c-ea3fa493359f,Robertson and Sons,Potato,37.61,34,Year-Round,2024-03-18,March,2024,1278.74
+8d913396-1dbe-4a02-8471-04d378b48451,Miller Inc,Coriander Leaves (Dhaniya),18.65,49,Winter/Spring,2021-02-18,February,2021,913.85
+1a4e4018-2e53-49c2-a064-8d0b645927c9,"Chandler, Hall and Stephens",Onion,27.28,34,Year-Round,2021-01-28,January,2021,927.52
+a2b5f09f-4577-4917-bc56-3ec59d1abe6b,"Hunt, Pena and Williams",Potato,32.72,21,Year-Round,2021-07-29,July,2021,687.12
+964e3e49-9665-477f-b664-8eb2f320f107,Padilla-Clark,Pumpkin (Kaddu),17.08,42,Autumn/Winter,2023-04-23,April,2023,717.36
+375d2898-8968-4a97-a1d6-2b432524b4a4,Grimes PLC,Mint Leaves (Pudina),26.37,45,Winter,2020-10-24,October,2020,1186.65
+0cc1116c-c57b-48a9-aba3-50deede90af3,Holmes Inc,Tomato,36.93,30,Summer,2024-08-02,August,2024,1107.9
+f47a2b14-7acb-4282-8363-bb10595b6800,Smith and Sons,Tomato,48.27,21,Summer,2020-07-10,July,2020,1013.67
+333cf60c-12c0-4d72-ab10-671a5948f4c5,Garcia Ltd,Carrot,44.77,46,Winter,2022-04-09,April,2022,2059.42
+5c15b95a-2a88-4c10-885b-bdc3fd8fec42,Dean-Fry,Coriander Leaves (Dhaniya),24.67,38,Winter/Spring,2024-06-26,June,2024,937.46
+93aa158d-e313-40c4-990e-c91b4729faca,Miller-Stuart,Onion,33.36,35,Year-Round,2021-05-10,May,2021,1167.6
+de12041f-ebf7-45a5-955e-08f7987cbc02,"Wall, Smith and Robinson",Potato,39.71,47,Year-Round,2023-03-08,March,2023,1866.37
+ced94249-beeb-4538-b8c8-a17af6c7c55a,Mitchell LLC,Coriander Leaves (Dhaniya),18.22,28,Winter/Spring,2023-06-26,June,2023,510.16
+30aa2d83-f3aa-43ca-b80a-8d1c6f98db37,Zavala and Sons,Pumpkin (Kaddu),20.82,43,Autumn/Winter,2021-12-19,December,2021,895.26
+3a5dd7ea-d028-4800-b6e5-edb14831b33f,Bowen-Foley,Carrot,40.22,20,Winter,2023-11-29,November,2023,804.4
+a4d03340-73ca-41cd-9cbe-4ff0d498e846,Wilkins LLC,Cauliflower,36.66,15,Winter,2025-03-12,March,2025,549.9
+850bda66-93fb-4098-8083-a7615e898403,"Collins, King and Banks",Cabbage,20.48,37,Winter,2020-09-07,September,2020,757.76
+84f34fca-704e-42b5-8f28-1d441d5f4519,Walters LLC,Spinach (Palak),14.48,10,Winter,2021-01-21,January,2021,144.8
+2c866337-0ae9-4445-b2e0-45c6d2c345d5,Bowman-Barry,Spinach (Palak),14.1,14,Winter,2020-07-16,July,2020,197.4
+30682f95-1755-4a0b-a0ab-facde51f7eaf,Cooley-Smith,Onion,23.11,10,Year-Round,2022-02-24,February,2022,231.1
+92455f0b-c39f-4097-94a0-4fe32e0042d1,Hernandez-Green,Pumpkin (Kaddu),27.68,49,Autumn/Winter,2022-08-18,August,2022,1356.32
+109fa9de-d5ca-45b2-af38-061282b6c6ee,"Klein, Carlson and Franco",Coriander Leaves (Dhaniya),23.49,33,Winter/Spring,2021-09-21,September,2021,775.17
+c2ae0416-d14f-4c9e-a6eb-a8ba48a45e2f,"Brown, Mccormick and Walton",Tomato,48.28,20,Summer,2022-11-01,November,2022,965.6
+a0ece128-ceb7-45ad-9467-9e321757a89e,Spencer-Williams,Carrot,32.62,19,Winter,2022-03-08,March,2022,619.78
+ba8849f5-c00e-4e2e-b522-48132a39fb56,"Mccann, Fox and Stewart",Onion,34.8,15,Year-Round,2021-09-07,September,2021,522.0
+8fe15200-174f-4458-83eb-06f62f2cd2fc,Brown-Miller,Onion,29.92,24,Year-Round,2021-02-14,February,2021,718.08
+f93813f6-acba-4e98-892c-ee282a53de23,Henson-Vargas,Cabbage,18.54,35,Winter,2024-12-16,December,2024,648.9
+4788fefc-caae-4c64-8a82-199a866a3380,"Garza, Cooke and Bailey",Carrot,33.34,38,Winter,2020-07-11,July,2020,1266.92
+a1c53524-b00c-4546-bddd-f1dde4fb5d1c,Jones-Love,Potato,31.87,28,Year-Round,2022-01-07,January,2022,892.36
+f39ab5ea-b3c7-4b56-ba36-cb9f68bed104,Reynolds-Peters,Spinach (Palak),14.55,42,Winter,2021-11-25,November,2021,611.1
+89834926-55dc-4977-a3a5-51470c8a7362,"Green, Carter and Garcia",Mint Leaves (Pudina),27.27,39,Winter,2020-07-19,July,2020,1063.53
+4caa9271-b9f0-494e-bd03-55f546d4ad2e,Webb Ltd,Spinach (Palak),14.07,11,Winter,2022-06-21,June,2022,154.77
+7f1bbacc-8dd3-4896-887f-f16e0a2760cc,"Brooks, Smith and Lopez",Mint Leaves (Pudina),20.22,18,Winter,2021-05-23,May,2021,363.96
+bf613416-408b-4149-90e8-7790453080ba,Harris Ltd,Onion,23.24,40,Year-Round,2023-05-18,May,2023,929.6
+ab33cb72-1fd1-43f3-9418-f789384c5a33,Smith-Escobar,Mint Leaves (Pudina),22.85,39,Winter,2021-11-12,November,2021,891.15
+ae67d2e9-84d8-46a1-ba46-f7cb9f726dfd,Hammond-Powers,Cauliflower,39.04,18,Winter,2023-02-15,February,2023,702.72
+b90ea541-6808-49ff-ba73-ec5123e3226a,Vasquez PLC,Potato,37.68,33,Year-Round,2024-09-09,September,2024,1243.44
+63e3ce78-a6d1-46cc-8cfc-be7c7ee4d65b,"Ferguson, Nguyen and Knox",Potato,37.08,36,Year-Round,2023-10-25,October,2023,1334.88
+1086b91a-aa74-4e2b-b2af-44ed88153c01,Cannon-Harding,Coriander Leaves (Dhaniya),21.07,37,Winter/Spring,2024-06-13,June,2024,779.59
+97f650b8-fa7a-4881-860a-7cd0e99189f2,Watson-Cox,Cabbage,24.63,20,Winter,2022-07-21,July,2022,492.6
+84712192-a1aa-460e-8bc8-81f8af9cb00d,Hayden-Martin,Cauliflower,32.18,23,Winter,2022-05-21,May,2022,740.14
+a04bac33-70fc-45dd-8e6c-4a0c99bbba59,"Morales, Santos and Middleton",Pumpkin (Kaddu),22.29,24,Autumn/Winter,2022-05-17,May,2022,534.96
+c363118e-5e64-45e6-a9eb-c653d578d3fc,Cole-Perry,Coriander Leaves (Dhaniya),22.41,42,Winter/Spring,2024-08-31,August,2024,941.22
+48d44295-9d07-4384-bc40-ea4c66e9de27,Everett-Barnett,Potato,39.77,47,Year-Round,2022-01-16,January,2022,1869.19
+32ffda23-731a-432e-8243-f7f67784d526,Bailey Inc,Onion,25.53,32,Year-Round,2024-05-04,May,2024,816.96
+71cc5d15-e393-4399-b953-5151c20e960e,Rodriguez PLC,Tomato,35.05,44,Summer,2020-01-10,January,2020,1542.2
+6444cc2c-3ff9-4f6a-9375-e3b15b45059c,"Fowler, Huffman and Brown",Onion,34.94,17,Year-Round,2023-04-05,April,2023,593.98
+19a12b6b-2be3-46a0-96ea-15276c8c12f3,Brown-Johnson,Spinach (Palak),10.77,32,Winter,2024-06-01,June,2024,344.64
+23f878ca-e747-4df9-ad4c-0cece79dd8ec,Davis-Wilson,Carrot,33.43,14,Winter,2021-04-23,April,2021,468.02
+747f6a25-ed33-4b0b-86f9-d33cf17f0b21,Brewer Inc,Potato,29.81,41,Year-Round,2022-07-17,July,2022,1222.21
+0cd1f940-afd6-41d0-a327-38738f9dcc5f,Lewis-Perry,Coriander Leaves (Dhaniya),21.18,35,Winter/Spring,2023-12-25,December,2023,741.3
+20448e7b-772d-4395-8df9-6c1d65bf46f9,"Jensen, Brown and Jimenez",Mint Leaves (Pudina),27.83,30,Winter,2024-12-04,December,2024,834.9
+6773d927-79ea-42d6-a5cf-a7f0492517a7,Coffey-Hood,Potato,28.56,27,Year-Round,2024-03-27,March,2024,771.12
+65b88b54-a2e6-4000-b3bb-8ff5f2e8ba98,Stewart PLC,Pumpkin (Kaddu),16.28,36,Autumn/Winter,2024-08-26,August,2024,586.08
+09cabb90-8ae0-4c06-8e09-ed602a44f0e9,Wilson and Sons,Spinach (Palak),12.05,38,Winter,2024-04-28,April,2024,457.9
+587272aa-0476-4008-8929-a2fba25c3e15,"Wall, Henderson and Sanford",Cauliflower,37.18,13,Winter,2022-07-30,July,2022,483.34
+68edc893-9b6a-4831-8569-8a0b3658e2f3,Peterson LLC,Carrot,27.2,12,Winter,2024-06-03,June,2024,326.4
+0ac82cbf-80a4-4872-a074-5598da03d4af,"Cruz, Weaver and Williams",Coriander Leaves (Dhaniya),16.9,14,Winter/Spring,2020-01-25,January,2020,236.6
+85b1ba02-9718-4db3-a523-6a105356c804,"Rivera, Clark and Morris",Cauliflower,31.73,45,Winter,2021-05-22,May,2021,1427.85
+74802e73-f066-4019-bdf5-347484feadb3,Mclean-Jimenez,Coriander Leaves (Dhaniya),20.27,47,Winter/Spring,2024-04-08,April,2024,952.69
+350d88b9-fd2c-4cb2-980b-6ae55fff9c22,Wilson PLC,Coriander Leaves (Dhaniya),23.82,28,Winter/Spring,2024-01-05,January,2024,666.96
+f3f12978-0d08-4c92-a1ab-f8cfa2eb5115,"Lucas, Burns and Hoover",Pumpkin (Kaddu),16.14,32,Autumn/Winter,2022-05-23,May,2022,516.48
+866e57ca-6cfe-4cd5-937e-0fd27226d41e,Mitchell Group,Onion,20.68,46,Year-Round,2022-08-06,August,2022,951.28
+03b14217-f022-4ccf-90c4-c632ddbeb202,Hart Ltd,Spinach (Palak),10.51,30,Winter,2021-02-23,February,2021,315.3
+3a5231c9-c8c8-41d1-8fcc-03fe7cbdaa19,Leblanc-Stevens,Tomato,42.91,31,Summer,2020-10-24,October,2020,1330.21
+42e5c6ec-8d0e-4b73-8e01-9bfcf1befd05,Turner Inc,Cabbage,18.86,45,Winter,2020-12-14,December,2020,848.7
+5f150027-3ba4-47db-8021-84b473c15885,Black-Lewis,Pumpkin (Kaddu),24.26,32,Autumn/Winter,2021-10-31,October,2021,776.32
+e1663603-dd86-4332-9153-10ac787c0651,"Mullen, Sullivan and Lambert",Spinach (Palak),11.99,29,Winter,2020-12-19,December,2020,347.71
+673d1478-9b90-40af-920d-9542dc5de135,Stephenson-Hicks,Carrot,30.22,25,Winter,2020-01-21,January,2020,755.5
+26146dca-dda2-457c-b334-1578ab2eaffc,Wade LLC,Spinach (Palak),13.52,24,Winter,2021-04-03,April,2021,324.48
+d26d8444-66e0-4ef6-b249-fe6e465f0d72,Ross-Cohen,Spinach (Palak),10.89,39,Winter,2024-03-26,March,2024,424.71
+e7e94336-f923-4342-93ca-3cb041956864,"Clark, Hernandez and Ellis",Mint Leaves (Pudina),25.51,15,Winter,2021-01-19,January,2021,382.65
+b31f8609-d67e-47e8-a69e-86d22178da79,"Perez, Ramsey and Duran",Coriander Leaves (Dhaniya),19.6,50,Winter/Spring,2020-03-10,March,2020,980.0
+14441370-aab0-45ba-bd3d-0939db4e4cd3,Franco-Martin,Pumpkin (Kaddu),22.83,42,Autumn/Winter,2021-04-13,April,2021,958.86
+e657c956-637e-46fd-b1c2-4e9b091690ca,"Henderson, Farley and Francis",Carrot,31.0,17,Winter,2024-06-19,June,2024,527.0
+fd7c2bfd-83af-4683-a5b4-43bd2e6fc4a2,Miller Inc,Carrot,43.98,50,Winter,2023-02-18,February,2023,2199.0
+cac35706-b2cc-4493-924b-0c4fc7b267e7,Harrington-Simpson,Carrot,34.73,39,Winter,2024-10-12,October,2024,1354.47
+79e565cb-05cd-4071-ad53-ac148d291148,Baker-Vazquez,Cauliflower,31.85,28,Winter,2023-10-23,October,2023,891.8
+ede563b9-e651-4be3-be95-e5d08b977c17,Bryant PLC,Potato,36.13,32,Year-Round,2025-03-19,March,2025,1156.16
+cf7ac921-4463-4041-90f5-158108a782b4,"Oneal, Kirk and Houston",Potato,30.96,48,Year-Round,2024-08-24,August,2024,1486.08
+2b6c2f69-37ff-4164-baf4-348144107b75,"Anderson, Cortez and Branch",Cabbage,21.45,23,Winter,2024-04-04,April,2024,493.35
+333c35b2-7a1d-4edf-84ab-33fa20b7cd29,"Lee, Clark and James",Pumpkin (Kaddu),15.63,30,Autumn/Winter,2023-03-20,March,2023,468.9
+5d470d7f-4563-47d4-b40e-f91406c1ed0a,Smith-Miller,Carrot,29.94,46,Winter,2024-05-17,May,2024,1377.24
+92679136-7584-47b0-821e-b361b338a892,Black and Sons,Cauliflower,35.19,25,Winter,2020-08-21,August,2020,879.75
+c00ba083-3f37-4695-bb85-45dbc4d16554,Hernandez Inc,Carrot,42.21,24,Winter,2022-01-25,January,2022,1013.04
+25ba382a-1dc4-462f-9f3d-02863a474d89,Anthony LLC,Tomato,44.22,46,Summer,2023-01-26,January,2023,2034.12
+ec8411ea-7fe3-4ec0-a3cc-80ae021b0e67,Norton-Wells,Onion,34.74,10,Year-Round,2022-07-19,July,2022,347.4
+17dfb9c1-2d62-4a88-b13b-2b91d514b5c9,Smith Group,Spinach (Palak),11.9,41,Winter,2023-04-29,April,2023,487.9
+85058671-007f-4a31-a56d-3439cedc2cf0,Salinas-Miller,Potato,38.8,47,Year-Round,2023-10-11,October,2023,1823.6
+fec01994-56ec-4faf-91fd-49780f51df73,Larson-Boyd,Cabbage,15.41,34,Winter,2024-11-16,November,2024,523.94
+10264a17-9c60-42ea-bcf6-e46879ae0d00,Johnson-Lawrence,Cabbage,15.09,50,Winter,2020-06-23,June,2020,754.5
+1e12cb52-9ebb-46c8-932e-96eab839003f,Smith Inc,Tomato,32.65,13,Summer,2023-10-30,October,2023,424.45
+da82a579-a404-4b25-aee0-128455fde3b8,Leonard LLC,Tomato,39.15,38,Summer,2024-10-02,October,2024,1487.7
+443947cb-8e62-4050-b408-bc039cbae13a,Young-Brown,Mint Leaves (Pudina),21.92,32,Winter,2022-09-04,September,2022,701.44
+f95503e1-3af7-4627-937d-2fdd651e4843,"Anderson, Mitchell and Jordan",Tomato,46.91,45,Summer,2022-07-28,July,2022,2110.95
+981c7d08-c625-4a27-9d57-8b8221b60bea,Lynch-Cole,Potato,34.4,50,Year-Round,2020-03-19,March,2020,1720.0
+60dee7e8-6a16-4195-96ee-9a04280364ab,Hall Inc,Cauliflower,44.38,45,Winter,2020-10-21,October,2020,1997.1
+2a46f057-a23d-456f-aa50-157601b86d45,"Rich, Clark and Roach",Carrot,25.08,10,Winter,2025-01-14,January,2025,250.8
+79da4e5b-e43b-475e-b726-dbb1d47f4017,"Mathis, Bean and Lee",Mint Leaves (Pudina),29.33,38,Winter,2021-11-09,November,2021,1114.54
+dd70329f-4a89-4d65-b3d5-4004e6d47cb4,"Douglas, White and Lopez",Cabbage,23.65,43,Winter,2020-12-22,December,2020,1016.95
+e4a198f8-30aa-4248-a270-697a91c7c25f,"Schneider, Alexander and Gomez",Onion,29.09,19,Year-Round,2023-03-27,March,2023,552.71
+79ae0e60-de18-4a73-9a47-58713cd5b5ad,Wagner-Andrews,Potato,25.62,35,Year-Round,2021-02-11,February,2021,896.7
+0fe5ff70-f2de-4f4c-82f9-6c61c34ac0ca,Merritt Inc,Pumpkin (Kaddu),29.71,47,Autumn/Winter,2022-03-28,March,2022,1396.37
+85d5d2d8-48e7-4b79-8cbc-f5c4b68b9f78,"Sanford, Miller and Bradford",Potato,29.35,37,Year-Round,2023-01-29,January,2023,1085.95
+691985e4-df7b-4571-8566-4079f92b3875,"Dudley, Price and Morris",Mint Leaves (Pudina),27.43,15,Winter,2024-11-14,November,2024,411.45
+4cdf9a0e-af19-430a-ad35-290f303ecd6f,Black-Ruiz,Cabbage,24.91,28,Winter,2023-11-01,November,2023,697.48
+e9fb35f3-069c-4af0-9ada-e2fbebee2d38,Guerrero Group,Tomato,48.12,14,Summer,2025-02-08,February,2025,673.68
+b6df966e-19df-4d61-92f5-d649e69af110,Goodman and Sons,Pumpkin (Kaddu),16.09,31,Autumn/Winter,2022-07-26,July,2022,498.79
+b94a95ba-0233-44f2-a858-c02a46b23079,"Jackson, Evans and Tucker",Cauliflower,34.75,26,Winter,2020-05-08,May,2020,903.5
+5fba02a8-3a4d-40cd-bab7-0f04cd4112fb,Matthews-Allison,Pumpkin (Kaddu),21.45,28,Autumn/Winter,2021-02-25,February,2021,600.6
+a05cc0fb-892e-4e46-a527-3b45701baf52,Mitchell-Maynard,Tomato,32.08,18,Summer,2024-01-04,January,2024,577.44
+ff23365d-d6b9-458b-8fc4-4f83666d5aaf,Adams Inc,Onion,23.06,50,Year-Round,2024-08-29,August,2024,1153.0
+d9836e34-ff64-44b6-8ca1-6b24e0249f5f,Wood PLC,Spinach (Palak),11.96,45,Winter,2022-11-27,November,2022,538.2
+63db376f-703b-49d1-b505-2a10caf5797a,Turner-Jones,Pumpkin (Kaddu),18.02,21,Autumn/Winter,2025-03-16,March,2025,378.42
+92d06246-d785-4a01-853b-f38266c25da6,Hall Inc,Potato,33.81,28,Year-Round,2023-12-22,December,2023,946.68
+994822a8-2967-42b7-af80-180f2041f019,Rodriguez Ltd,Pumpkin (Kaddu),27.1,11,Autumn/Winter,2022-08-24,August,2022,298.1
+f4da4ba7-df02-41a5-803a-88f9f0140252,Williams PLC,Cabbage,22.9,36,Winter,2021-12-29,December,2021,824.4
+362389ea-da23-4b52-a6ea-6ec1c2eddcf8,Hall and Sons,Spinach (Palak),11.59,37,Winter,2022-07-24,July,2022,428.83
+ba4cf5f7-1f99-464e-a00f-51dc32fcd5cf,Miles PLC,Cauliflower,47.65,40,Winter,2020-03-14,March,2020,1906.0
+a9a0504d-0b6f-4ab1-a9e9-bcd3bcc728ba,"Johnson, David and Gillespie",Potato,32.77,28,Year-Round,2021-07-31,July,2021,917.56
+31f41717-55e1-4fe7-8a10-f32fb606511f,Kelly Ltd,Pumpkin (Kaddu),29.96,26,Autumn/Winter,2023-08-12,August,2023,778.96
+6bd3cb60-e053-42b1-9e5a-717d070cd999,"Wilson, Green and Patrick",Pumpkin (Kaddu),24.78,38,Autumn/Winter,2022-08-27,August,2022,941.64
+0cb53043-b035-4d36-96ea-6b88f988567e,Brooks Group,Cauliflower,39.37,24,Winter,2023-08-26,August,2023,944.88
+12cb5530-fab7-4781-839f-8c159c8a87b6,Blankenship LLC,Cabbage,16.0,37,Winter,2020-03-15,March,2020,592.0
+58896ae6-8d0c-45c4-97e0-096c268638d7,"Smith, Erickson and Moore",Onion,30.41,19,Year-Round,2024-08-21,August,2024,577.79
+18757ac6-2134-4514-af79-fab0e1e61083,"Horton, Pena and Gonzalez",Tomato,46.25,41,Summer,2023-03-11,March,2023,1896.25
+17e77cf2-f49f-4250-a71a-5bdb26ae27a2,"Hunt, Jensen and Wolfe",Potato,38.0,34,Year-Round,2024-06-27,June,2024,1292.0
+bd9a7592-007c-4642-ad94-fb8b6381665c,Collins-Thompson,Tomato,47.11,12,Summer,2022-07-23,July,2022,565.32
+0a151973-5a02-4fa1-8453-b380f46ab22b,"Johnson, King and Butler",Spinach (Palak),14.39,21,Winter,2025-01-14,January,2025,302.19
+b5286665-46be-470d-a9a9-17bff0d9ac57,"Phillips, Rhodes and Combs",Onion,26.88,31,Year-Round,2024-09-26,September,2024,833.28
+361ade5e-f20d-443c-b78c-82091ef1ae7c,"Boyer, Gonzalez and Horn",Mint Leaves (Pudina),29.48,11,Winter,2024-11-09,November,2024,324.28
+854a572d-487c-41bc-97c1-9bbbceb085d5,"Boyd, Cuevas and Patterson",Tomato,48.0,27,Summer,2021-04-20,April,2021,1296.0
+1471476f-f523-4011-880e-73f949719459,Cook-Booker,Mint Leaves (Pudina),28.69,12,Winter,2021-09-04,September,2021,344.28
+b157cd91-6c86-444c-81d5-74c70b35ab6e,"Watson, Rivas and Snyder",Cabbage,18.93,18,Winter,2020-01-01,January,2020,340.74
+c4eb1d5a-f18b-494d-9ea1-4bf7d2f28f7d,Deleon-Sanchez,Onion,32.98,29,Year-Round,2024-08-18,August,2024,956.42
+68096429-8b12-4b00-9389-97b919533192,Bennett PLC,Cauliflower,43.22,40,Winter,2021-01-08,January,2021,1728.8
+5d79e490-f4f3-4626-87d1-fa9be9592982,Obrien PLC,Pumpkin (Kaddu),21.94,19,Autumn/Winter,2025-02-06,February,2025,416.86
+83ac4ab2-457a-4b27-84f5-58f90a37f66e,"Ortega, Mendez and Griffith",Pumpkin (Kaddu),21.84,11,Autumn/Winter,2024-08-08,August,2024,240.24
+de25529d-53c0-4de3-9fed-31e1912ffddb,Benjamin-Braun,Cabbage,24.02,19,Winter,2020-08-06,August,2020,456.38
+cfb9f652-f0d6-432d-9586-e6345e1b2739,"Hopkins, Peterson and Johnson",Tomato,48.44,42,Summer,2022-06-02,June,2022,2034.48
+fe811793-eba3-46f7-9b7d-f9986fdf7e6c,Adams-Coleman,Onion,31.59,38,Year-Round,2020-11-03,November,2020,1200.42
+18c55e5c-cd39-42ae-8066-a3495886f266,"Smith, Hull and Perez",Cabbage,19.95,32,Winter,2022-03-13,March,2022,638.4
+6a086984-a436-4385-8c04-c463e19b2f7c,"Leonard, Patterson and Austin",Pumpkin (Kaddu),24.43,34,Autumn/Winter,2024-10-02,October,2024,830.62
+d325faf9-5b29-49c4-9345-2f42d3f96513,Prince LLC,Spinach (Palak),10.37,11,Winter,2023-02-02,February,2023,114.07
+5fe379d3-e586-480f-a885-b870c8b046ec,Rodriguez Group,Potato,38.56,33,Year-Round,2023-09-02,September,2023,1272.48
+a9cbd86c-8e66-48a8-84be-7fcb726b2f3f,Allen Inc,Cauliflower,44.01,38,Winter,2024-07-01,July,2024,1672.38
+34f1a881-8dba-4080-8d71-735e09f15085,"Marquez, Hicks and Preston",Carrot,44.73,31,Winter,2021-10-27,October,2021,1386.63
+1a552256-f600-4232-a869-ad0a479e4bd7,Cisneros-Skinner,Coriander Leaves (Dhaniya),22.14,25,Winter/Spring,2022-05-02,May,2022,553.5
+9878f216-22b7-4080-ae8e-e8b190ec75a9,"Phillips, Smith and Mason",Pumpkin (Kaddu),18.72,15,Autumn/Winter,2020-02-27,February,2020,280.8
+88817c0e-fb62-4616-ab04-1c715888ba90,"Brown, Hurley and Logan",Carrot,26.85,43,Winter,2022-09-22,September,2022,1154.55
+f445e365-80e3-4381-94c5-25d125a6a4f9,"Clark, Allen and Atkins",Spinach (Palak),11.56,43,Winter,2020-01-25,January,2020,497.08
+945fde33-af8d-42fc-8ae0-a1a976159ad6,Duran-Frederick,Mint Leaves (Pudina),29.81,17,Winter,2023-10-14,October,2023,506.77
+37722317-7b34-464c-a3c3-85ba8172032b,Perez PLC,Spinach (Palak),14.72,30,Winter,2021-05-03,May,2021,441.6
+861b4f97-1465-4173-b436-fb7d5a329d1a,Foster LLC,Pumpkin (Kaddu),26.87,16,Autumn/Winter,2025-01-25,January,2025,429.92
+292b52b5-4431-4414-a161-c8d19afe6bd4,Ritter-Collins,Cauliflower,34.16,36,Winter,2020-08-26,August,2020,1229.76
+de5f7f73-1d17-4878-8416-72624cf0b45e,Blanchard Ltd,Potato,30.41,17,Year-Round,2020-11-14,November,2020,516.97
+cc44a606-9688-4ee9-a486-259f7f25f627,Martinez-Nelson,Tomato,30.78,23,Summer,2020-06-30,June,2020,707.94
+2db880d6-fb93-4f86-9efc-617bce8bc1de,"Cochran, Owen and Moreno",Coriander Leaves (Dhaniya),23.95,29,Winter/Spring,2023-12-09,December,2023,694.55
+f3d87a1c-4343-427a-8e49-7e10409e43c6,Wheeler-Pena,Potato,34.71,19,Year-Round,2022-04-09,April,2022,659.49
+71008d89-ac61-4afb-b0df-105a04545276,"Montgomery, Mckay and Miranda",Carrot,30.43,49,Winter,2021-05-11,May,2021,1491.07
+5e4313c6-ce89-4901-bba2-40182e243ebf,"Bray, Shepherd and Bailey",Coriander Leaves (Dhaniya),15.97,16,Winter/Spring,2020-11-27,November,2020,255.52
+9fc044ec-edfb-456b-b9ec-4eea18fb1acc,Medina and Sons,Cabbage,15.61,11,Winter,2024-12-25,December,2024,171.71
+c004b891-df12-4077-94a6-fd2aa56c8ec3,Gonzales-Burke,Cauliflower,43.48,10,Winter,2024-10-09,October,2024,434.8
+421eba64-62ce-45db-99cf-5d07832b5322,Thomas LLC,Pumpkin (Kaddu),24.58,33,Autumn/Winter,2024-05-04,May,2024,811.14
+eeb81c5e-6af8-4b05-86f7-55279919fd3b,"Nolan, Huff and Young",Cauliflower,44.37,27,Winter,2021-03-27,March,2021,1197.99
+5f874102-dddf-4c15-acbc-8b96fc370f8b,Johnson and Sons,Pumpkin (Kaddu),15.18,24,Autumn/Winter,2024-07-15,July,2024,364.32
+e689db73-1973-4969-b215-985674f22aac,Clark Inc,Potato,26.81,43,Year-Round,2021-03-18,March,2021,1152.83
+c5febf8a-1c74-41ea-8ef8-f1f44e84eef8,Watson-Bond,Pumpkin (Kaddu),17.48,14,Autumn/Winter,2021-03-12,March,2021,244.72
+66efee34-e59e-4a87-bd33-b67c7ce5c23c,"Graves, Mckee and Anderson",Coriander Leaves (Dhaniya),24.45,12,Winter/Spring,2023-01-10,January,2023,293.4
+16c7b1de-66c5-4644-a041-aa5220dd8e6e,Diaz Group,Onion,29.69,11,Year-Round,2021-06-10,June,2021,326.59
+454a18f5-b45f-4a36-9227-de20bbe90a12,Harris-Parker,Mint Leaves (Pudina),27.6,31,Winter,2022-12-13,December,2022,855.6
+c0989b48-7f02-4526-a5b8-628f4108a3a3,"Wright, Patterson and Jones",Carrot,40.6,34,Winter,2021-02-24,February,2021,1380.4
+644ec5a4-c1b8-42d4-a399-8e6d01a1eefd,"Knight, Copeland and Nelson",Pumpkin (Kaddu),26.02,20,Autumn/Winter,2021-04-02,April,2021,520.4
+14cf9bcb-f259-4cfa-8458-2f9b0e632749,"Braun, Marquez and Fowler",Spinach (Palak),14.03,38,Winter,2020-03-13,March,2020,533.14
+0373cfc2-165b-43e5-b409-6ec7520cd41c,Bender and Sons,Potato,20.42,28,Year-Round,2021-08-26,August,2021,571.76
+d76a7c37-1365-4282-93ce-898d803b8005,"Snow, Martinez and Franklin",Coriander Leaves (Dhaniya),20.41,21,Winter/Spring,2022-02-05,February,2022,428.61
+74c0156f-22c9-46e9-84fa-e6b316cc5631,Mahoney Inc,Potato,33.93,26,Year-Round,2023-03-11,March,2023,882.18
+7e1d32d5-cd03-4e27-84cb-fd50ce3f1c46,Maldonado-Anderson,Pumpkin (Kaddu),15.81,44,Autumn/Winter,2020-10-21,October,2020,695.64
+8ea2ab89-d76c-43f6-a41d-0b07aec69b01,James-Moss,Carrot,36.49,35,Winter,2021-03-23,March,2021,1277.15
+8f17e937-110e-4d17-adcf-4e718762a9f0,Walker-Short,Potato,36.25,15,Year-Round,2022-03-02,March,2022,543.75
+a56389a9-9efb-449a-875d-f3d03e578f7d,Snyder-Booker,Potato,27.5,15,Year-Round,2023-08-27,August,2023,412.5
+f559f38c-a2b1-4ced-badc-16505c36215b,"Steele, Hall and Sharp",Potato,37.59,26,Year-Round,2020-10-24,October,2020,977.34
+395e7d46-7b6b-486b-ae8e-b0976294f214,"Parks, Harper and Daniels",Pumpkin (Kaddu),18.24,31,Autumn/Winter,2024-06-23,June,2024,565.44
+f4959481-03f7-4951-ab34-7f72023c58a2,"Marsh, Parrish and Moss",Spinach (Palak),13.12,24,Winter,2022-02-21,February,2022,314.88
+cba3bdd3-2bd4-4cb3-9bc6-ca2f19249c32,Johnson LLC,Onion,23.63,35,Year-Round,2022-07-16,July,2022,827.05
+1cffaee5-15c7-4ea2-adbd-0daaa0f55715,"Boyle, Russell and Lee",Cabbage,15.55,28,Winter,2020-03-18,March,2020,435.4
+9a09f43f-2e3e-4f81-b878-1e32193329e3,Oneill and Sons,Mint Leaves (Pudina),20.1,27,Winter,2023-01-31,January,2023,542.7
+5b7ce74e-5681-4daf-b7c0-a960a5b7584c,Mitchell Ltd,Tomato,35.71,26,Summer,2020-11-25,November,2020,928.46
+68e0ce73-c895-47b3-9866-bbbc8d052684,Jones PLC,Mint Leaves (Pudina),26.51,31,Winter,2020-09-18,September,2020,821.81
+18c23a92-4f44-4b73-91e5-ccd365432f4f,"Parrish, Wilson and Rhodes",Cauliflower,32.18,16,Winter,2025-03-15,March,2025,514.88
+840c2e58-5bcc-4cbe-a57b-b00e183bfd40,Ferguson-Bright,Mint Leaves (Pudina),27.23,40,Winter,2023-12-22,December,2023,1089.2
+7b8476bc-d740-412c-95b5-6133911508db,Gonzales PLC,Spinach (Palak),14.86,35,Winter,2023-09-04,September,2023,520.1
+8fe9ed65-7fe6-42fa-ade8-7f7672a81c20,Love-Griffin,Carrot,33.71,44,Winter,2021-02-05,February,2021,1483.24
+094689e4-0458-445b-b946-f823bddb0a19,"Edwards, Sanchez and Ellis",Carrot,33.86,46,Winter,2022-09-10,September,2022,1557.56
+7f7a7b65-21b1-4764-be14-3afa1c72a780,"Sims, Gaines and Diaz",Potato,20.96,25,Year-Round,2023-08-25,August,2023,524.0
+8e0bedc4-e709-493f-9a98-491b13e4c13b,Taylor-Fry,Pumpkin (Kaddu),22.62,36,Autumn/Winter,2022-10-31,October,2022,814.32
+af2c0fb4-b27f-4479-80aa-efa40f44ce4e,Lee-Colon,Coriander Leaves (Dhaniya),22.63,26,Winter/Spring,2022-02-22,February,2022,588.38
+b6214211-c740-4d80-9b2a-61256cde332c,Hernandez-Potts,Onion,21.22,50,Year-Round,2022-12-04,December,2022,1061.0
+f4893db0-a2dd-4924-a59e-8f3d04d3d33d,"Vargas, Meza and Brooks",Cabbage,24.56,16,Winter,2024-09-03,September,2024,392.96
+6484a7cd-a206-4af3-bba8-1a64077b3fc6,Reed-Conrad,Cauliflower,31.02,14,Winter,2024-05-07,May,2024,434.28
+baaa7514-06b1-453b-b221-f20a90753796,Torres PLC,Carrot,25.39,20,Winter,2023-01-18,January,2023,507.8
+e239e90f-cebc-4c92-859f-aa1668e9874d,Cruz Ltd,Coriander Leaves (Dhaniya),20.6,19,Winter/Spring,2023-12-16,December,2023,391.4
+dbd79d4d-418c-43fb-bf18-1946a08c5b20,"Holder, Rice and Humphrey",Spinach (Palak),14.25,33,Winter,2023-12-02,December,2023,470.25
+04b5da7a-676f-4537-80c4-460787c677c6,Johnson Ltd,Carrot,42.15,21,Winter,2024-09-08,September,2024,885.15
+a92e7656-f473-4334-9e57-aa53c1071106,Lee and Sons,Spinach (Palak),10.98,11,Winter,2023-12-02,December,2023,120.78
+d5c38752-df16-4c3e-acfb-89fae937230b,Hendricks-Alvarez,Carrot,38.69,24,Winter,2025-01-24,January,2025,928.56
+31029618-94ab-4040-a516-aaa35d426fcc,Wright Inc,Spinach (Palak),12.58,20,Winter,2022-09-08,September,2022,251.6
+dfb58b64-38ac-420d-91ae-6b2c8080a3c5,Rush Ltd,Cauliflower,30.19,45,Winter,2020-09-14,September,2020,1358.55
+34d31f34-064c-4a79-995c-06f67670430b,"Moore, Guzman and Barton",Carrot,40.44,42,Winter,2025-03-21,March,2025,1698.48
+9be412bc-2eeb-4b99-9502-ff3a14dbb140,"Hunt, Carey and Richardson",Potato,27.31,42,Year-Round,2024-07-22,July,2024,1147.02
+47e6bdb9-1c05-4a17-b57f-40ddd20ce02c,"Jones, Martinez and Lawson",Mint Leaves (Pudina),24.14,42,Winter,2020-01-10,January,2020,1013.88
+7b27e0e9-1992-49c6-a8a9-b2a4309036d8,"Donovan, Watts and Luna",Cabbage,23.36,25,Winter,2020-04-05,April,2020,584.0
+3b9d833a-4099-4aa0-a6a5-e716d3f97e1c,Cardenas-Weber,Spinach (Palak),11.67,22,Winter,2025-03-18,March,2025,256.74
+fad4cad2-84cb-49a6-b6a6-e0d535674ac4,Morrison Inc,Tomato,41.27,16,Summer,2022-06-13,June,2022,660.32
+4b708208-caf1-464f-8682-49f5fc957ccb,Acosta-Torres,Tomato,48.03,46,Summer,2024-03-28,March,2024,2209.38
+64f45162-8b3a-4e7c-b958-a3818bbcb150,Davis PLC,Carrot,35.72,47,Winter,2020-08-08,August,2020,1678.84
+b760a712-f1c8-4217-81f5-094a57472559,"Mcpherson, Benson and Moon",Cauliflower,34.03,37,Winter,2022-04-25,April,2022,1259.11
+ed9cae53-7277-462f-b7b2-a21d9a195237,Lee LLC,Spinach (Palak),12.88,30,Winter,2023-07-03,July,2023,386.4
+438fb576-bb64-4766-8883-83d7a9d05a27,"Gonzalez, Nielsen and Lee",Carrot,33.01,10,Winter,2021-07-27,July,2021,330.1
+c0c3a225-645c-4e9d-a6f1-8d35d369c6bf,Roberts Ltd,Cabbage,21.63,31,Winter,2023-06-25,June,2023,670.53
+a722b01d-b39d-432c-bfa8-3ce1565edbad,"Scott, Garrison and Johnson",Coriander Leaves (Dhaniya),15.41,50,Winter/Spring,2023-09-28,September,2023,770.5
+138d5837-4d3d-4190-81eb-93770e9875f7,"Gonzalez, Fields and Rogers",Cabbage,23.02,15,Winter,2022-11-30,November,2022,345.3
+44ce6a50-dc45-47dc-9871-673f3cd9ca32,"Booth, Perez and Hernandez",Carrot,26.12,32,Winter,2020-11-06,November,2020,835.84
+ad739266-1f0f-4e94-9bc2-0fc050cb4f03,Fields Group,Mint Leaves (Pudina),21.68,36,Winter,2021-06-01,June,2021,780.48
+776799d7-5c3b-4e38-9b46-53ec6d2e75d4,Duran-Fernandez,Potato,23.54,37,Year-Round,2021-01-25,January,2021,870.98
+6c9fb7e1-794f-474c-8bd5-c4c1d640d254,Greene-Mejia,Mint Leaves (Pudina),27.02,35,Winter,2023-12-02,December,2023,945.7
+1cda3553-a738-4b3c-a809-7a2fb377ffb9,"Luna, Davis and Wade",Pumpkin (Kaddu),19.85,37,Autumn/Winter,2023-12-18,December,2023,734.45
+561a6b8b-a36f-4034-93c9-0a23801e0806,"Kerr, Thompson and Smith",Cauliflower,42.25,10,Winter,2022-01-10,January,2022,422.5
+1fba0092-a450-47f3-b217-a4e2030815a7,Johnson-Brown,Pumpkin (Kaddu),25.34,39,Autumn/Winter,2022-08-29,August,2022,988.26
+8165ba93-6f54-49fa-a839-fde49d153c88,Bradford Group,Carrot,31.03,16,Winter,2024-02-23,February,2024,496.48
+7e70213d-ae93-4bac-a3d8-928e3af43604,"Taylor, Barry and Barker",Cauliflower,39.38,48,Winter,2022-11-04,November,2022,1890.24
+ada5332a-c85f-4e16-b0d0-5810d6060be4,"Williams, Rodriguez and Mitchell",Cabbage,19.01,17,Winter,2023-12-26,December,2023,323.17
+fe94054d-2263-450f-9676-c88b95988029,Aguirre-Owens,Tomato,35.49,36,Summer,2020-09-02,September,2020,1277.64
+070e0e2d-c394-49db-84cb-07e5a268e520,"Mcknight, Gonzalez and Esparza",Coriander Leaves (Dhaniya),17.65,24,Winter/Spring,2020-10-04,October,2020,423.6
+a1d02ead-0d9a-4520-b276-6c2382402efb,Campbell Inc,Cauliflower,37.86,11,Winter,2024-09-26,September,2024,416.46
+7ab9560d-4c1b-4822-921e-c3f22ac273be,Conrad-Cooper,Cabbage,15.46,21,Winter,2025-02-11,February,2025,324.66
+6d1c3499-ffd1-4113-b363-53bbe9420381,Nash-Smith,Pumpkin (Kaddu),16.61,48,Autumn/Winter,2021-02-01,February,2021,797.28
+82fc751f-f49e-4560-8d37-c43311ea2234,"Webb, Knight and Owens",Potato,32.24,31,Year-Round,2023-06-03,June,2023,999.44
+fee44737-5a1a-4f06-bd4b-4be0613c5b93,Garcia-Gibson,Potato,25.41,12,Year-Round,2023-06-27,June,2023,304.92
+39c334b9-b56b-4e53-bb15-aeaeaa1f61ec,Walker-Burton,Spinach (Palak),10.54,46,Winter,2024-10-12,October,2024,484.84
+b3c41f7a-5951-48ee-9120-8fc80789b6da,"Atkins, Hernandez and Moore",Spinach (Palak),13.38,40,Winter,2022-02-24,February,2022,535.2
+3edd4b87-afbc-4b8e-ba7f-a0ed4f3a0b19,"Reese, Williams and Frye",Coriander Leaves (Dhaniya),20.4,46,Winter/Spring,2024-08-26,August,2024,938.4
+04f3d1ad-dc23-441e-be7b-1794d8347dd6,Leonard PLC,Carrot,32.49,27,Winter,2020-06-12,June,2020,877.23
+e537f55f-204c-422b-bd8c-44c85b31b81f,Benitez-Jackson,Tomato,38.79,45,Summer,2024-12-22,December,2024,1745.55
+295ca139-f0e7-47e0-8323-070cbfec79bd,Greer Ltd,Mint Leaves (Pudina),29.25,21,Winter,2024-07-27,July,2024,614.25
+fdb5e7b3-6233-4fa9-8b29-8444688e91b4,"Myers, Harrison and Williams",Carrot,36.53,49,Winter,2023-06-16,June,2023,1789.97
+c2cc44e5-b701-48c3-b13c-34ced8118676,Curry-Taylor,Tomato,49.76,20,Summer,2023-05-30,May,2023,995.2
+43344d6b-dc19-4b15-825e-a83c90eac8bc,Hubbard Inc,Carrot,38.05,50,Winter,2022-12-22,December,2022,1902.5
+d86bd939-ea31-4af0-880f-889606afc006,Thomas Ltd,Cabbage,16.75,50,Winter,2022-10-09,October,2022,837.5
+e3757985-e869-46a7-9e62-4d09246881c4,Krause-Wilson,Cabbage,21.62,29,Winter,2025-01-11,January,2025,626.98
+321807f1-42a1-4f4d-adb8-bbd998c97769,"Fuentes, Tucker and Murphy",Onion,20.77,38,Year-Round,2020-01-25,January,2020,789.26
+d2e057c0-f6c9-4e8b-868e-71a570e6555e,Howard-Hampton,Mint Leaves (Pudina),24.08,17,Winter,2021-01-19,January,2021,409.36
+ec0266d3-65c5-4f4c-ad0c-4606453bd1aa,Brady Ltd,Mint Leaves (Pudina),25.55,13,Winter,2022-09-22,September,2022,332.15
+7c26c8d1-72ad-4125-9298-a7262efc4217,"Hamilton, Walsh and Jordan",Mint Leaves (Pudina),25.1,36,Winter,2022-06-14,June,2022,903.6
+250b6c74-6e77-43b7-b5ba-b3a82a8c9f00,Ramos-Swanson,Potato,37.71,21,Year-Round,2023-07-29,July,2023,791.91
+904268c0-b1cc-4e2e-a7be-64a9a8e7b21e,"Mills, Taylor and Soto",Cabbage,15.22,34,Winter,2023-11-24,November,2023,517.48
+25263b49-bde5-47a6-853f-f822ec770672,Hardin-Coleman,Spinach (Palak),13.79,15,Winter,2022-09-14,September,2022,206.85
+98467148-4463-4da9-9e79-32da648c9fb2,"Gonzales, Rogers and Fuentes",Pumpkin (Kaddu),20.23,13,Autumn/Winter,2022-02-08,February,2022,262.99
+9426baaa-b11c-4a2c-84bd-0d7110a7fbd4,"Rivers, Newton and Wilson",Mint Leaves (Pudina),22.07,17,Winter,2023-01-10,January,2023,375.19
+aec8b04e-1ce6-4c90-85b4-790e12e53ffd,"White, White and Hill",Tomato,30.68,43,Summer,2024-12-09,December,2024,1319.24
+8382806a-31c1-42f2-94ca-4e8504458d58,Diaz Ltd,Mint Leaves (Pudina),28.34,13,Winter,2024-02-07,February,2024,368.42
+aa089b9f-5b5b-43cd-ae1d-6dbab3a4ca47,"Collins, Rodriguez and Garcia",Tomato,32.65,50,Summer,2025-03-04,March,2025,1632.5
+de32e81d-4015-4304-9824-7750b92a1ee3,Wood Inc,Carrot,34.49,10,Winter,2021-03-14,March,2021,344.9
+189533b8-deef-46ac-a9e6-4a6b51efe434,Gibson PLC,Spinach (Palak),10.41,15,Winter,2022-06-25,June,2022,156.15
+86b0b932-2c36-4d76-8c25-043e7748a4d5,Jones-Dickerson,Cauliflower,35.13,30,Winter,2024-10-30,October,2024,1053.9
+6d43fcac-b388-4528-8474-ee70baf9c9f2,Barker-Hays,Cauliflower,35.73,11,Winter,2025-01-23,January,2025,393.03
+fa5edf2f-037c-4cd2-92be-d28b16ae6d53,Morrison-Bowman,Potato,34.57,48,Year-Round,2024-05-07,May,2024,1659.36
+0fa54dda-80dc-4b43-9403-3ee9f21a0295,"Murphy, West and Baxter",Spinach (Palak),12.33,35,Winter,2024-01-09,January,2024,431.55
+417b20c4-02c9-4780-9002-f6e33e8d159a,Ramsey Inc,Pumpkin (Kaddu),26.68,18,Autumn/Winter,2021-10-29,October,2021,480.24
+79871076-c479-467c-b7e7-1f0ff8d988a9,Foster and Sons,Mint Leaves (Pudina),25.58,50,Winter,2023-12-16,December,2023,1279.0
+226ac4c6-ae6c-4504-9817-e9d652ac74ee,Becker-Burnett,Cauliflower,46.16,37,Winter,2024-01-04,January,2024,1707.92
+dff2de31-5511-4f33-bd52-1154a9d4fddc,"Hendricks, West and Camacho",Potato,32.81,22,Year-Round,2021-09-01,September,2021,721.82
+28a71112-fca6-48cb-9a83-192cc62d13be,"Johnston, Lopez and Bell",Onion,33.11,18,Year-Round,2023-01-26,January,2023,595.98
+57c19b01-0b39-4423-984f-dbe381a84261,"Gregory, Curtis and Guzman",Carrot,44.41,18,Winter,2023-10-25,October,2023,799.38
+f5b44f61-2574-42d0-ad9e-99713e54bbe5,Alexander-King,Spinach (Palak),13.63,24,Winter,2020-03-06,March,2020,327.12
+cd719141-529d-4d13-b950-afa1db0b1f3c,Garrett-Thomas,Coriander Leaves (Dhaniya),16.91,34,Winter/Spring,2021-11-20,November,2021,574.94
+cfb41067-89f9-40bd-b5f8-f6a026fd6492,Walker-Carter,Onion,32.13,45,Year-Round,2023-08-03,August,2023,1445.85
+fb4251a3-fd3a-416f-8009-ad276433da0a,"Burns, Rodriguez and Wright",Potato,30.31,22,Year-Round,2024-01-19,January,2024,666.82
+dee82b23-7107-4d45-84c1-52af9826c68f,Walter and Sons,Tomato,38.87,11,Summer,2024-11-15,November,2024,427.57
+72e3ccad-4247-4055-9aae-98ab408f0f42,"Chambers, Hoover and Daniels",Mint Leaves (Pudina),21.45,45,Winter,2025-01-16,January,2025,965.25
+0a4d2a10-f4d7-4d28-bf7c-0662ac02b70e,Gates-Wright,Tomato,31.94,19,Summer,2020-08-04,August,2020,606.86
+131a6c70-2ab6-4662-a70f-936f3be74858,Cline Ltd,Pumpkin (Kaddu),20.68,24,Autumn/Winter,2020-07-24,July,2020,496.32
+17ccb7e4-0099-4e86-896e-7df5757e1fbd,Wong Group,Coriander Leaves (Dhaniya),15.15,37,Winter/Spring,2022-10-05,October,2022,560.55
+2a1fee4f-d997-4a86-9b0e-95ccf506b1b2,Ryan Ltd,Tomato,42.39,36,Summer,2020-06-08,June,2020,1526.04
+26480634-4a65-442c-ba77-6c41d5fda837,"Macias, Rivera and Perry",Spinach (Palak),14.22,18,Winter,2024-07-20,July,2024,255.96
+a3b20990-134c-494f-aa01-d1a3e5a6e0b7,"Wheeler, Williams and Herrera",Tomato,45.7,33,Summer,2021-05-09,May,2021,1508.1
+1c68fb7d-83b9-4e95-9676-b424576718de,Henderson-Cohen,Onion,30.41,47,Year-Round,2020-11-23,November,2020,1429.27
+1331f6fd-5c33-4dc2-8d22-be049158a896,Gray PLC,Tomato,49.23,42,Summer,2025-01-01,January,2025,2067.66
+4ab25736-fa68-41dd-9a39-902a23b8be07,Anderson-Carr,Potato,25.46,10,Year-Round,2021-02-14,February,2021,254.6
+161c21d6-d25a-45c2-9212-cf804a35c983,"Garcia, Rodriguez and Watson",Potato,21.57,29,Year-Round,2020-09-15,September,2020,625.53
+247a26d3-dc06-49d6-9f8a-a29bd3ea154b,Greene-Ross,Onion,28.92,10,Year-Round,2021-05-18,May,2021,289.2
+a5b8e2a0-5d48-4dd3-9d79-17390ca45547,"Gordon, Johnson and Acosta",Coriander Leaves (Dhaniya),18.14,44,Winter/Spring,2024-02-10,February,2024,798.16
+ce26056e-0611-4754-a50e-fea4f10236aa,"Pitts, Baker and Kirby",Carrot,31.39,30,Winter,2023-05-16,May,2023,941.7
+b7ab102d-6d27-4616-baf1-cdbc12ffe183,Sweeney Ltd,Carrot,30.54,46,Winter,2020-11-13,November,2020,1404.84
+9bb5fc49-e96a-469d-b6ce-dc051ab29d70,Bryant-Townsend,Coriander Leaves (Dhaniya),15.6,30,Winter/Spring,2022-01-30,January,2022,468.0
+7ef1047b-ccf7-4c6e-b1ac-e794554de924,"Jones, Lee and Hill",Tomato,43.92,49,Summer,2025-01-13,January,2025,2152.08
+c2c12891-88b7-4ba2-858d-f62ef96fd74b,Brown LLC,Pumpkin (Kaddu),25.67,22,Autumn/Winter,2021-10-27,October,2021,564.74
+5196d922-946b-4e4e-9cdd-8b924d27a165,"Reid, Weber and Obrien",Tomato,47.06,34,Summer,2024-11-18,November,2024,1600.04
+96ac6029-0797-41c2-a0be-c26b613ac4fe,Morales PLC,Cabbage,19.8,30,Winter,2022-07-09,July,2022,594.0
+6704549a-66ab-4a01-a82a-b56e65964210,Snow-Davis,Onion,21.95,20,Year-Round,2020-02-16,February,2020,439.0
+fef8b6cd-dd29-481b-a04f-c46ade3afcfc,Jensen PLC,Cabbage,19.75,20,Winter,2021-10-21,October,2021,395.0
+ad048ec1-4e62-455c-983b-de6ef677a1a8,"Schultz, Johnston and Turner",Pumpkin (Kaddu),29.0,15,Autumn/Winter,2022-10-03,October,2022,435.0
+13d3c077-6ccc-4624-820e-9e1a3ec9ea53,Buchanan-Taylor,Coriander Leaves (Dhaniya),16.53,18,Winter/Spring,2020-12-29,December,2020,297.54
+340c6571-472d-41ce-ad43-36b671e2d62e,"Robles, Donovan and Miller",Onion,26.55,14,Year-Round,2023-11-17,November,2023,371.7
+ad3755d3-c7cf-4054-aec2-0e831bdc099b,Bradley-Gibbs,Cabbage,22.89,44,Winter,2024-07-16,July,2024,1007.16
+729118d4-ccd4-45e6-b80a-9acab8e2d867,Tran Ltd,Cauliflower,42.19,31,Winter,2021-07-19,July,2021,1307.89
+a3c5806c-3e8b-4719-9ddb-e45f93cc188b,Thomas-Marshall,Spinach (Palak),13.74,31,Winter,2022-05-03,May,2022,425.94
+cff37a42-95a4-4740-9a5e-57540baee239,Mccarthy-Goodwin,Cauliflower,38.79,28,Winter,2022-03-25,March,2022,1086.12
+9ce4ada7-4b44-45b4-813c-fe15b3ee76d0,Rose PLC,Tomato,43.54,49,Summer,2024-03-04,March,2024,2133.46
+bb2ea4eb-3a74-4bc0-8c6e-eec644262f2e,Ramsey Group,Cauliflower,46.39,27,Winter,2024-03-11,March,2024,1252.53
+43f9b41c-1d8b-4e80-9a51-fe0f38b54593,Anderson Group,Tomato,30.39,28,Summer,2022-05-23,May,2022,850.92
+f1b13654-f644-4dc1-9c33-dff840cf81b6,"Frost, Adams and Ryan",Onion,31.15,11,Year-Round,2021-12-23,December,2021,342.65
+2248ca14-11e1-4afa-a31f-ac5a6a69ab38,Santiago-Williams,Spinach (Palak),12.39,23,Winter,2024-08-26,August,2024,284.97
+d5a78537-f478-4621-87f2-88ba554b25fb,Johnson-Miller,Pumpkin (Kaddu),27.13,49,Autumn/Winter,2020-11-04,November,2020,1329.37
+2f51c87b-379f-4694-bf16-1a1414b027a0,"Proctor, Mills and Ho",Carrot,37.77,47,Winter,2023-04-02,April,2023,1775.19
+f54760da-d85e-41cf-80c1-54b67ac703a7,Ellis-Simon,Mint Leaves (Pudina),26.08,25,Winter,2024-06-19,June,2024,652.0
+66ae20be-40fb-4dde-9aa1-32e525a42f51,Fields Group,Cauliflower,42.77,28,Winter,2024-10-26,October,2024,1197.56
+17060440-5dfb-4bdf-973b-f4a3e27e188e,"Fry, Herman and Stevens",Mint Leaves (Pudina),23.37,42,Winter,2022-07-08,July,2022,981.54
+56beb172-b7d6-46b3-aff5-5eda2b098c76,"Smith, Boyd and Graham",Pumpkin (Kaddu),29.33,50,Autumn/Winter,2023-07-09,July,2023,1466.5
+4c41e701-fa3b-4f6d-a935-a4042ca1afcd,"Hamilton, Fox and Lewis",Coriander Leaves (Dhaniya),23.35,14,Winter/Spring,2023-03-25,March,2023,326.9
+424d09de-99e5-42ed-98e2-8fe9682f2762,Harrison-Harrington,Coriander Leaves (Dhaniya),21.05,16,Winter/Spring,2024-02-22,February,2024,336.8
+adc74d39-480f-416c-9e00-0de2f377d2fa,Rowe-Strickland,Cabbage,20.04,32,Winter,2023-04-11,April,2023,641.28
+3d0174c6-b122-4235-aa65-f22140f8039b,Hernandez-Green,Potato,31.61,21,Year-Round,2020-02-28,February,2020,663.81
+ec1c5a99-d9a2-4112-82bf-173575d1d4d9,"Gutierrez, Martinez and Soto",Onion,25.53,33,Year-Round,2024-06-21,June,2024,842.49
+baf1f16e-fe0a-4194-b245-7863c84b1b0a,Jimenez PLC,Mint Leaves (Pudina),23.49,44,Winter,2024-08-02,August,2024,1033.56
+6d972716-7580-462c-9d4e-9a44c1e5174d,Sutton-Osborne,Tomato,42.95,19,Summer,2020-04-08,April,2020,816.05
+6148ca4f-1dee-4e9b-874b-55526ade1d49,"Nguyen, Schneider and Joseph",Coriander Leaves (Dhaniya),23.91,25,Winter/Spring,2021-04-24,April,2021,597.75
+3ded0255-126c-4b3e-a3ca-04b503344ad8,"Clark, Armstrong and Hansen",Cauliflower,36.45,10,Winter,2020-10-23,October,2020,364.5
+38574f34-6cd5-4e2d-a26e-8100f11bdbe5,Stevens LLC,Pumpkin (Kaddu),21.3,39,Autumn/Winter,2023-10-22,October,2023,830.7
+523bb2b7-686b-4788-a169-78d5782fbb65,Raymond-Hernandez,Carrot,28.54,43,Winter,2023-05-04,May,2023,1227.22
+71a2f1a7-474f-4c30-9c2a-92b4d3eae925,Brown-Cunningham,Coriander Leaves (Dhaniya),20.76,33,Winter/Spring,2022-10-10,October,2022,685.08
+17e3624a-32ed-4997-9af1-6e79898a211b,Aguilar LLC,Cauliflower,43.13,39,Winter,2020-03-23,March,2020,1682.07
+faa058b6-bff9-4f0c-8607-00a76c736608,Reynolds-Flores,Mint Leaves (Pudina),25.39,27,Winter,2024-04-21,April,2024,685.53
+cdbb9195-fdab-41db-8502-885dfe1347aa,"Trujillo, Ball and Small",Coriander Leaves (Dhaniya),23.58,34,Winter/Spring,2024-07-30,July,2024,801.72
+1ddeff51-55a8-4905-b467-e99f3b5e44f5,"Duke, Hickman and Murray",Cauliflower,30.06,11,Winter,2021-09-16,September,2021,330.66
+f00876ef-7512-45aa-8273-9b2102b1a17f,Glover-Leon,Pumpkin (Kaddu),27.18,10,Autumn/Winter,2020-11-29,November,2020,271.8
+4b864033-f865-4ed6-80ef-5ff2a2c08ca5,"Thomas, Hill and Garcia",Pumpkin (Kaddu),18.26,17,Autumn/Winter,2024-06-05,June,2024,310.42
+30e95072-e2dc-4e58-9378-fcfb1a30c70a,Dixon PLC,Onion,27.91,28,Year-Round,2021-06-25,June,2021,781.48
+6db1a82f-dec7-4f52-82a7-8b7bb542ea1a,Ward-Moore,Carrot,33.2,32,Winter,2024-09-05,September,2024,1062.4
+0ed5aa3b-e383-4d83-b7b1-7ce2c1b322e4,Williams-Carroll,Cabbage,22.17,32,Winter,2021-01-21,January,2021,709.44
+5794b06e-262a-40ec-9fbf-0ae2d12608c9,"Mendez, Wall and Daniels",Cauliflower,35.43,24,Winter,2024-08-13,August,2024,850.32
+1dd46046-f248-4746-8426-f8f689dc342f,Davis LLC,Potato,30.04,38,Year-Round,2024-08-01,August,2024,1141.52
+858f8199-7d13-44ab-93db-9a8816f9c644,Paul Group,Onion,30.45,32,Year-Round,2022-11-18,November,2022,974.4
+e40985a3-465c-4283-94ff-079732cc29c0,Cook-Watson,Pumpkin (Kaddu),16.2,43,Autumn/Winter,2020-09-21,September,2020,696.6
+75880edf-4409-462b-ac4a-6dd910de16d8,Williams-Werner,Pumpkin (Kaddu),21.45,22,Autumn/Winter,2025-03-15,March,2025,471.9
+538c3bbd-01c1-4c97-afe4-6e8f2cf02389,Ellis-Brewer,Pumpkin (Kaddu),27.09,36,Autumn/Winter,2023-05-26,May,2023,975.24
+8cf186a5-ac53-4459-b48e-19f64f3520bb,Gibson and Sons,Tomato,48.07,46,Summer,2020-07-29,July,2020,2211.22
+cf91aae0-6784-426a-b23e-91f04b4848a4,"Garcia, Buchanan and Gonzales",Onion,30.22,27,Year-Round,2020-09-01,September,2020,815.94
+2d7b327d-a91e-45be-be45-036c77023e91,Waters-Armstrong,Cauliflower,33.59,47,Winter,2024-07-21,July,2024,1578.73
+8f1abdf4-826f-425b-8444-416a47ef14b6,"Gilmore, Blake and Robertson",Carrot,35.55,45,Winter,2020-03-09,March,2020,1599.75
+6727937e-c79b-48f0-a2bc-469e374dc5db,"Wagner, White and Hunt",Cauliflower,37.06,48,Winter,2023-03-21,March,2023,1778.88
+70f138c6-eef2-4e4a-8a16-098e114f5942,Vaughn PLC,Pumpkin (Kaddu),19.54,45,Autumn/Winter,2023-09-18,September,2023,879.3
+17df1736-32fb-4a4b-9d27-7b5355a0b4d4,"Palmer, Friedman and Warner",Coriander Leaves (Dhaniya),21.91,13,Winter/Spring,2023-04-15,April,2023,284.83
+7eedfff6-63e0-4e2c-a737-231d5e87259f,Ford and Sons,Pumpkin (Kaddu),27.12,44,Autumn/Winter,2024-08-14,August,2024,1193.28
+b47d2c1e-eae0-4056-9e16-2f3206ea93de,"Allen, Houston and Jackson",Spinach (Palak),11.78,24,Winter,2022-08-18,August,2022,282.72
+dd36d37e-6204-4268-adc2-3db6da68408d,Price Ltd,Pumpkin (Kaddu),30.0,41,Autumn/Winter,2020-09-09,September,2020,1230.0
+554f3095-0eaa-4905-b400-1833ed5fd692,Horne Ltd,Cauliflower,41.39,10,Winter,2023-06-21,June,2023,413.9
+d574b18d-b89b-462f-9d58-589a70e57369,"Hall, Hughes and Black",Cabbage,21.3,22,Winter,2021-03-25,March,2021,468.6
+fbdc4d29-d94a-4134-bf21-17ab6c30e678,"Le, Hurley and Foster",Onion,26.07,43,Year-Round,2020-02-04,February,2020,1121.01
+e3e9f373-cf27-4e8b-bd69-44e525116577,Dennis LLC,Carrot,31.54,15,Winter,2024-02-01,February,2024,473.1
+a3e94fd7-0841-4cdc-a1f9-462c97a2c2c4,Thomas Group,Pumpkin (Kaddu),25.43,45,Autumn/Winter,2023-12-07,December,2023,1144.35
+5cfb263d-8447-4c65-be38-44cf1d739ab1,Campos-Stout,Potato,28.35,50,Year-Round,2023-12-19,December,2023,1417.5
+ec701e6b-fefc-44cd-a400-b62f3e22faf3,Wolfe Ltd,Spinach (Palak),14.33,25,Winter,2023-06-15,June,2023,358.25
+4993f9fc-99d7-4393-a9c9-6152332b3ac2,Leblanc LLC,Onion,24.2,32,Year-Round,2020-08-24,August,2020,774.4
+cce4f4d6-5b41-4739-9519-7bd09881b884,"Garza, Lopez and Thomas",Tomato,33.63,14,Summer,2025-01-25,January,2025,470.82
+d310a570-698c-4db6-8600-ca58cf26d68d,"Mitchell, Davis and Garcia",Tomato,42.45,45,Summer,2022-12-10,December,2022,1910.25
+719011b3-2fcd-4a4e-bc92-e81db35be8b7,Bennett Ltd,Tomato,48.12,32,Summer,2022-05-09,May,2022,1539.84
+c5584fb6-0057-4df1-a020-71f4886d3885,Bolton Inc,Spinach (Palak),11.41,16,Winter,2023-03-23,March,2023,182.56
+b0c823f4-a75f-4759-b8f3-e5f54f57640b,"Hall, Livingston and Duarte",Tomato,32.57,23,Summer,2024-05-21,May,2024,749.11
+556d1ab2-4233-4c5c-83c4-5fb1f6c7f4ef,Rogers-Perez,Spinach (Palak),11.74,41,Winter,2022-09-21,September,2022,481.34
+22c404cc-4180-4b26-befd-a653d5f5df30,Cook LLC,Pumpkin (Kaddu),23.9,37,Autumn/Winter,2020-05-08,May,2020,884.3
+31774349-0e4b-4652-8c63-23bb48e61602,"Miller, Smith and Curry",Potato,21.89,27,Year-Round,2022-11-22,November,2022,591.03
+37d84812-e029-4e8d-921a-e48ba7463e9d,Dickerson-Parsons,Pumpkin (Kaddu),22.39,20,Autumn/Winter,2022-02-15,February,2022,447.8
+767d4e85-4a2b-4b22-8267-1ef299a95242,Lewis LLC,Tomato,45.16,28,Summer,2021-10-28,October,2021,1264.48
+4dd32de7-5965-4b07-aaa1-cd04b1df9fc8,Eaton-Gibbs,Potato,31.63,17,Year-Round,2024-10-10,October,2024,537.71
+89385707-5f90-46c3-bfb6-d44f9839e898,"Martinez, Obrien and Burke",Pumpkin (Kaddu),26.07,28,Autumn/Winter,2022-08-11,August,2022,729.96
+340ff97a-d189-4d5e-bb3c-47f2d73d1785,"Harper, Harris and Lee",Carrot,40.48,19,Winter,2024-09-27,September,2024,769.12
+fcc22593-6b78-4b73-b620-2f19bf31771c,Bradley and Sons,Coriander Leaves (Dhaniya),17.73,49,Winter/Spring,2022-07-08,July,2022,868.77
+2be28728-fa54-4520-b1be-98fa4c3a0918,"Graham, Blackwell and Green",Pumpkin (Kaddu),15.33,16,Autumn/Winter,2021-11-05,November,2021,245.28
+bfc89d70-3703-422b-aaa7-7fc5258fce81,Shaw-Smith,Coriander Leaves (Dhaniya),24.01,10,Winter/Spring,2022-06-07,June,2022,240.1
+2da55062-6120-4a89-a31d-eef136204d8f,White Group,Pumpkin (Kaddu),16.99,47,Autumn/Winter,2024-02-05,February,2024,798.53
+2a7744f7-c622-4d6e-b86e-1f23aecac832,Holland and Sons,Tomato,41.01,48,Summer,2021-04-22,April,2021,1968.48
+3137cc5a-b17f-45fe-9a6f-4d75cb163c0d,Li-Velasquez,Spinach (Palak),13.52,38,Winter,2020-09-24,September,2020,513.76
+ea790f1f-d624-4251-be4e-8b138ba38763,"Ashley, Rowland and Rogers",Carrot,30.02,46,Winter,2022-09-28,September,2022,1380.92
+f8cc0c58-383b-4413-8f33-6924fda96fe4,Mcfarland-Anderson,Mint Leaves (Pudina),27.38,29,Winter,2021-11-29,November,2021,794.02
+380164d2-9392-432f-bafa-0c815556e7bb,"Alvarez, Martinez and Ortiz",Mint Leaves (Pudina),21.54,21,Winter,2025-01-10,January,2025,452.34
+18d97d4a-939f-4f97-8140-d6ce9fd0c2de,Rocha PLC,Onion,25.16,25,Year-Round,2020-11-29,November,2020,629.0
+7c78809c-ca07-4c60-92b6-24eab331006e,Holmes PLC,Tomato,48.52,11,Summer,2023-09-07,September,2023,533.72
+12f60c8f-78c2-4b34-8d18-c10f93855d1b,Meza-Thompson,Potato,23.1,38,Year-Round,2020-04-09,April,2020,877.8
+87928c8d-ff55-4f42-8745-333cd3019d4e,Wolfe and Sons,Mint Leaves (Pudina),24.8,26,Winter,2024-01-10,January,2024,644.8
+bd7331ac-b421-4d31-92d5-3ec6ea74adf4,Small-Palmer,Onion,20.49,47,Year-Round,2023-10-01,October,2023,963.03
+d07ada8a-124c-40bf-97e9-05b90b7c2558,Clark Ltd,Spinach (Palak),12.03,34,Winter,2023-05-19,May,2023,409.02
+52c15ad5-b82f-451b-9498-3d1250ce40e8,Kelly-Pope,Tomato,39.45,19,Summer,2022-03-24,March,2022,749.55
+cee533d3-87fe-4c00-8c91-abf659c3ec23,Dodson PLC,Cabbage,20.25,27,Winter,2020-02-07,February,2020,546.75
+76759705-5fd5-4261-8047-171c129c0987,Gomez-Smith,Spinach (Palak),14.83,22,Winter,2024-06-11,June,2024,326.26
+39474fd9-81b5-44a7-8d85-69b0d56fc56a,Wheeler-Gilbert,Carrot,40.73,29,Winter,2023-01-31,January,2023,1181.17
+cc16b3da-0b97-4e6b-9f50-1760c0f0208d,Taylor Ltd,Onion,25.87,18,Year-Round,2020-04-18,April,2020,465.66
+a146a68b-e6d2-4d8b-ba07-062541398b80,Knight-Weiss,Potato,24.46,41,Year-Round,2024-06-13,June,2024,1002.86
+51355bf0-5b68-4297-ae11-87c8b03ecf85,"Benson, Woods and Ramos",Pumpkin (Kaddu),17.89,45,Autumn/Winter,2022-08-05,August,2022,805.05
+45b2c243-3a2a-404d-8dee-b4dff33b808c,Jones LLC,Potato,28.66,20,Year-Round,2025-01-15,January,2025,573.2
+c41f5692-b1bd-4185-a648-5f0183f10d7c,Lozano-Figueroa,Mint Leaves (Pudina),24.61,20,Winter,2020-03-31,March,2020,492.2
+a2878018-07d9-44ed-bf1b-82306384d820,"Tucker, Bentley and Williams",Tomato,49.73,17,Summer,2022-11-12,November,2022,845.41
+f75f0e8c-c7bf-423a-846b-ed9bc482f564,"Daniels, Gutierrez and Allen",Cabbage,22.85,39,Winter,2022-10-05,October,2022,891.15
+e5b65fc7-f2f9-4768-8653-55dfd74891aa,Castillo-Moore,Tomato,43.99,33,Summer,2022-04-01,April,2022,1451.67
+7182328b-fa57-4d97-99b8-e097bc483fef,Soto-Parks,Coriander Leaves (Dhaniya),20.19,43,Winter/Spring,2022-01-27,January,2022,868.17
+56c70e38-6237-47ea-8357-dc0521b97a52,Brown-Patterson,Cabbage,16.36,22,Winter,2022-01-29,January,2022,359.92
+522fe1bd-653a-44b0-996a-741e94cba9dc,Hernandez and Sons,Potato,31.94,20,Year-Round,2020-05-12,May,2020,638.8
+79df4ed9-9e61-4fd5-a242-97b6a9c17252,Harrington PLC,Cauliflower,30.49,40,Winter,2025-03-08,March,2025,1219.6
+0822f2a3-7e3c-4e62-a17c-ba8084bff6cf,Richards-Conrad,Pumpkin (Kaddu),23.19,49,Autumn/Winter,2023-11-04,November,2023,1136.31
+e56d2e48-b813-4df5-8b20-50130b829b99,Ramirez-Ramirez,Cauliflower,45.09,18,Winter,2024-11-21,November,2024,811.62
+56f652fa-2a32-4ddb-92cd-fd3ccab0dd98,Brown Inc,Potato,25.41,24,Year-Round,2021-06-25,June,2021,609.84
+d7d03889-b070-4586-836f-5999b379297f,Snow-Patterson,Spinach (Palak),13.35,30,Winter,2024-11-18,November,2024,400.5
+61455299-de4b-4aed-91d0-32bb1b451e65,Bailey and Sons,Carrot,40.42,31,Winter,2024-05-03,May,2024,1253.02
+7b4ff487-86c7-41e0-87f3-d2a5d13e141e,"Hayden, Baker and Hodges",Pumpkin (Kaddu),29.64,44,Autumn/Winter,2021-08-11,August,2021,1304.16
+4745bbc1-1f87-463c-ab0f-08345a435904,"Sheppard, Avila and Avery",Tomato,48.18,24,Summer,2023-11-12,November,2023,1156.32
+74f77121-f33a-4829-9559-d0aaa0765f97,Saunders-Anderson,Spinach (Palak),14.21,14,Winter,2021-09-28,September,2021,198.94
+01cf134c-20f6-4279-bd65-0a6f53d8789c,"Tate, Ball and Frost",Carrot,42.61,32,Winter,2023-04-11,April,2023,1363.52
+a1b21343-9aa6-4fb1-93a4-de9d5d3aec6c,Hess-Brown,Tomato,41.44,30,Summer,2020-12-03,December,2020,1243.2
+5b88d9b5-5282-4f74-b3d3-dca8d678af85,Moore PLC,Cabbage,17.78,11,Winter,2020-09-29,September,2020,195.58
+3b232a0d-2cb6-4aa2-b643-dcb5586cc31b,Morris-Hess,Cauliflower,46.62,37,Winter,2020-09-16,September,2020,1724.94
+a5a8a463-7ef8-4499-99a6-8e16029725e0,"Reed, Lopez and Carter",Potato,32.0,20,Year-Round,2022-03-23,March,2022,640.0
+753f2be1-a0fa-4a2e-919d-ee443a40f938,Sanchez-Ortiz,Potato,20.59,44,Year-Round,2023-06-22,June,2023,905.96
+35a21b2c-fde0-492f-9347-dbd480df6493,Guerra Inc,Onion,27.52,43,Year-Round,2021-04-10,April,2021,1183.36
+2beabac3-c8f9-4e73-b9f6-6ee26a84b518,Juarez-Jensen,Tomato,47.3,32,Summer,2021-05-02,May,2021,1513.6
+c8ec74cb-8f07-434e-98c6-145e73aa9f1d,"Murray, Smith and Ochoa",Spinach (Palak),14.09,30,Winter,2022-06-23,June,2022,422.7
+ccc95c3f-fbe5-4aa2-be0e-42c514e9a12e,Thompson-Jones,Cabbage,16.88,27,Winter,2024-06-25,June,2024,455.76
+d1929a57-f46f-40aa-8b24-4b12a0cc6fc1,Warren Ltd,Carrot,38.22,18,Winter,2025-03-16,March,2025,687.96
+eeeaea8a-2ff8-4581-b94d-e5efe23f79b7,Martin Ltd,Cauliflower,33.82,23,Winter,2020-05-23,May,2020,777.86
+d70c13a1-5ccb-45e6-9af1-11bf9930a342,Yang PLC,Coriander Leaves (Dhaniya),16.02,27,Winter/Spring,2020-11-15,November,2020,432.54
+34bf4d85-f055-4d6d-9d88-0c52f3105098,Clark Inc,Mint Leaves (Pudina),22.78,36,Winter,2020-06-17,June,2020,820.08
+83a68efb-eb6a-4319-aca2-5d6c5474d05b,Morales PLC,Carrot,36.61,11,Winter,2021-12-06,December,2021,402.71
+4dbf94c0-788f-474a-adf0-8df3b42eed01,Welch LLC,Potato,32.6,13,Year-Round,2021-12-12,December,2021,423.8
+a942a4e3-fb28-40c1-a4bf-617142d3f734,Maynard and Sons,Pumpkin (Kaddu),17.57,27,Autumn/Winter,2020-07-20,July,2020,474.39
+85dd0338-6488-45df-accc-ab711e8d0e41,"Perez, Weiss and Jones",Tomato,36.82,37,Summer,2020-05-29,May,2020,1362.34
+91cc3879-6f5a-44dc-b628-51d5427e4da9,"Garrison, Wade and Norris",Pumpkin (Kaddu),27.74,39,Autumn/Winter,2024-04-14,April,2024,1081.86
+0feb9757-3e29-42eb-921f-8c7cd0aff4f2,"Adams, Rogers and Thomas",Onion,32.45,29,Year-Round,2024-08-29,August,2024,941.05
+1a683910-14b7-47fc-b943-34c8dc574b4e,Burns-Marshall,Mint Leaves (Pudina),24.1,11,Winter,2021-02-26,February,2021,265.1
+c2f1f018-3925-4898-a40d-71d2eb85bb83,Howard Inc,Cauliflower,38.46,16,Winter,2023-04-18,April,2023,615.36
+9550e6c8-ef2d-432f-8f25-64dab5e8f844,"Horn, Hughes and Johnston",Tomato,41.66,29,Summer,2021-04-23,April,2021,1208.14
+46b545da-81ac-45d1-9e31-0c48de3cc103,"Bartlett, Bowers and Morgan",Carrot,42.79,33,Winter,2020-12-05,December,2020,1412.07
+c79f3bbc-3b2d-4c68-80e6-c27f2ea83385,"Williams, Myers and Harrison",Carrot,44.31,10,Winter,2023-04-16,April,2023,443.1
+782d9f20-6c8a-4f14-9ba0-7b2a511ac002,"Walker, Hernandez and Brown",Tomato,47.13,23,Summer,2024-04-18,April,2024,1083.99
+224cdd34-58f3-44fb-9f82-0bf63a8aaa9f,Bray LLC,Carrot,31.69,50,Winter,2024-04-01,April,2024,1584.5
+1c80edcd-0d85-4c6d-af39-869f80fa4548,Davis-Werner,Mint Leaves (Pudina),25.09,32,Winter,2022-01-15,January,2022,802.88
+cfb02861-d0e7-4aa2-99d2-1207e70c7e0a,"Gaines, Green and Todd",Pumpkin (Kaddu),24.56,31,Autumn/Winter,2023-11-14,November,2023,761.36
+177ae783-83e7-4ea8-ac7b-ebbe85272289,Grimes LLC,Onion,25.27,23,Year-Round,2025-01-05,January,2025,581.21
+fa4fdb38-0cdb-4303-87cb-bedf53c3002f,"Cox, Perez and Moore",Coriander Leaves (Dhaniya),19.59,33,Winter/Spring,2023-12-03,December,2023,646.47
+b50224a4-eaea-4f00-9586-c3a65058d02c,Jensen-Luna,Tomato,48.52,34,Summer,2022-12-16,December,2022,1649.68
+ede3007b-fce9-4940-981c-dd62a1f79f7f,Rivers-Davis,Onion,23.88,49,Year-Round,2024-02-01,February,2024,1170.12
+b469aa0f-3cc6-4292-b2fa-74eb4008e4fb,Carter-Sparks,Tomato,44.96,30,Summer,2023-03-08,March,2023,1348.8
+cbbeedde-d178-4f96-89f5-3c1569f82ba2,"Marks, Harris and Smith",Cauliflower,37.75,33,Winter,2022-08-31,August,2022,1245.75
+dd934146-7457-45b0-99e9-a4f4162a23a2,"Todd, Harris and Vargas",Onion,31.41,45,Year-Round,2022-08-05,August,2022,1413.45
+072c1a14-9675-4773-b2a8-93fc97fe6a45,"Villegas, Bailey and Foster",Pumpkin (Kaddu),15.02,48,Autumn/Winter,2022-02-04,February,2022,720.96
+226764cc-0391-4f67-8017-fe7f1acfe981,White PLC,Cabbage,15.33,39,Winter,2023-07-27,July,2023,597.87
+9173660a-4dd7-44e3-8354-9abb75898f9d,"Edwards, Mack and Romero",Spinach (Palak),11.65,24,Winter,2023-04-10,April,2023,279.6
+4f146727-a811-4bbd-9d7f-9fe2f0ffc0af,Rios-Davidson,Coriander Leaves (Dhaniya),23.4,42,Winter/Spring,2021-11-25,November,2021,982.8
+e4098965-6288-4cf0-a024-fcdc1926153b,Smith PLC,Onion,31.92,23,Year-Round,2021-05-19,May,2021,734.16
+1a238fc9-0f85-4d93-b849-94b344cda338,"Lopez, Wheeler and Wilson",Tomato,37.4,50,Summer,2022-02-08,February,2022,1870.0
+0ed9cbf4-c21d-4ec3-b92f-c01ef918fde7,"Douglas, Palmer and Travis",Tomato,42.76,13,Summer,2023-09-29,September,2023,555.88
+bccff7cb-29ea-405e-919c-eefd717804a2,Erickson Ltd,Tomato,42.98,48,Summer,2023-05-20,May,2023,2063.04
+ecb6af46-a16e-453c-8382-461651101420,Johnston-Valencia,Cabbage,20.98,37,Winter,2021-10-20,October,2021,776.26
+028d2d03-5ee6-4a62-8a42-d8e1dd9b49a1,Parker-Torres,Cauliflower,32.73,31,Winter,2020-06-29,June,2020,1014.63
+dd6232fc-b318-4672-afdd-8b0bef856e6b,"Hamilton, Robles and Atkinson",Cauliflower,41.96,20,Winter,2021-12-17,December,2021,839.2
+32a28b88-388d-4a93-9b07-26236ea792cb,"Brown, Payne and Delgado",Mint Leaves (Pudina),28.34,21,Winter,2023-05-22,May,2023,595.14
+94c716d2-f948-4e19-a212-44bbcd695906,Webster-Smith,Mint Leaves (Pudina),28.56,50,Winter,2021-05-30,May,2021,1428.0
+9ac3e375-4620-4be6-9d4f-b226bde1175d,Glass-Austin,Onion,29.5,42,Year-Round,2025-03-06,March,2025,1239.0
+0e35e2d4-e13c-41a3-8169-daaad450dea8,James Ltd,Pumpkin (Kaddu),24.16,32,Autumn/Winter,2023-07-20,July,2023,773.12
+e66fdcf7-7b1e-48c9-892d-ff536598330b,"Maldonado, Wheeler and Fox",Onion,21.09,23,Year-Round,2023-09-15,September,2023,485.07
+ed6166ab-b649-45e2-8a7f-7e4c4716fa9e,Rodriguez-Smith,Mint Leaves (Pudina),27.64,27,Winter,2020-07-28,July,2020,746.28
+d095001f-4046-4f78-a049-c961dd20516b,Evans and Sons,Mint Leaves (Pudina),29.05,25,Winter,2025-03-19,March,2025,726.25
+8a48c17f-fae4-47b4-951b-fee8f47d77a1,Vasquez LLC,Pumpkin (Kaddu),20.32,26,Autumn/Winter,2025-01-08,January,2025,528.32
+b22964c8-25b6-4537-879f-1728b5f4e39b,Hull-Hamilton,Pumpkin (Kaddu),21.48,34,Autumn/Winter,2022-02-04,February,2022,730.32
+bda24bd3-0370-4c61-bb58-23ead63c6d66,"Brown, Mendoza and Brown",Cauliflower,44.7,30,Winter,2020-03-23,March,2020,1341.0
+129dfcde-7148-4905-8e80-1151a6b844e3,"Delgado, Lam and Gardner",Cauliflower,43.45,20,Winter,2020-07-11,July,2020,869.0
+384cf6df-9f3a-47e5-bc4c-8a37717657bf,Baker LLC,Cabbage,22.51,50,Winter,2024-01-04,January,2024,1125.5
+614509a0-e2d9-4cd9-a17f-ba5e6f0e41de,"Lang, Gomez and White",Carrot,25.18,18,Winter,2023-03-30,March,2023,453.24
+54baf687-93af-4d90-955f-0313e99a8000,Winters PLC,Cauliflower,34.34,46,Winter,2024-09-08,September,2024,1579.64
+6b661216-ddfa-4269-af5e-c2a23d94b61a,Rogers Ltd,Carrot,41.69,27,Winter,2021-04-24,April,2021,1125.63
+7f897e9f-2268-4106-86c1-4eed4c1cda2f,Garza LLC,Carrot,26.2,16,Winter,2024-06-16,June,2024,419.2
+44e90858-0121-48c4-94d9-59f7c30204f0,Thompson and Sons,Carrot,34.62,12,Winter,2022-02-09,February,2022,415.44
+52e22a86-71c9-48e1-b178-5ee227e8f80d,"Chapman, Nunez and Bates",Onion,22.07,18,Year-Round,2020-03-23,March,2020,397.26
+ab5ee90b-6564-4ec7-821d-8a0bcf9dad0b,"Hayes, Ramirez and Archer",Carrot,44.95,48,Winter,2023-11-24,November,2023,2157.6
+f4b27ac3-4b15-47b9-ae5d-7a8768f19b5c,Davis-Johnson,Mint Leaves (Pudina),22.4,30,Winter,2021-04-16,April,2021,672.0
+bf22498e-6f2c-4bc6-bffe-b89022130205,Mckenzie-Marshall,Pumpkin (Kaddu),17.82,43,Autumn/Winter,2021-10-22,October,2021,766.26
+ddce0743-d99f-4334-9959-e57d8024006a,Thompson and Sons,Cabbage,18.25,42,Winter,2024-05-24,May,2024,766.5
+54593674-0b70-4f69-b8b0-0519aeff299e,Rowland-Campbell,Onion,22.13,16,Year-Round,2023-07-13,July,2023,354.08
+32e5e4e8-2e68-41eb-81cf-c561fc660c57,"Pitts, Alexander and Bryant",Cauliflower,32.29,36,Winter,2020-05-25,May,2020,1162.44
+ebda2554-68f2-449e-bdd8-cd6e6232d84f,Beck PLC,Cabbage,21.03,44,Winter,2023-09-09,September,2023,925.32
+9f874589-264e-4c75-97b6-8989b69ce06d,Sims-Marsh,Cauliflower,33.52,30,Winter,2020-09-20,September,2020,1005.6
+3d1b682a-219c-4e8f-bf49-403aa344773c,"Huffman, Davis and Perkins",Mint Leaves (Pudina),26.12,31,Winter,2022-10-25,October,2022,809.72
+a375b4e7-934e-4940-9e0a-f5ecea5dbc52,Flynn-Scott,Pumpkin (Kaddu),26.61,20,Autumn/Winter,2025-03-24,March,2025,532.2
+9f6b100b-9cea-45ac-a77e-59a8c31f4e0a,Harrison Inc,Cabbage,20.58,40,Winter,2023-12-12,December,2023,823.2
+63c476e9-6fc0-4689-8f4b-d06f0154cadc,"Frey, Bell and Allen",Cabbage,18.07,45,Winter,2023-06-14,June,2023,813.15
+84c85c85-8fde-4e6f-9c8f-b8aa4b92df4a,Guerrero Inc,Tomato,48.67,24,Summer,2024-04-29,April,2024,1168.08
+406cd236-bcce-4747-8f4d-464e79b752ba,"Diaz, Jackson and Gonzalez",Pumpkin (Kaddu),23.66,43,Autumn/Winter,2022-04-08,April,2022,1017.38
+27658f1b-ba34-45dc-8a92-e51597dce2c4,Cook-Harris,Onion,20.09,29,Year-Round,2024-04-12,April,2024,582.61
+611c954c-f520-4170-8904-d573237526d0,"Carter, Carlson and Pace",Onion,25.36,10,Year-Round,2022-01-02,January,2022,253.6
+962c7542-9a8c-438d-bcd2-5a5fc2a435d8,Johnston-Weaver,Cabbage,22.69,39,Winter,2023-10-02,October,2023,884.91
+38c8309c-8a69-4b7c-8ff6-dc63462e54c3,Keller PLC,Spinach (Palak),13.36,26,Winter,2022-10-26,October,2022,347.36
+9eac1dbb-220e-4092-90c8-2a5faea2c5ad,"Gardner, Frank and Gonzalez",Carrot,30.61,41,Winter,2025-03-22,March,2025,1255.01
+4f7e1092-34ef-4c5b-99f8-560752e086e5,Robinson-Williams,Cabbage,16.32,31,Winter,2021-11-04,November,2021,505.92
+1219865f-a21a-4dab-92ff-d0199a1aa301,Aguirre and Sons,Spinach (Palak),12.14,39,Winter,2022-07-10,July,2022,473.46
+1cecd8d4-26ee-49ac-aef3-86bfb8031c9d,"Russell, Curtis and Miller",Tomato,39.86,31,Summer,2023-05-08,May,2023,1235.66
+4be08106-8e2a-484c-b4f8-56a8675e483d,"Evans, Lutz and Bolton",Cauliflower,32.68,50,Winter,2023-02-19,February,2023,1634.0
+51ba245e-4e91-4eec-bd45-a78edeae4082,"Gross, Fox and Mitchell",Carrot,40.74,27,Winter,2023-03-18,March,2023,1099.98
+6be74717-a727-4a30-b53d-3191e5c015aa,"Chavez, Henry and Allen",Cabbage,15.71,23,Winter,2022-08-14,August,2022,361.33
+b5368a65-e387-48d1-9173-a5975996c2b1,Navarro-Johnson,Cauliflower,30.79,25,Winter,2022-05-09,May,2022,769.75
+43925aeb-b681-4b50-bed0-c063b3d7f70f,Tate-Taylor,Potato,37.15,43,Year-Round,2020-08-13,August,2020,1597.45
+dd5b3aac-c8fc-423e-b06e-e986a4feab2a,Williams-Vega,Onion,33.8,10,Year-Round,2022-07-23,July,2022,338.0
+abfeae08-ff8b-4b4f-abcd-217b81ef0e6f,Reid PLC,Coriander Leaves (Dhaniya),18.57,20,Winter/Spring,2024-09-24,September,2024,371.4
+ae477366-b71b-473d-8a21-6d1d9d07b5c4,"Cowan, Miles and Paul",Carrot,29.97,24,Winter,2020-02-28,February,2020,719.28
+22dce6ff-eec1-4bd7-b384-2f9161ff24b6,"Frye, Lewis and Lee",Onion,21.82,20,Year-Round,2021-06-16,June,2021,436.4
+77e7e81d-b8d4-466a-bbc6-695526b070c0,Burke Inc,Potato,30.64,11,Year-Round,2023-05-24,May,2023,337.04
+098d97ad-eb8f-420c-9b26-7881ecb71a22,Price-Graves,Coriander Leaves (Dhaniya),18.37,48,Winter/Spring,2023-11-16,November,2023,881.76
+dfed97ba-25d9-41b8-b409-6a416afc6046,"Newman, Blake and Williams",Carrot,26.56,20,Winter,2021-08-26,August,2021,531.2
+699fc780-a109-4fcd-8270-5ad850aa6f52,Thomas-Griffith,Potato,22.6,49,Year-Round,2021-04-09,April,2021,1107.4
+198e6c07-47dc-468e-9561-b784e5791f14,"Clark, Jones and Brown",Potato,39.73,38,Year-Round,2024-10-09,October,2024,1509.74
+3daf5212-f533-4913-99da-a7b7b7a12afd,"Marshall, Green and Garrett",Coriander Leaves (Dhaniya),17.45,46,Winter/Spring,2021-12-28,December,2021,802.7
+1e9ffc00-0782-44fa-acaf-c5dcc544d236,Patterson LLC,Cauliflower,36.67,45,Winter,2020-10-09,October,2020,1650.15
+e708655d-ae04-40ce-a116-283ebe8a9b23,"Anderson, Tran and Velez",Onion,29.12,33,Year-Round,2020-03-14,March,2020,960.96
+faef4ba8-4a9c-48b8-a5d6-37895a046b9f,Johnson Inc,Onion,30.24,25,Year-Round,2022-10-08,October,2022,756.0
+f454f241-fd00-4400-9452-7cb7a201ab89,"Nguyen, Lee and Spears",Pumpkin (Kaddu),27.92,27,Autumn/Winter,2022-02-12,February,2022,753.84
+ec179c8d-b676-432c-b15d-a93be3e7dd3d,"Foster, Wheeler and Sims",Tomato,42.19,35,Summer,2023-07-23,July,2023,1476.65
+ab94916f-c441-407a-be19-0e609b7f0a65,Greer and Sons,Potato,34.9,22,Year-Round,2024-10-03,October,2024,767.8
+af86d642-5a78-4646-97a0-a7543f73a2ff,"Sullivan, Foley and Pugh",Spinach (Palak),10.55,22,Winter,2024-06-13,June,2024,232.1
+19a226d7-8e20-478d-96a0-138514557c42,Galvan-Christian,Mint Leaves (Pudina),20.61,43,Winter,2024-03-25,March,2024,886.23
+cb42551e-a70a-4520-8229-b96b17c724cf,Turner LLC,Cauliflower,37.27,27,Winter,2021-02-02,February,2021,1006.29
+5d87df4b-2ce9-4faf-af1a-5d83f636c1af,"Olson, Benson and Gutierrez",Spinach (Palak),10.35,28,Winter,2023-07-19,July,2023,289.8
+76c97cbd-818b-4e72-916e-acdf394210e0,Olsen Group,Pumpkin (Kaddu),16.12,37,Autumn/Winter,2021-05-17,May,2021,596.44
+e971fefb-9c33-4483-99b1-2b587289bc6c,"Collins, Woods and Gibbs",Carrot,34.98,41,Winter,2022-10-10,October,2022,1434.18
+8f7a7851-b2cb-404e-a37b-ac1708a21815,Greene-Castro,Onion,22.36,29,Year-Round,2024-04-05,April,2024,648.44
+42b520a6-18de-41a8-a3f3-5c4046a49c9b,Martinez Group,Tomato,30.07,28,Summer,2021-03-27,March,2021,841.96
+ba4cd338-969b-453a-bb71-3533c5e908d6,Stout LLC,Mint Leaves (Pudina),29.51,34,Winter,2021-07-29,July,2021,1003.34
+e5f88d0e-e4e7-449f-9729-8be79f51c80f,Jackson-Carpenter,Potato,39.84,23,Year-Round,2023-02-03,February,2023,916.32
+96c98d63-7642-4fda-88d3-631267304ffb,Hoffman Group,Pumpkin (Kaddu),26.2,37,Autumn/Winter,2021-04-12,April,2021,969.4
+7b3f49cb-4913-4983-9502-b685f608eeb0,Roberts PLC,Mint Leaves (Pudina),21.52,37,Winter,2024-01-11,January,2024,796.24
+96ff806c-2a90-4640-bdfd-b0af221f8b93,"Skinner, Moore and Tate",Onion,22.37,47,Year-Round,2023-10-20,October,2023,1051.39
+2b558532-2466-43b6-b065-97905daaf429,"Hernandez, Murphy and Morrison",Coriander Leaves (Dhaniya),23.57,39,Winter/Spring,2023-11-10,November,2023,919.23
+e6670be6-a8fc-48dc-b8f4-ea78d1321a08,Malone-Richards,Tomato,46.84,25,Summer,2023-11-23,November,2023,1171.0
+b1a2fca2-7d78-44aa-87e2-98a182c3690e,Sanchez-Gonzalez,Cauliflower,33.37,43,Winter,2022-07-04,July,2022,1434.91
+8a0676cf-e186-4837-8056-6b759667e292,Garcia Group,Cabbage,19.15,39,Winter,2024-11-16,November,2024,746.85
+b6dc6779-0c17-435f-b6be-141855fc7bf3,"Nguyen, Reeves and Adams",Coriander Leaves (Dhaniya),21.16,49,Winter/Spring,2021-03-13,March,2021,1036.84
+a164a119-596a-425d-9b2c-6d9a54fee246,Wilson and Sons,Potato,35.08,48,Year-Round,2023-09-28,September,2023,1683.84
+b8e0f02f-cd2a-4578-9d00-4b58c29d9350,"Martin, Gross and Jones",Spinach (Palak),13.83,46,Winter,2020-03-27,March,2020,636.18
+b059703b-ee5b-422e-9ae1-397828f5bdff,Morales-Gordon,Coriander Leaves (Dhaniya),22.09,37,Winter/Spring,2021-05-21,May,2021,817.33
+48919e2c-f0d4-4b3c-a7e9-c06210fa1cbe,Gonzales-Johnston,Pumpkin (Kaddu),23.16,49,Autumn/Winter,2022-04-10,April,2022,1134.84
+39ff0d1b-50fd-4f93-a914-89a36c12f1da,Sanchez Group,Mint Leaves (Pudina),29.55,31,Winter,2024-12-14,December,2024,916.05
+b13f71f9-0e1a-445d-82a9-b496735c7387,Humphrey Ltd,Carrot,42.05,26,Winter,2021-08-13,August,2021,1093.3
+ae2bbafb-579a-4c29-bf88-11ecb9f115c3,"Nguyen, Werner and Brennan",Carrot,32.89,37,Winter,2023-07-17,July,2023,1216.93
+cf0b4004-d3ce-4564-9b0a-932229499051,Campos Inc,Pumpkin (Kaddu),21.94,19,Autumn/Winter,2020-07-17,July,2020,416.86
+e9329415-7c43-4cf2-a57c-8aaf980aefc9,Henderson LLC,Spinach (Palak),12.76,42,Winter,2024-07-22,July,2024,535.92
+b7467926-7329-467a-9fd1-70184039a854,Summers PLC,Mint Leaves (Pudina),20.44,37,Winter,2023-12-20,December,2023,756.28
+41e67fda-993a-43ba-a1a5-d14461d05f55,Carpenter Group,Carrot,28.53,47,Winter,2020-03-13,March,2020,1340.91
+0118349c-a5eb-427f-a3bf-7b9d738e5f1d,"Lopez, Mitchell and Richard",Pumpkin (Kaddu),23.35,32,Autumn/Winter,2023-12-02,December,2023,747.2
+3fb4f61d-e9f5-402f-9437-b7fd43f55f13,"Landry, Park and Stewart",Mint Leaves (Pudina),23.73,44,Winter,2021-06-21,June,2021,1044.12
+c7a6acad-2599-418b-8c4d-5770939f4bf8,"Hicks, Christian and Cummings",Cauliflower,33.9,47,Winter,2023-11-16,November,2023,1593.3
+328086c0-0c35-48c1-bf01-2a755b15c1b5,Oliver and Sons,Potato,21.85,17,Year-Round,2020-12-14,December,2020,371.45
+d0dca73c-316b-4606-a3d6-cf1a01812e10,Hopkins and Sons,Mint Leaves (Pudina),28.25,18,Winter,2020-01-29,January,2020,508.5
+dcad012a-e446-446a-ad60-4c07a7568267,Richards Inc,Spinach (Palak),10.47,25,Winter,2021-05-07,May,2021,261.75
+d1e0255a-be57-45e0-855a-380ff5a3699a,"Young, Salinas and Parker",Onion,24.46,13,Year-Round,2021-11-17,November,2021,317.98
+efcce998-7889-4dbe-8d46-09e9740e2990,Myers-Gill,Tomato,40.63,17,Summer,2022-03-22,March,2022,690.71
+d40a9402-0b57-4415-9cee-1820588c514c,Cain-Greer,Potato,34.18,16,Year-Round,2022-04-29,April,2022,546.88
+bda5e983-aef1-4b5d-b13b-072c97fbebf9,Gonzalez-Diaz,Cauliflower,33.89,44,Winter,2022-01-18,January,2022,1491.16
+75f762bd-0615-464c-a5f1-639ed28bdcb9,Jackson Ltd,Carrot,31.27,41,Winter,2023-04-29,April,2023,1282.07
+8f7a58ce-79ce-4534-ab38-3543d5939157,Allen-Romero,Onion,27.86,44,Year-Round,2020-05-25,May,2020,1225.84
+93e78492-2b2a-43ed-81c5-3f77c3d4cf02,"Fitzgerald, Jimenez and Garcia",Coriander Leaves (Dhaniya),21.56,20,Winter/Spring,2023-06-02,June,2023,431.2
+faf35917-b15c-4d29-bb49-c0752b93ce9a,Tucker-Cobb,Cabbage,21.49,43,Winter,2021-07-07,July,2021,924.07
+155faa28-0346-4ebf-9ff9-6cefd551c1bd,"Crawford, Smith and Hanson",Onion,25.58,14,Year-Round,2020-12-07,December,2020,358.12
+c1a94f11-b42f-4ff7-a73e-6ff949caea0b,"Murphy, Snyder and Harrison",Coriander Leaves (Dhaniya),23.58,47,Winter/Spring,2020-05-03,May,2020,1108.26
+5dcdd21f-0096-4fc8-9377-51c99a884c3b,"Gray, Richard and Bartlett",Onion,21.93,42,Year-Round,2021-12-15,December,2021,921.06
+8a82253f-c069-444b-be4a-4c6db7daff3f,"Burns, Johnston and Zimmerman",Potato,27.45,18,Year-Round,2023-05-07,May,2023,494.1
+5f7ced5f-99d8-4834-aef6-6d0a9eb15fc3,Rose-Sullivan,Coriander Leaves (Dhaniya),20.47,43,Winter/Spring,2020-12-18,December,2020,880.21
+cb5bb9a3-b7c2-4c93-a5ec-afac4d8b8fe2,"Jones, Salazar and Nelson",Mint Leaves (Pudina),24.21,30,Winter,2025-02-01,February,2025,726.3
+935e3248-129f-4412-8fa3-ca8cc2146b6a,Carter-Morris,Cauliflower,40.1,50,Winter,2025-02-15,February,2025,2005.0
+83de57df-e149-4cb4-a1de-3d023fe9f637,"Thompson, Park and Rodriguez",Spinach (Palak),11.05,19,Winter,2021-02-05,February,2021,209.95
+06767a49-964c-4c02-894b-6c331fbfd38d,Bowers-Mclaughlin,Pumpkin (Kaddu),29.47,39,Autumn/Winter,2021-03-28,March,2021,1149.33
+ba9258c7-3890-4c62-9de6-83af60816021,"Ward, Watkins and Lamb",Mint Leaves (Pudina),21.74,44,Winter,2024-08-16,August,2024,956.56
+a5596186-3908-450f-b3df-c7ccd9a794bb,Perez-Roberts,Pumpkin (Kaddu),26.98,12,Autumn/Winter,2021-02-04,February,2021,323.76
+21294b64-19d0-40fb-9046-091ff2b0e21e,Camacho PLC,Tomato,43.14,46,Summer,2023-09-11,September,2023,1984.44
+1905678e-169c-42ae-bba2-6b3ce97fc959,"Snow, Reyes and Burns",Coriander Leaves (Dhaniya),16.04,21,Winter/Spring,2020-06-27,June,2020,336.84
+cd808809-7673-458a-8fbf-2e6b0b894955,Hayes Group,Mint Leaves (Pudina),28.08,44,Winter,2023-10-29,October,2023,1235.52
+dbf48003-bd9d-40ab-b0d0-c1f2cf46da10,Bates-Hogan,Cauliflower,32.45,31,Winter,2024-01-16,January,2024,1005.95
+3b0825db-5d2d-42ed-9be0-5ca46f48d8cb,Henderson-Olson,Potato,24.93,50,Year-Round,2025-01-21,January,2025,1246.5
+a788594b-054e-40e7-ade7-8e60f67b4abd,Brown LLC,Cabbage,16.44,27,Winter,2024-04-20,April,2024,443.88

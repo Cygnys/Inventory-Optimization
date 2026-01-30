@@ -1,0 +1,201 @@
+Transaction_ID,restaurant_name,Vegetable_name,price,total_quantity,month_name,total_cost
+1,Biryani House,Onion (Pyaaz),23.24,19,April,441.56
+2,Namak Mandi,Carrot (Gajar),28.22,28,June,790.16
+3,Annapurna Bhavan,Green Beans (French Beans),22.42,23,December,515.66
+4,Masala Garden,Okra (Bhindi),27.6,30,April,828.0
+5,Namak Mandi,Sweet Potato (Shakarkandi),26.87,16,July,429.92
+6,Curry Junction,Cabbage (Patta Gobi),22.31,16,February,356.96
+7,Masala Garden,Kohlrabi (Gogri),24.19,28,May,677.32
+8,Biryani House,Spinach (Palak),22.3,26,September,579.8
+9,Biryani House,Radish (Muli),28.12,21,July,590.52
+10,Annapurna Bhavan,Colocasia (Arbi),24.61,15,May,369.15
+11,Biryani House,Colocasia (Arbi),28.66,25,July,716.5
+12,Namak Mandi,Ridge Gourd (Turai),22.5,15,May,337.5
+13,Royal Tandoor,Ash Gourd (Petha),26.8,21,July,562.8
+14,Saffron Kitchen,Coriander Leaves (Dhaniya),21.48,16,June,343.68
+15,Annapurna Bhavan,Brinjal (Baingan),27.37,29,February,793.73
+16,Masala Garden,Brinjal (Baingan),28.26,27,June,763.02
+17,Curry Junction,Fenugreek Leaves (Methi),27.94,22,March,614.68
+18,Masala Garden,Onion (Pyaaz),24.85,12,October,298.2
+19,Royal Tandoor,Green Beans (French Beans),28.89,25,September,722.25
+20,Royal Tandoor,Carrot (Gajar),27.01,16,June,432.16
+21,Curry Junction,Okra (Bhindi),27.84,28,November,779.52
+22,Biryani House,Spinach (Palak),20.35,15,June,305.25
+23,Spice Route,Coriander Leaves (Dhaniya),29.49,10,November,294.9
+24,Spice Route,Fenugreek Leaves (Methi),29.76,22,November,654.72
+25,Tandoori Flames,Sweet Potato (Shakarkandi),21.43,28,July,600.04
+26,Royal Tandoor,Radish (Muli),28.69,14,April,401.66
+27,Annapurna Bhavan,Onion (Pyaaz),24.19,14,September,338.66
+28,Royal Tandoor,Mint Leaves (Pudina),20.67,16,July,330.72
+29,Spice Route,Drumstick (Sahjan),26.01,25,April,650.25
+30,Mughal Darbar,Green Beans (French Beans),27.84,14,November,389.76
+31,Curry Junction,Potato (Aloo),23.84,20,June,476.8
+32,Curry Junction,Green Beans (French Beans),27.37,10,June,273.7
+33,Saffron Kitchen,Cabbage (Patta Gobi),21.69,22,November,477.18
+34,Curry Junction,Peas (Matar),24.92,23,February,573.16
+35,Annapurna Bhavan,Bitter Gourd (Karela),26.03,29,May,754.87
+36,Tandoori Flames,Onion (Pyaaz),24.78,16,June,396.48
+37,Curry Junction,Bitter Gourd (Karela),24.74,24,November,593.76
+38,Annapurna Bhavan,Potato (Aloo),22.7,30,December,681.0
+39,Royal Tandoor,Cabbage (Patta Gobi),21.36,12,September,256.32
+40,Biryani House,Ridge Gourd (Turai),25.31,19,June,480.89
+41,Namak Mandi,Pumpkin (Kaddu),21.26,17,November,361.42
+42,Saffron Kitchen,Green Beans (French Beans),22.16,26,February,576.16
+43,Saffron Kitchen,Potato (Aloo),21.12,22,April,464.64
+44,Annapurna Bhavan,Mint Leaves (Pudina),29.76,12,December,357.12
+45,Saffron Kitchen,Potato (Aloo),26.16,30,February,784.8
+46,Namak Mandi,Radish (Muli),23.01,16,October,368.16
+47,Namak Mandi,Amaranth Leaves (Chaulai),27.49,25,July,687.25
+48,Curry Junction,Spinach (Palak),25.19,24,October,604.56
+49,Royal Tandoor,Spinach (Palak),27.51,19,October,522.69
+50,Masala Garden,Kohlrabi (Gogri),25.32,30,October,759.6
+51,Namak Mandi,Drumstick (Sahjan),21.74,16,October,347.84
+52,Namak Mandi,Kohlrabi (Gogri),23.07,28,October,645.96
+53,Annapurna Bhavan,Kohlrabi (Gogri),21.16,17,February,359.72
+54,Tandoori Flames,Curry Leaves (Kadi Patta),20.55,27,November,554.85
+55,Saffron Kitchen,Brinjal (Baingan),29.93,30,November,897.9
+56,Royal Tandoor,Colocasia (Arbi),26.31,24,May,631.44
+57,Royal Tandoor,Ridge Gourd (Turai),20.38,27,January,550.26
+58,Curry Junction,Amaranth Leaves (Chaulai),20.59,15,June,308.85
+59,Mughal Darbar,Tindora (Tinday),28.6,23,April,657.8
+60,Royal Tandoor,Colocasia (Arbi),28.67,26,June,745.42
+61,Namak Mandi,Green Beans (French Beans),21.96,27,August,592.92
+62,Spice Route,Ash Gourd (Petha),27.26,13,March,354.38
+63,Annapurna Bhavan,Bottle Gourd (Lauki),25.22,26,June,655.72
+64,Mughal Darbar,Carrot (Gajar),21.62,30,December,648.6
+65,Tandoori Flames,Bottle Gourd (Lauki),23.46,25,July,586.5
+66,Tandoori Flames,Colocasia (Arbi),29.72,27,September,802.44
+67,Namak Mandi,Colocasia (Arbi),24.7,12,March,296.4
+68,Annapurna Bhavan,Curry Leaves (Kadi Patta),20.19,19,April,383.61
+69,Biryani House,Peas (Matar),23.6,16,September,377.6
+70,Tandoori Flames,Sweet Potato (Shakarkandi),29.25,18,February,526.5
+71,Spice Route,Potato (Aloo),28.09,12,November,337.08
+72,Tandoori Flames,Pumpkin (Kaddu),21.91,15,March,328.65
+73,Biryani House,Colocasia (Arbi),23.03,29,April,667.87
+74,Saffron Kitchen,Potato (Aloo),28.94,30,October,868.2
+75,Mughal Darbar,Fenugreek Leaves (Methi),21.15,30,October,634.5
+76,Saffron Kitchen,Spinach (Palak),26.04,27,December,703.08
+77,Namak Mandi,Drumstick (Sahjan),20.7,11,April,227.7
+78,Biryani House,Radish (Muli),29.39,10,February,293.9
+79,Saffron Kitchen,Ash Gourd (Petha),26.6,24,April,638.4
+80,Saffron Kitchen,Tindora (Tinday),20.19,14,May,282.66
+81,Tandoori Flames,Cauliflower (Gobi),26.32,12,August,315.84
+82,Spice Route,Mint Leaves (Pudina),26.21,14,March,366.94
+83,Tandoori Flames,Mint Leaves (Pudina),29.89,20,June,597.8
+84,Masala Garden,Bottle Gourd (Lauki),20.73,24,May,497.52
+85,Namak Mandi,Okra (Bhindi),29.95,13,March,389.35
+86,Annapurna Bhavan,Mint Leaves (Pudina),24.2,15,November,363.0
+87,Mughal Darbar,Brinjal (Baingan),24.81,22,June,545.82
+88,Annapurna Bhavan,Carrot (Gajar),22.8,25,December,570.0
+89,Masala Garden,Green Beans (French Beans),26.96,28,March,754.88
+90,Royal Tandoor,Green Beans (French Beans),21.82,23,July,501.86
+91,Tandoori Flames,Brinjal (Baingan),22.48,25,February,562.0
+92,Curry Junction,Cauliflower (Gobi),21.17,25,September,529.25
+93,Royal Tandoor,Bottle Gourd (Lauki),24.87,16,December,397.92
+94,Mughal Darbar,Carrot (Gajar),25.32,27,April,683.64
+95,Masala Garden,Peas (Matar),26.22,23,November,603.06
+96,Masala Garden,Peas (Matar),20.8,17,October,353.6
+97,Annapurna Bhavan,Ridge Gourd (Turai),26.92,25,September,673.0
+98,Masala Garden,Ridge Gourd (Turai),22.56,10,August,225.6
+99,Saffron Kitchen,Pumpkin (Kaddu),24.43,15,December,366.45
+100,Namak Mandi,Amaranth Leaves (Chaulai),20.48,18,December,368.64
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,

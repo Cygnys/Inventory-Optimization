@@ -1,0 +1,1001 @@
+Transaction_ID,Vegetable_name1,Supplier,price,stock_availability,stock_required
+1,Cabbage (Patta Gobi),Jay agro-exports,26.73,45,117
+2,Bitter Gourd (Karela),Dhanlaxmi international,21.33,120,193
+3,Curry Leaves (Kadi Patta),Essar Exports,24.67,159,155
+4,Curry Leaves (Kadi Patta),Dhanlaxmi international,29.57,38,100
+5,Curry Leaves (Kadi Patta),Mukund Exports,27.88,154,44
+6,Bottle Gourd (Lauki),Jay agro-exports,26.82,85,157
+7,Green Beans (French Beans),Pisum Foods,22.19,35,185
+8,Pumpkin (Kaddu),Yuvaraju Agro Impex,24.97,181,82
+9,Tindora (Tinday),Dhanlaxmi international,26.79,194,72
+10,Green Beans (French Beans),Essar Exports,25.76,90,54
+11,Cauliflower (Gobi),Essar Exports,24.46,173,76
+12,Ash Gourd (Petha),Geewin Exim,27.28,139,138
+13,Coriander Leaves (Dhaniya),Geewin Exim,26.14,185,63
+14,Ash Gourd (Petha),Essar Exports,20.33,172,192
+15,Tomato (Tamatar),Dhanlaxmi international,21.56,73,143
+16,Spinach (Palak),Sai Vegetables Pvt Ltd,29.24,65,157
+17,Drumstick (Sahjan),Yuvaraju Agro Impex,22.28,96,54
+18,Tomato (Tamatar),Geewin Exim,28.89,47,26
+19,Drumstick (Sahjan),Sai Vegetables Pvt Ltd,27.78,183,161
+20,Spinach (Palak),Yuvaraju Agro Impex,20.45,52,145
+21,Okra (Bhindi),Mukund Exports,20.83,62,180
+22,Potato (Aloo),Geewin Exim,24.57,146,93
+23,Peas (Matar),Pisum Foods,23.28,99,164
+24,Spinach (Palak),Pisum Foods,20.81,44,49
+25,Mint Leaves (Pudina),Sai Vegetables Pvt Ltd,20.27,62,31
+26,Bottle Gourd (Lauki),Jay agro-exports,23.81,73,43
+27,Amaranth Leaves (Chaulai),Geewin Exim,29.01,98,188
+28,Ash Gourd (Petha),Dhanlaxmi international,20.48,150,182
+29,Tindora (Tinday),Yuvaraju Agro Impex,24.06,166,143
+30,Coriander Leaves (Dhaniya),Mukund Exports,21.78,162,188
+31,Ash Gourd (Petha),Essar Exports,21.32,124,111
+32,Potato (Aloo),Yuvaraju Agro Impex,28.53,69,199
+33,Snake Gourd (Chura),Dhanlaxmi international,28.7,190,140
+34,Radish (Muli),Sai Vegetables Pvt Ltd,21.79,31,49
+35,Coriander Leaves (Dhaniya),Sai Vegetables Pvt Ltd,27.59,151,30
+36,Mint Leaves (Pudina),Dhanlaxmi international,25.75,200,139
+37,Sweet Potato (Shakarkandi),Sai Vegetables Pvt Ltd,26.92,60,51
+38,Spinach (Palak),Geewin Exim,20.72,123,93
+39,Radish (Muli),Sai Vegetables Pvt Ltd,27.36,31,122
+40,Mint Leaves (Pudina),Mukund Exports,24.12,68,168
+41,Ridge Gourd (Turai),Pisum Foods,22.25,114,141
+42,Kohlrabi (Gogri),Essar Exports,26.25,146,72
+43,Ridge Gourd (Turai),Sai Vegetables Pvt Ltd,20.5,121,36
+44,Sweet Potato (Shakarkandi),Geewin Exim,23.63,138,169
+45,Drumstick (Sahjan),Mukund Exports,20.63,64,173
+46,Bottle Gourd (Lauki),Dhanlaxmi international,29.1,40,106
+47,Amaranth Leaves (Chaulai),Essar Exports,22.88,30,102
+48,Coriander Leaves (Dhaniya),Mukund Exports,20.63,119,145
+49,Kohlrabi (Gogri),Pisum Foods,25.0,69,160
+50,Snake Gourd (Chura),Yuvaraju Agro Impex,20.28,43,76
+51,Okra (Bhindi),Pisum Foods,25.49,160,190
+52,Fenugreek Leaves (Methi),Yuvaraju Agro Impex,25.57,138,86
+53,Pumpkin (Kaddu),Dhanlaxmi international,26.26,63,59
+54,Mint Leaves (Pudina),Mukund Exports,25.16,47,192
+55,Snake Gourd (Chura),Yuvaraju Agro Impex,20.06,200,195
+56,Cauliflower (Gobi),Dhanlaxmi international,29.8,118,135
+57,Onion (Pyaaz),Jay agro-exports,20.4,66,59
+58,Pumpkin (Kaddu),Dhanlaxmi international,23.81,92,112
+59,Fenugreek Leaves (Methi),Sai Vegetables Pvt Ltd,23.42,128,66
+60,Spinach (Palak),Dhanlaxmi international,23.58,105,71
+61,Tindora (Tinday),Dhanlaxmi international,20.91,53,28
+62,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,25.2,171,31
+63,Brinjal (Baingan),Jay agro-exports,23.77,129,166
+64,Curry Leaves (Kadi Patta),Essar Exports,20.13,155,137
+65,Radish (Muli),Mukund Exports,23.85,157,111
+66,Mint Leaves (Pudina),Geewin Exim,24.72,181,140
+67,Carrot (Gajar),Essar Exports,20.11,151,63
+68,Brinjal (Baingan),Dhanlaxmi international,26.79,159,83
+69,Potato (Aloo),Pisum Foods,22.42,48,137
+70,Radish (Muli),Geewin Exim,27.38,117,32
+71,Kohlrabi (Gogri),Jay agro-exports,23.38,165,47
+72,Spinach (Palak),Jay agro-exports,22.05,62,85
+73,Potato (Aloo),Geewin Exim,20.31,55,63
+74,Amaranth Leaves (Chaulai),Dhanlaxmi international,29.77,179,162
+75,Drumstick (Sahjan),Pisum Foods,21.17,43,152
+76,Brinjal (Baingan),Pisum Foods,23.09,121,74
+77,Tomato (Tamatar),Geewin Exim,26.17,48,54
+78,Tindora (Tinday),Jay agro-exports,25.07,70,34
+79,Coriander Leaves (Dhaniya),Sai Vegetables Pvt Ltd,21.21,38,148
+80,Colocasia (Arbi),Mukund Exports,27.77,181,155
+81,Cauliflower (Gobi),Geewin Exim,27.65,75,160
+82,Cabbage (Patta Gobi),Pisum Foods,21.74,72,153
+83,Snake Gourd (Chura),Yuvaraju Agro Impex,21.17,155,43
+84,Sweet Potato (Shakarkandi),Yuvaraju Agro Impex,20.75,101,105
+85,Radish (Muli),Jay agro-exports,28.83,37,176
+86,Cabbage (Patta Gobi),Dhanlaxmi international,28.01,176,54
+87,Mint Leaves (Pudina),Pisum Foods,22.64,67,176
+88,Okra (Bhindi),Pisum Foods,21.79,147,94
+89,Ridge Gourd (Turai),Essar Exports,26.79,77,143
+90,Snake Gourd (Chura),Essar Exports,27.37,37,148
+91,Okra (Bhindi),Geewin Exim,26.07,200,152
+92,Bitter Gourd (Karela),Jay agro-exports,29.34,42,173
+93,Onion (Pyaaz),Mukund Exports,22.72,123,87
+94,Ash Gourd (Petha),Dhanlaxmi international,28.71,27,178
+95,Amaranth Leaves (Chaulai),Essar Exports,27.58,117,53
+96,Carrot (Gajar),Yuvaraju Agro Impex,29.31,83,54
+97,Tomato (Tamatar),Essar Exports,23.05,59,59
+98,Ridge Gourd (Turai),Essar Exports,24.12,27,169
+99,Curry Leaves (Kadi Patta),Yuvaraju Agro Impex,29.83,197,133
+100,Snake Gourd (Chura),Pisum Foods,26.69,140,184
+101,Colocasia (Arbi),Jay agro-exports,22.01,85,164
+102,Mint Leaves (Pudina),Yuvaraju Agro Impex,21.3,143,44
+103,Spinach (Palak),Mukund Exports,26.67,152,171
+104,Colocasia (Arbi),Dhanlaxmi international,29.91,123,26
+105,Spinach (Palak),Mukund Exports,20.36,59,31
+106,Amaranth Leaves (Chaulai),Yuvaraju Agro Impex,26.92,111,63
+107,Spinach (Palak),Pisum Foods,27.27,59,121
+108,Pumpkin (Kaddu),Essar Exports,28.28,60,53
+109,Potato (Aloo),Mukund Exports,21.81,200,112
+110,Onion (Pyaaz),Geewin Exim,22.37,92,74
+111,Drumstick (Sahjan),Mukund Exports,28.62,135,113
+112,Green Beans (French Beans),Essar Exports,27.78,179,174
+113,Radish (Muli),Jay agro-exports,27.35,172,168
+114,Drumstick (Sahjan),Yuvaraju Agro Impex,20.53,163,130
+115,Tindora (Tinday),Sai Vegetables Pvt Ltd,20.06,154,45
+116,Drumstick (Sahjan),Yuvaraju Agro Impex,24.35,194,118
+117,Cauliflower (Gobi),Mukund Exports,24.06,193,121
+118,Sweet Potato (Shakarkandi),Geewin Exim,27.39,117,113
+119,Pumpkin (Kaddu),Dhanlaxmi international,24.53,93,152
+120,Drumstick (Sahjan),Yuvaraju Agro Impex,26.4,122,184
+121,Onion (Pyaaz),Jay agro-exports,22.43,161,78
+122,Mint Leaves (Pudina),Pisum Foods,29.24,184,57
+123,Ridge Gourd (Turai),Yuvaraju Agro Impex,28.26,170,178
+124,Okra (Bhindi),Jay agro-exports,26.19,62,98
+125,Colocasia (Arbi),Mukund Exports,24.03,185,78
+126,Snake Gourd (Chura),Yuvaraju Agro Impex,20.62,162,166
+127,Bitter Gourd (Karela),Geewin Exim,22.02,118,59
+128,Cauliflower (Gobi),Pisum Foods,24.61,82,100
+129,Okra (Bhindi),Mukund Exports,25.13,153,52
+130,Colocasia (Arbi),Jay agro-exports,25.45,153,176
+131,Tindora (Tinday),Dhanlaxmi international,28.03,109,196
+132,Tomato (Tamatar),Sai Vegetables Pvt Ltd,20.81,60,180
+133,Bitter Gourd (Karela),Dhanlaxmi international,20.42,86,62
+134,Cabbage (Patta Gobi),Mukund Exports,26.97,157,39
+135,Green Beans (French Beans),Yuvaraju Agro Impex,26.96,99,26
+136,Peas (Matar),Yuvaraju Agro Impex,24.64,187,176
+137,Coriander Leaves (Dhaniya),Yuvaraju Agro Impex,27.99,191,78
+138,Curry Leaves (Kadi Patta),Essar Exports,26.56,30,129
+139,Mint Leaves (Pudina),Pisum Foods,24.75,64,46
+140,Colocasia (Arbi),Geewin Exim,20.93,145,64
+141,Radish (Muli),Geewin Exim,23.74,157,188
+142,Ash Gourd (Petha),Yuvaraju Agro Impex,21.15,182,176
+143,Snake Gourd (Chura),Pisum Foods,21.18,107,171
+144,Snake Gourd (Chura),Sai Vegetables Pvt Ltd,28.3,34,75
+145,Snake Gourd (Chura),Yuvaraju Agro Impex,24.0,122,94
+146,Drumstick (Sahjan),Yuvaraju Agro Impex,28.6,196,53
+147,Curry Leaves (Kadi Patta),Yuvaraju Agro Impex,23.45,111,53
+148,Sweet Potato (Shakarkandi),Yuvaraju Agro Impex,29.23,88,71
+149,Ridge Gourd (Turai),Jay agro-exports,23.42,158,115
+150,Bitter Gourd (Karela),Dhanlaxmi international,22.82,91,65
+151,Green Beans (French Beans),Mukund Exports,21.58,163,166
+152,Carrot (Gajar),Geewin Exim,22.93,163,162
+153,Okra (Bhindi),Dhanlaxmi international,28.53,76,93
+154,Bottle Gourd (Lauki),Yuvaraju Agro Impex,29.78,95,85
+155,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,24.43,168,119
+156,Colocasia (Arbi),Mukund Exports,21.47,155,142
+157,Spinach (Palak),Geewin Exim,24.27,146,131
+158,Spinach (Palak),Geewin Exim,26.53,84,89
+159,Brinjal (Baingan),Yuvaraju Agro Impex,25.51,151,89
+160,Drumstick (Sahjan),Mukund Exports,26.16,102,49
+161,Radish (Muli),Yuvaraju Agro Impex,22.26,90,134
+162,Ash Gourd (Petha),Essar Exports,25.75,102,140
+163,Carrot (Gajar),Yuvaraju Agro Impex,28.84,172,196
+164,Green Beans (French Beans),Jay agro-exports,26.98,82,86
+165,Radish (Muli),Mukund Exports,25.62,71,172
+166,Amaranth Leaves (Chaulai),Sai Vegetables Pvt Ltd,20.49,43,196
+167,Brinjal (Baingan),Essar Exports,24.53,110,37
+168,Cabbage (Patta Gobi),Mukund Exports,20.43,69,184
+169,Green Beans (French Beans),Yuvaraju Agro Impex,28.93,103,102
+170,Sweet Potato (Shakarkandi),Yuvaraju Agro Impex,29.0,192,177
+171,Spinach (Palak),Geewin Exim,23.69,152,165
+172,Bitter Gourd (Karela),Geewin Exim,24.38,30,175
+173,Bottle Gourd (Lauki),Yuvaraju Agro Impex,27.56,144,149
+174,Kohlrabi (Gogri),Jay agro-exports,23.74,54,94
+175,Sweet Potato (Shakarkandi),Sai Vegetables Pvt Ltd,26.07,158,89
+176,Fenugreek Leaves (Methi),Dhanlaxmi international,21.69,158,194
+177,Pumpkin (Kaddu),Dhanlaxmi international,24.1,89,83
+178,Potato (Aloo),Sai Vegetables Pvt Ltd,28.38,191,198
+179,Coriander Leaves (Dhaniya),Mukund Exports,27.84,37,43
+180,Coriander Leaves (Dhaniya),Sai Vegetables Pvt Ltd,25.01,65,62
+181,Bottle Gourd (Lauki),Geewin Exim,20.42,63,137
+182,Onion (Pyaaz),Yuvaraju Agro Impex,29.38,165,189
+183,Peas (Matar),Pisum Foods,28.88,144,40
+184,Green Beans (French Beans),Sai Vegetables Pvt Ltd,28.07,182,127
+185,Green Beans (French Beans),Sai Vegetables Pvt Ltd,27.51,171,27
+186,Spinach (Palak),Geewin Exim,25.53,159,122
+187,Potato (Aloo),Essar Exports,25.96,111,136
+188,Kohlrabi (Gogri),Geewin Exim,22.71,153,195
+189,Coriander Leaves (Dhaniya),Dhanlaxmi international,26.83,29,178
+190,Sweet Potato (Shakarkandi),Pisum Foods,26.97,135,35
+191,Onion (Pyaaz),Essar Exports,26.72,177,165
+192,Kohlrabi (Gogri),Essar Exports,22.37,89,156
+193,Green Beans (French Beans),Sai Vegetables Pvt Ltd,24.06,27,27
+194,Sweet Potato (Shakarkandi),Jay agro-exports,20.9,82,140
+195,Green Beans (French Beans),Jay agro-exports,23.29,132,102
+196,Bottle Gourd (Lauki),Essar Exports,21.37,121,186
+197,Ridge Gourd (Turai),Essar Exports,21.55,127,34
+198,Green Beans (French Beans),Dhanlaxmi international,22.52,87,145
+199,Onion (Pyaaz),Jay agro-exports,22.47,158,110
+200,Kohlrabi (Gogri),Pisum Foods,20.02,174,39
+201,Fenugreek Leaves (Methi),Essar Exports,21.08,38,95
+202,Curry Leaves (Kadi Patta),Geewin Exim,27.13,65,29
+203,Colocasia (Arbi),Essar Exports,29.86,99,109
+204,Onion (Pyaaz),Geewin Exim,22.34,75,124
+205,Potato (Aloo),Yuvaraju Agro Impex,29.92,124,151
+206,Ridge Gourd (Turai),Essar Exports,28.67,71,98
+207,Drumstick (Sahjan),Sai Vegetables Pvt Ltd,27.94,141,109
+208,Cauliflower (Gobi),Essar Exports,21.19,189,179
+209,Spinach (Palak),Sai Vegetables Pvt Ltd,28.76,168,191
+210,Amaranth Leaves (Chaulai),Mukund Exports,22.06,175,111
+211,Cauliflower (Gobi),Jay agro-exports,27.81,185,171
+212,Curry Leaves (Kadi Patta),Jay agro-exports,28.36,163,110
+213,Sweet Potato (Shakarkandi),Geewin Exim,29.44,150,144
+214,Potato (Aloo),Dhanlaxmi international,25.23,186,196
+215,Sweet Potato (Shakarkandi),Mukund Exports,25.52,141,106
+216,Okra (Bhindi),Jay agro-exports,27.62,133,151
+217,Onion (Pyaaz),Sai Vegetables Pvt Ltd,28.43,55,58
+218,Onion (Pyaaz),Mukund Exports,21.22,111,32
+219,Sweet Potato (Shakarkandi),Essar Exports,27.46,120,80
+220,Green Beans (French Beans),Yuvaraju Agro Impex,23.97,113,172
+221,Radish (Muli),Yuvaraju Agro Impex,22.67,196,51
+222,Cabbage (Patta Gobi),Mukund Exports,27.12,157,187
+223,Curry Leaves (Kadi Patta),Sai Vegetables Pvt Ltd,29.66,57,134
+224,Cauliflower (Gobi),Sai Vegetables Pvt Ltd,21.25,63,128
+225,Bottle Gourd (Lauki),Jay agro-exports,26.4,80,39
+226,Cauliflower (Gobi),Essar Exports,28.29,107,35
+227,Sweet Potato (Shakarkandi),Essar Exports,29.32,159,83
+228,Cauliflower (Gobi),Mukund Exports,24.42,139,139
+229,Sweet Potato (Shakarkandi),Dhanlaxmi international,29.98,101,65
+230,Radish (Muli),Pisum Foods,26.19,184,78
+231,Carrot (Gajar),Essar Exports,21.21,165,124
+232,Spinach (Palak),Jay agro-exports,20.9,37,40
+233,Tomato (Tamatar),Yuvaraju Agro Impex,22.86,70,104
+234,Ash Gourd (Petha),Dhanlaxmi international,24.74,178,87
+235,Spinach (Palak),Jay agro-exports,23.57,156,74
+236,Okra (Bhindi),Essar Exports,24.04,76,121
+237,Sweet Potato (Shakarkandi),Jay agro-exports,28.5,171,133
+238,Sweet Potato (Shakarkandi),Essar Exports,28.33,192,31
+239,Coriander Leaves (Dhaniya),Pisum Foods,25.4,176,79
+240,Potato (Aloo),Pisum Foods,29.13,185,186
+241,Drumstick (Sahjan),Sai Vegetables Pvt Ltd,29.93,146,46
+242,Drumstick (Sahjan),Geewin Exim,24.34,75,120
+243,Coriander Leaves (Dhaniya),Essar Exports,28.45,155,172
+244,Potato (Aloo),Jay agro-exports,26.02,35,60
+245,Tomato (Tamatar),Sai Vegetables Pvt Ltd,20.18,194,147
+246,Bitter Gourd (Karela),Essar Exports,25.14,182,26
+247,Amaranth Leaves (Chaulai),Essar Exports,21.18,188,149
+248,Amaranth Leaves (Chaulai),Mukund Exports,27.81,113,118
+249,Fenugreek Leaves (Methi),Sai Vegetables Pvt Ltd,25.83,141,25
+250,Carrot (Gajar),Geewin Exim,29.57,106,178
+251,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,24.07,156,140
+252,Ridge Gourd (Turai),Mukund Exports,27.7,96,142
+253,Kohlrabi (Gogri),Geewin Exim,27.11,182,197
+254,Colocasia (Arbi),Dhanlaxmi international,29.6,167,160
+255,Tomato (Tamatar),Dhanlaxmi international,25.8,190,107
+256,Peas (Matar),Essar Exports,28.38,94,145
+257,Pumpkin (Kaddu),Dhanlaxmi international,20.55,27,143
+258,Curry Leaves (Kadi Patta),Geewin Exim,23.43,83,158
+259,Snake Gourd (Chura),Jay agro-exports,28.5,50,79
+260,Pumpkin (Kaddu),Yuvaraju Agro Impex,25.96,26,178
+261,Pumpkin (Kaddu),Sai Vegetables Pvt Ltd,29.38,111,172
+262,Brinjal (Baingan),Essar Exports,20.1,61,180
+263,Amaranth Leaves (Chaulai),Mukund Exports,23.9,195,143
+264,Green Beans (French Beans),Mukund Exports,21.98,62,78
+265,Potato (Aloo),Sai Vegetables Pvt Ltd,29.0,59,69
+266,Snake Gourd (Chura),Jay agro-exports,24.33,167,30
+267,Okra (Bhindi),Dhanlaxmi international,21.04,187,192
+268,Amaranth Leaves (Chaulai),Jay agro-exports,21.18,31,132
+269,Ridge Gourd (Turai),Dhanlaxmi international,29.46,117,113
+270,Kohlrabi (Gogri),Pisum Foods,29.95,183,106
+271,Fenugreek Leaves (Methi),Sai Vegetables Pvt Ltd,27.0,99,179
+272,Ridge Gourd (Turai),Sai Vegetables Pvt Ltd,27.99,100,70
+273,Coriander Leaves (Dhaniya),Dhanlaxmi international,29.35,88,61
+274,Drumstick (Sahjan),Mukund Exports,27.14,31,125
+275,Bitter Gourd (Karela),Jay agro-exports,28.74,79,65
+276,Colocasia (Arbi),Yuvaraju Agro Impex,26.63,167,57
+277,Brinjal (Baingan),Pisum Foods,29.03,35,198
+278,Brinjal (Baingan),Geewin Exim,25.87,69,185
+279,Spinach (Palak),Geewin Exim,29.7,144,187
+280,Ash Gourd (Petha),Yuvaraju Agro Impex,29.35,156,90
+281,Cauliflower (Gobi),Mukund Exports,21.72,151,158
+282,Radish (Muli),Yuvaraju Agro Impex,28.47,132,31
+283,Potato (Aloo),Yuvaraju Agro Impex,21.34,151,169
+284,Fenugreek Leaves (Methi),Jay agro-exports,24.75,137,175
+285,Mint Leaves (Pudina),Sai Vegetables Pvt Ltd,22.18,110,94
+286,Fenugreek Leaves (Methi),Mukund Exports,29.59,120,173
+287,Tindora (Tinday),Mukund Exports,29.83,27,167
+288,Pumpkin (Kaddu),Mukund Exports,26.91,121,89
+289,Brinjal (Baingan),Sai Vegetables Pvt Ltd,28.36,195,141
+290,Tomato (Tamatar),Sai Vegetables Pvt Ltd,23.56,140,132
+291,Fenugreek Leaves (Methi),Essar Exports,23.24,31,167
+292,Cauliflower (Gobi),Mukund Exports,28.26,32,134
+293,Kohlrabi (Gogri),Sai Vegetables Pvt Ltd,25.64,135,80
+294,Tindora (Tinday),Yuvaraju Agro Impex,27.37,136,114
+295,Potato (Aloo),Yuvaraju Agro Impex,21.0,92,108
+296,Brinjal (Baingan),Yuvaraju Agro Impex,27.77,69,40
+297,Coriander Leaves (Dhaniya),Dhanlaxmi international,23.36,92,80
+298,Onion (Pyaaz),Mukund Exports,21.02,162,83
+299,Fenugreek Leaves (Methi),Sai Vegetables Pvt Ltd,27.66,148,181
+300,Snake Gourd (Chura),Essar Exports,28.67,31,178
+301,Curry Leaves (Kadi Patta),Yuvaraju Agro Impex,22.41,148,72
+302,Peas (Matar),Sai Vegetables Pvt Ltd,27.89,123,129
+303,Ridge Gourd (Turai),Yuvaraju Agro Impex,23.46,187,152
+304,Kohlrabi (Gogri),Dhanlaxmi international,24.13,30,140
+305,Colocasia (Arbi),Pisum Foods,29.94,55,94
+306,Bitter Gourd (Karela),Jay agro-exports,28.44,181,175
+307,Amaranth Leaves (Chaulai),Yuvaraju Agro Impex,23.43,94,115
+308,Okra (Bhindi),Sai Vegetables Pvt Ltd,27.0,79,49
+309,Colocasia (Arbi),Jay agro-exports,23.16,129,198
+310,Green Beans (French Beans),Sai Vegetables Pvt Ltd,25.45,152,29
+311,Cabbage (Patta Gobi),Pisum Foods,29.44,194,67
+312,Cauliflower (Gobi),Pisum Foods,20.36,37,113
+313,Colocasia (Arbi),Jay agro-exports,29.64,98,26
+314,Bitter Gourd (Karela),Mukund Exports,25.15,155,39
+315,Sweet Potato (Shakarkandi),Pisum Foods,20.01,82,89
+316,Kohlrabi (Gogri),Pisum Foods,29.53,158,40
+317,Kohlrabi (Gogri),Pisum Foods,26.85,79,75
+318,Tomato (Tamatar),Essar Exports,25.92,63,68
+319,Colocasia (Arbi),Dhanlaxmi international,20.4,173,184
+320,Snake Gourd (Chura),Yuvaraju Agro Impex,26.3,111,126
+321,Amaranth Leaves (Chaulai),Pisum Foods,27.59,25,116
+322,Sweet Potato (Shakarkandi),Jay agro-exports,22.38,173,96
+323,Carrot (Gajar),Geewin Exim,21.69,137,55
+324,Tomato (Tamatar),Essar Exports,24.23,128,95
+325,Kohlrabi (Gogri),Essar Exports,24.4,59,64
+326,Tomato (Tamatar),Geewin Exim,29.5,159,189
+327,Ash Gourd (Petha),Geewin Exim,26.66,27,55
+328,Amaranth Leaves (Chaulai),Mukund Exports,28.04,33,123
+329,Fenugreek Leaves (Methi),Jay agro-exports,22.63,89,47
+330,Drumstick (Sahjan),Geewin Exim,20.93,33,100
+331,Tindora (Tinday),Jay agro-exports,28.42,37,107
+332,Ridge Gourd (Turai),Geewin Exim,28.44,178,135
+333,Curry Leaves (Kadi Patta),Mukund Exports,25.1,139,42
+334,Bottle Gourd (Lauki),Essar Exports,27.2,132,168
+335,Cauliflower (Gobi),Jay agro-exports,25.83,116,81
+336,Colocasia (Arbi),Mukund Exports,26.18,105,103
+337,Tindora (Tinday),Sai Vegetables Pvt Ltd,20.86,197,110
+338,Snake Gourd (Chura),Geewin Exim,20.63,28,106
+339,Ash Gourd (Petha),Yuvaraju Agro Impex,26.53,94,56
+340,Peas (Matar),Dhanlaxmi international,21.03,164,50
+341,Cabbage (Patta Gobi),Pisum Foods,24.15,163,154
+342,Curry Leaves (Kadi Patta),Jay agro-exports,29.01,184,36
+343,Potato (Aloo),Yuvaraju Agro Impex,23.9,173,160
+344,Drumstick (Sahjan),Jay agro-exports,26.72,77,183
+345,Cabbage (Patta Gobi),Pisum Foods,21.75,113,127
+346,Coriander Leaves (Dhaniya),Mukund Exports,29.5,98,79
+347,Tindora (Tinday),Mukund Exports,21.98,43,59
+348,Fenugreek Leaves (Methi),Yuvaraju Agro Impex,28.88,177,105
+349,Bottle Gourd (Lauki),Sai Vegetables Pvt Ltd,22.07,198,151
+350,Tomato (Tamatar),Essar Exports,21.41,62,107
+351,Cauliflower (Gobi),Sai Vegetables Pvt Ltd,23.17,198,156
+352,Green Beans (French Beans),Jay agro-exports,28.71,26,76
+353,Ridge Gourd (Turai),Jay agro-exports,25.24,129,111
+354,Peas (Matar),Geewin Exim,27.4,148,40
+355,Colocasia (Arbi),Pisum Foods,20.44,44,190
+356,Cauliflower (Gobi),Essar Exports,21.24,32,176
+357,Tindora (Tinday),Mukund Exports,24.13,150,99
+358,Pumpkin (Kaddu),Sai Vegetables Pvt Ltd,26.1,117,85
+359,Snake Gourd (Chura),Pisum Foods,20.09,128,148
+360,Curry Leaves (Kadi Patta),Yuvaraju Agro Impex,21.27,107,71
+361,Pumpkin (Kaddu),Jay agro-exports,20.65,48,77
+362,Fenugreek Leaves (Methi),Mukund Exports,22.58,131,69
+363,Cabbage (Patta Gobi),Geewin Exim,24.68,153,33
+364,Drumstick (Sahjan),Sai Vegetables Pvt Ltd,21.52,112,97
+365,Bottle Gourd (Lauki),Essar Exports,20.39,161,125
+366,Ridge Gourd (Turai),Jay agro-exports,23.64,180,164
+367,Pumpkin (Kaddu),Geewin Exim,21.06,130,107
+368,Cauliflower (Gobi),Dhanlaxmi international,20.82,102,28
+369,Kohlrabi (Gogri),Dhanlaxmi international,29.32,182,144
+370,Fenugreek Leaves (Methi),Pisum Foods,24.63,46,160
+371,Colocasia (Arbi),Mukund Exports,26.92,54,69
+372,Tindora (Tinday),Essar Exports,27.58,58,151
+373,Tindora (Tinday),Sai Vegetables Pvt Ltd,26.12,63,109
+374,Coriander Leaves (Dhaniya),Yuvaraju Agro Impex,25.55,126,71
+375,Bitter Gourd (Karela),Dhanlaxmi international,26.07,190,115
+376,Snake Gourd (Chura),Mukund Exports,29.82,33,132
+377,Pumpkin (Kaddu),Essar Exports,21.3,67,32
+378,Spinach (Palak),Essar Exports,29.74,106,56
+379,Potato (Aloo),Yuvaraju Agro Impex,24.95,190,184
+380,Bitter Gourd (Karela),Dhanlaxmi international,25.75,198,147
+381,Snake Gourd (Chura),Dhanlaxmi international,29.76,163,119
+382,Radish (Muli),Dhanlaxmi international,25.58,166,102
+383,Okra (Bhindi),Geewin Exim,28.51,110,142
+384,Ash Gourd (Petha),Geewin Exim,21.48,71,94
+385,Colocasia (Arbi),Geewin Exim,28.45,176,105
+386,Mint Leaves (Pudina),Geewin Exim,27.77,124,129
+387,Cauliflower (Gobi),Mukund Exports,20.57,120,103
+388,Cabbage (Patta Gobi),Pisum Foods,22.34,82,36
+389,Spinach (Palak),Jay agro-exports,29.86,155,135
+390,Bottle Gourd (Lauki),Dhanlaxmi international,23.3,134,134
+391,Fenugreek Leaves (Methi),Dhanlaxmi international,26.31,159,40
+392,Onion (Pyaaz),Jay agro-exports,22.49,188,102
+393,Mint Leaves (Pudina),Essar Exports,22.47,179,109
+394,Fenugreek Leaves (Methi),Yuvaraju Agro Impex,22.12,84,76
+395,Potato (Aloo),Jay agro-exports,24.98,188,61
+396,Sweet Potato (Shakarkandi),Yuvaraju Agro Impex,28.28,159,158
+397,Bottle Gourd (Lauki),Yuvaraju Agro Impex,22.05,173,84
+398,Onion (Pyaaz),Mukund Exports,25.64,155,155
+399,Ash Gourd (Petha),Geewin Exim,20.63,124,48
+400,Ash Gourd (Petha),Yuvaraju Agro Impex,21.37,78,170
+401,Kohlrabi (Gogri),Geewin Exim,29.27,105,174
+402,Okra (Bhindi),Essar Exports,26.97,118,34
+403,Carrot (Gajar),Geewin Exim,21.55,71,179
+404,Bottle Gourd (Lauki),Dhanlaxmi international,20.13,42,130
+405,Bottle Gourd (Lauki),Sai Vegetables Pvt Ltd,23.74,81,68
+406,Green Beans (French Beans),Essar Exports,23.88,52,127
+407,Coriander Leaves (Dhaniya),Sai Vegetables Pvt Ltd,25.29,170,151
+408,Kohlrabi (Gogri),Yuvaraju Agro Impex,20.9,85,78
+409,Fenugreek Leaves (Methi),Dhanlaxmi international,25.29,159,196
+410,Brinjal (Baingan),Sai Vegetables Pvt Ltd,26.91,103,167
+411,Green Beans (French Beans),Pisum Foods,25.47,37,99
+412,Radish (Muli),Geewin Exim,28.06,144,162
+413,Okra (Bhindi),Sai Vegetables Pvt Ltd,24.01,74,138
+414,Kohlrabi (Gogri),Mukund Exports,29.17,114,59
+415,Bottle Gourd (Lauki),Sai Vegetables Pvt Ltd,21.52,79,186
+416,Onion (Pyaaz),Yuvaraju Agro Impex,29.4,83,79
+417,Tomato (Tamatar),Dhanlaxmi international,24.33,100,123
+418,Tomato (Tamatar),Mukund Exports,21.42,38,90
+419,Carrot (Gajar),Yuvaraju Agro Impex,21.99,129,176
+420,Pumpkin (Kaddu),Yuvaraju Agro Impex,28.06,81,169
+421,Drumstick (Sahjan),Jay agro-exports,25.06,107,131
+422,Kohlrabi (Gogri),Geewin Exim,27.56,136,161
+423,Tindora (Tinday),Jay agro-exports,24.64,48,25
+424,Bottle Gourd (Lauki),Sai Vegetables Pvt Ltd,27.0,172,122
+425,Drumstick (Sahjan),Jay agro-exports,20.41,96,38
+426,Kohlrabi (Gogri),Jay agro-exports,25.0,67,161
+427,Fenugreek Leaves (Methi),Yuvaraju Agro Impex,28.72,120,120
+428,Brinjal (Baingan),Yuvaraju Agro Impex,21.85,36,198
+429,Okra (Bhindi),Mukund Exports,20.14,64,140
+430,Colocasia (Arbi),Dhanlaxmi international,23.17,132,178
+431,Peas (Matar),Pisum Foods,25.17,115,184
+432,Brinjal (Baingan),Essar Exports,24.95,148,173
+433,Fenugreek Leaves (Methi),Yuvaraju Agro Impex,21.32,167,103
+434,Kohlrabi (Gogri),Yuvaraju Agro Impex,20.46,25,84
+435,Cauliflower (Gobi),Geewin Exim,26.51,196,107
+436,Radish (Muli),Dhanlaxmi international,26.85,77,170
+437,Onion (Pyaaz),Jay agro-exports,26.13,87,198
+438,Onion (Pyaaz),Geewin Exim,25.0,128,193
+439,Green Beans (French Beans),Dhanlaxmi international,20.58,57,119
+440,Colocasia (Arbi),Mukund Exports,22.51,69,182
+441,Curry Leaves (Kadi Patta),Pisum Foods,20.48,157,106
+442,Coriander Leaves (Dhaniya),Mukund Exports,25.74,88,109
+443,Ridge Gourd (Turai),Dhanlaxmi international,23.51,149,134
+444,Fenugreek Leaves (Methi),Geewin Exim,24.15,79,174
+445,Colocasia (Arbi),Yuvaraju Agro Impex,23.64,112,150
+446,Ash Gourd (Petha),Sai Vegetables Pvt Ltd,29.26,83,30
+447,Bottle Gourd (Lauki),Yuvaraju Agro Impex,22.98,75,191
+448,Ridge Gourd (Turai),Pisum Foods,22.72,166,179
+449,Brinjal (Baingan),Sai Vegetables Pvt Ltd,21.46,140,44
+450,Kohlrabi (Gogri),Dhanlaxmi international,25.07,135,94
+451,Brinjal (Baingan),Mukund Exports,24.33,114,111
+452,Ash Gourd (Petha),Mukund Exports,21.67,113,32
+453,Amaranth Leaves (Chaulai),Mukund Exports,23.14,36,36
+454,Mint Leaves (Pudina),Geewin Exim,22.92,72,54
+455,Green Beans (French Beans),Geewin Exim,20.87,172,172
+456,Bitter Gourd (Karela),Pisum Foods,24.66,131,153
+457,Ridge Gourd (Turai),Geewin Exim,23.26,131,149
+458,Cabbage (Patta Gobi),Dhanlaxmi international,22.08,115,190
+459,Mint Leaves (Pudina),Mukund Exports,24.27,121,174
+460,Ash Gourd (Petha),Geewin Exim,22.45,177,72
+461,Onion (Pyaaz),Jay agro-exports,22.14,195,157
+462,Pumpkin (Kaddu),Essar Exports,26.24,45,52
+463,Onion (Pyaaz),Essar Exports,21.39,190,154
+464,Brinjal (Baingan),Geewin Exim,26.41,94,68
+465,Colocasia (Arbi),Jay agro-exports,25.35,109,127
+466,Pumpkin (Kaddu),Pisum Foods,24.28,108,190
+467,Tomato (Tamatar),Jay agro-exports,29.19,118,119
+468,Ash Gourd (Petha),Yuvaraju Agro Impex,24.92,161,101
+469,Snake Gourd (Chura),Geewin Exim,22.3,112,136
+470,Tindora (Tinday),Essar Exports,25.62,68,183
+471,Green Beans (French Beans),Sai Vegetables Pvt Ltd,22.38,143,193
+472,Bitter Gourd (Karela),Essar Exports,23.34,85,36
+473,Amaranth Leaves (Chaulai),Dhanlaxmi international,28.55,120,31
+474,Okra (Bhindi),Mukund Exports,22.9,170,127
+475,Bottle Gourd (Lauki),Pisum Foods,23.97,103,42
+476,Bottle Gourd (Lauki),Pisum Foods,28.4,97,42
+477,Fenugreek Leaves (Methi),Dhanlaxmi international,27.63,134,146
+478,Brinjal (Baingan),Jay agro-exports,27.19,167,30
+479,Bottle Gourd (Lauki),Yuvaraju Agro Impex,23.26,40,173
+480,Bitter Gourd (Karela),Mukund Exports,22.79,62,102
+481,Tindora (Tinday),Mukund Exports,21.1,124,94
+482,Brinjal (Baingan),Essar Exports,29.54,153,174
+483,Kohlrabi (Gogri),Yuvaraju Agro Impex,25.61,83,58
+484,Curry Leaves (Kadi Patta),Jay agro-exports,29.96,118,113
+485,Potato (Aloo),Geewin Exim,28.14,88,174
+486,Drumstick (Sahjan),Dhanlaxmi international,26.58,180,112
+487,Pumpkin (Kaddu),Jay agro-exports,28.85,172,90
+488,Cabbage (Patta Gobi),Pisum Foods,20.35,100,123
+489,Radish (Muli),Yuvaraju Agro Impex,22.96,61,164
+490,Snake Gourd (Chura),Sai Vegetables Pvt Ltd,24.28,32,32
+491,Kohlrabi (Gogri),Yuvaraju Agro Impex,29.8,86,59
+492,Okra (Bhindi),Pisum Foods,20.98,76,29
+493,Curry Leaves (Kadi Patta),Jay agro-exports,20.86,62,128
+494,Pumpkin (Kaddu),Yuvaraju Agro Impex,27.47,182,117
+495,Tindora (Tinday),Jay agro-exports,24.06,147,192
+496,Snake Gourd (Chura),Mukund Exports,26.56,29,174
+497,Brinjal (Baingan),Essar Exports,29.77,51,101
+498,Drumstick (Sahjan),Dhanlaxmi international,23.88,169,87
+499,Spinach (Palak),Essar Exports,22.23,167,114
+500,Radish (Muli),Pisum Foods,21.57,112,137
+501,Snake Gourd (Chura),Essar Exports,25.01,169,123
+502,Green Beans (French Beans),Jay agro-exports,24.45,99,137
+503,Sweet Potato (Shakarkandi),Essar Exports,22.13,66,89
+504,Ridge Gourd (Turai),Sai Vegetables Pvt Ltd,29.23,67,128
+505,Snake Gourd (Chura),Dhanlaxmi international,20.74,133,48
+506,Bottle Gourd (Lauki),Mukund Exports,22.24,178,172
+507,Ash Gourd (Petha),Geewin Exim,20.99,91,43
+508,Coriander Leaves (Dhaniya),Pisum Foods,24.54,143,192
+509,Bitter Gourd (Karela),Sai Vegetables Pvt Ltd,22.9,129,41
+510,Radish (Muli),Sai Vegetables Pvt Ltd,25.57,85,153
+511,Colocasia (Arbi),Geewin Exim,24.38,52,144
+512,Onion (Pyaaz),Pisum Foods,24.57,86,168
+513,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,24.94,37,113
+514,Bitter Gourd (Karela),Dhanlaxmi international,27.2,85,56
+515,Ash Gourd (Petha),Geewin Exim,24.1,186,96
+516,Potato (Aloo),Sai Vegetables Pvt Ltd,23.88,184,150
+517,Potato (Aloo),Jay agro-exports,26.84,104,118
+518,Coriander Leaves (Dhaniya),Dhanlaxmi international,26.41,110,83
+519,Snake Gourd (Chura),Dhanlaxmi international,22.21,170,164
+520,Bottle Gourd (Lauki),Sai Vegetables Pvt Ltd,22.57,139,48
+521,Amaranth Leaves (Chaulai),Yuvaraju Agro Impex,23.95,87,131
+522,Amaranth Leaves (Chaulai),Essar Exports,23.75,115,199
+523,Radish (Muli),Yuvaraju Agro Impex,24.57,72,178
+524,Cauliflower (Gobi),Yuvaraju Agro Impex,22.17,88,55
+525,Curry Leaves (Kadi Patta),Geewin Exim,21.25,99,150
+526,Bottle Gourd (Lauki),Dhanlaxmi international,23.09,113,183
+527,Pumpkin (Kaddu),Geewin Exim,22.06,95,131
+528,Peas (Matar),Geewin Exim,23.01,124,67
+529,Onion (Pyaaz),Dhanlaxmi international,24.71,113,199
+530,Mint Leaves (Pudina),Sai Vegetables Pvt Ltd,27.71,93,175
+531,Tindora (Tinday),Jay agro-exports,20.55,58,162
+532,Brinjal (Baingan),Pisum Foods,23.96,115,84
+533,Curry Leaves (Kadi Patta),Dhanlaxmi international,21.76,59,114
+534,Bitter Gourd (Karela),Essar Exports,21.23,52,196
+535,Spinach (Palak),Geewin Exim,23.95,65,81
+536,Radish (Muli),Mukund Exports,21.44,166,87
+537,Amaranth Leaves (Chaulai),Essar Exports,26.51,106,154
+538,Colocasia (Arbi),Sai Vegetables Pvt Ltd,21.02,55,75
+539,Snake Gourd (Chura),Essar Exports,25.76,34,157
+540,Peas (Matar),Mukund Exports,26.73,88,31
+541,Carrot (Gajar),Sai Vegetables Pvt Ltd,25.46,127,48
+542,Bottle Gourd (Lauki),Essar Exports,25.07,46,194
+543,Ridge Gourd (Turai),Yuvaraju Agro Impex,29.42,169,57
+544,Fenugreek Leaves (Methi),Pisum Foods,21.42,195,133
+545,Coriander Leaves (Dhaniya),Geewin Exim,22.18,101,73
+546,Bottle Gourd (Lauki),Sai Vegetables Pvt Ltd,29.08,183,102
+547,Pumpkin (Kaddu),Jay agro-exports,21.72,130,179
+548,Green Beans (French Beans),Yuvaraju Agro Impex,29.41,46,84
+549,Okra (Bhindi),Yuvaraju Agro Impex,29.83,91,99
+550,Cabbage (Patta Gobi),Dhanlaxmi international,26.92,121,200
+551,Brinjal (Baingan),Yuvaraju Agro Impex,28.26,65,136
+552,Fenugreek Leaves (Methi),Essar Exports,27.2,68,147
+553,Tindora (Tinday),Mukund Exports,23.74,39,84
+554,Carrot (Gajar),Yuvaraju Agro Impex,28.29,39,78
+555,Kohlrabi (Gogri),Geewin Exim,24.64,193,87
+556,Ridge Gourd (Turai),Pisum Foods,26.55,87,101
+557,Onion (Pyaaz),Geewin Exim,23.59,70,195
+558,Cabbage (Patta Gobi),Mukund Exports,20.15,180,65
+559,Snake Gourd (Chura),Pisum Foods,23.44,148,153
+560,Okra (Bhindi),Jay agro-exports,25.73,109,123
+561,Snake Gourd (Chura),Pisum Foods,26.32,117,69
+562,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,29.5,47,48
+563,Ash Gourd (Petha),Pisum Foods,23.43,143,41
+564,Pumpkin (Kaddu),Sai Vegetables Pvt Ltd,28.74,69,174
+565,Carrot (Gajar),Yuvaraju Agro Impex,26.53,188,150
+566,Peas (Matar),Dhanlaxmi international,25.72,190,172
+567,Onion (Pyaaz),Yuvaraju Agro Impex,23.24,50,117
+568,Peas (Matar),Mukund Exports,29.93,69,106
+569,Sweet Potato (Shakarkandi),Geewin Exim,20.73,122,167
+570,Brinjal (Baingan),Mukund Exports,25.44,67,124
+571,Pumpkin (Kaddu),Mukund Exports,27.29,155,181
+572,Radish (Muli),Jay agro-exports,25.48,45,51
+573,Cauliflower (Gobi),Pisum Foods,26.27,34,180
+574,Carrot (Gajar),Essar Exports,27.45,94,52
+575,Ridge Gourd (Turai),Geewin Exim,28.04,33,194
+576,Cabbage (Patta Gobi),Geewin Exim,28.03,129,178
+577,Kohlrabi (Gogri),Mukund Exports,24.49,31,41
+578,Ash Gourd (Petha),Mukund Exports,24.33,181,88
+579,Tomato (Tamatar),Dhanlaxmi international,21.51,40,140
+580,Tindora (Tinday),Jay agro-exports,27.41,123,174
+581,Amaranth Leaves (Chaulai),Jay agro-exports,28.84,91,177
+582,Tindora (Tinday),Yuvaraju Agro Impex,24.81,47,83
+583,Mint Leaves (Pudina),Dhanlaxmi international,24.67,84,43
+584,Tindora (Tinday),Sai Vegetables Pvt Ltd,20.86,89,103
+585,Peas (Matar),Dhanlaxmi international,23.33,167,91
+586,Coriander Leaves (Dhaniya),Dhanlaxmi international,22.06,134,85
+587,Bottle Gourd (Lauki),Yuvaraju Agro Impex,20.78,122,40
+588,Mint Leaves (Pudina),Yuvaraju Agro Impex,24.76,110,140
+589,Tindora (Tinday),Pisum Foods,27.57,55,99
+590,Spinach (Palak),Essar Exports,22.54,112,45
+591,Curry Leaves (Kadi Patta),Pisum Foods,22.2,95,25
+592,Kohlrabi (Gogri),Yuvaraju Agro Impex,28.94,148,143
+593,Tomato (Tamatar),Mukund Exports,20.59,95,86
+594,Tomato (Tamatar),Essar Exports,26.1,116,108
+595,Potato (Aloo),Yuvaraju Agro Impex,29.33,36,64
+596,Kohlrabi (Gogri),Pisum Foods,23.4,92,99
+597,Bitter Gourd (Karela),Geewin Exim,24.9,111,26
+598,Cauliflower (Gobi),Pisum Foods,29.28,30,58
+599,Kohlrabi (Gogri),Pisum Foods,21.26,136,52
+600,Carrot (Gajar),Geewin Exim,28.43,173,137
+601,Spinach (Palak),Dhanlaxmi international,21.27,28,28
+602,Potato (Aloo),Pisum Foods,21.29,43,59
+603,Tomato (Tamatar),Dhanlaxmi international,22.75,107,63
+604,Tindora (Tinday),Geewin Exim,20.85,31,137
+605,Okra (Bhindi),Essar Exports,21.81,43,69
+606,Curry Leaves (Kadi Patta),Dhanlaxmi international,26.21,57,73
+607,Kohlrabi (Gogri),Sai Vegetables Pvt Ltd,23.65,134,31
+608,Amaranth Leaves (Chaulai),Dhanlaxmi international,20.19,134,32
+609,Cabbage (Patta Gobi),Mukund Exports,24.76,188,78
+610,Colocasia (Arbi),Sai Vegetables Pvt Ltd,29.6,130,136
+611,Coriander Leaves (Dhaniya),Yuvaraju Agro Impex,24.54,91,133
+612,Spinach (Palak),Jay agro-exports,25.07,161,180
+613,Okra (Bhindi),Dhanlaxmi international,21.46,35,178
+614,Curry Leaves (Kadi Patta),Geewin Exim,22.6,167,153
+615,Fenugreek Leaves (Methi),Jay agro-exports,23.67,39,106
+616,Onion (Pyaaz),Dhanlaxmi international,21.3,113,111
+617,Peas (Matar),Essar Exports,22.91,77,187
+618,Okra (Bhindi),Geewin Exim,29.71,70,180
+619,Spinach (Palak),Yuvaraju Agro Impex,24.17,36,32
+620,Cauliflower (Gobi),Sai Vegetables Pvt Ltd,21.75,29,111
+621,Pumpkin (Kaddu),Pisum Foods,29.79,113,187
+622,Pumpkin (Kaddu),Essar Exports,26.82,154,63
+623,Cabbage (Patta Gobi),Dhanlaxmi international,28.35,84,42
+624,Curry Leaves (Kadi Patta),Jay agro-exports,22.58,55,95
+625,Colocasia (Arbi),Geewin Exim,26.5,164,60
+626,Cauliflower (Gobi),Jay agro-exports,28.92,139,31
+627,Fenugreek Leaves (Methi),Mukund Exports,20.37,169,194
+628,Sweet Potato (Shakarkandi),Geewin Exim,27.53,133,72
+629,Cabbage (Patta Gobi),Mukund Exports,26.46,138,136
+630,Green Beans (French Beans),Sai Vegetables Pvt Ltd,24.5,129,146
+631,Amaranth Leaves (Chaulai),Pisum Foods,22.72,129,73
+632,Radish (Muli),Pisum Foods,21.29,177,117
+633,Bottle Gourd (Lauki),Jay agro-exports,27.04,59,200
+634,Ridge Gourd (Turai),Mukund Exports,25.82,46,117
+635,Colocasia (Arbi),Dhanlaxmi international,25.21,59,107
+636,Onion (Pyaaz),Mukund Exports,24.24,74,85
+637,Brinjal (Baingan),Geewin Exim,25.4,163,159
+638,Spinach (Palak),Jay agro-exports,26.5,52,50
+639,Ridge Gourd (Turai),Dhanlaxmi international,25.74,44,149
+640,Kohlrabi (Gogri),Jay agro-exports,28.76,154,162
+641,Bottle Gourd (Lauki),Mukund Exports,20.66,106,66
+642,Potato (Aloo),Yuvaraju Agro Impex,21.52,164,27
+643,Potato (Aloo),Jay agro-exports,27.9,38,135
+644,Curry Leaves (Kadi Patta),Pisum Foods,22.02,138,193
+645,Kohlrabi (Gogri),Jay agro-exports,21.25,129,68
+646,Bitter Gourd (Karela),Jay agro-exports,26.0,42,117
+647,Snake Gourd (Chura),Yuvaraju Agro Impex,29.18,107,71
+648,Colocasia (Arbi),Essar Exports,29.29,61,57
+649,Coriander Leaves (Dhaniya),Essar Exports,20.89,175,113
+650,Radish (Muli),Essar Exports,20.8,38,151
+651,Kohlrabi (Gogri),Yuvaraju Agro Impex,23.18,105,76
+652,Curry Leaves (Kadi Patta),Mukund Exports,29.4,159,125
+653,Bitter Gourd (Karela),Dhanlaxmi international,29.71,175,74
+654,Spinach (Palak),Essar Exports,25.23,124,131
+655,Drumstick (Sahjan),Pisum Foods,22.82,36,145
+656,Radish (Muli),Pisum Foods,24.28,37,97
+657,Pumpkin (Kaddu),Sai Vegetables Pvt Ltd,26.65,68,174
+658,Fenugreek Leaves (Methi),Sai Vegetables Pvt Ltd,23.0,111,154
+659,Cabbage (Patta Gobi),Essar Exports,29.01,116,43
+660,Bitter Gourd (Karela),Mukund Exports,25.03,47,173
+661,Ridge Gourd (Turai),Yuvaraju Agro Impex,20.92,126,30
+662,Brinjal (Baingan),Geewin Exim,29.79,42,32
+663,Okra (Bhindi),Geewin Exim,27.66,75,44
+664,Cabbage (Patta Gobi),Pisum Foods,26.26,193,74
+665,Sweet Potato (Shakarkandi),Dhanlaxmi international,29.96,35,45
+666,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,24.91,36,123
+667,Amaranth Leaves (Chaulai),Essar Exports,25.02,32,87
+668,Tomato (Tamatar),Essar Exports,26.09,105,130
+669,Tindora (Tinday),Pisum Foods,25.15,165,166
+670,Tindora (Tinday),Yuvaraju Agro Impex,28.4,44,55
+671,Amaranth Leaves (Chaulai),Jay agro-exports,27.08,155,109
+672,Bottle Gourd (Lauki),Dhanlaxmi international,28.45,135,128
+673,Brinjal (Baingan),Essar Exports,24.31,36,36
+674,Bitter Gourd (Karela),Geewin Exim,29.24,181,187
+675,Sweet Potato (Shakarkandi),Pisum Foods,25.96,174,119
+676,Brinjal (Baingan),Jay agro-exports,24.25,92,27
+677,Coriander Leaves (Dhaniya),Jay agro-exports,25.12,70,37
+678,Fenugreek Leaves (Methi),Yuvaraju Agro Impex,22.76,106,73
+679,Bottle Gourd (Lauki),Mukund Exports,22.28,36,145
+680,Pumpkin (Kaddu),Jay agro-exports,21.65,176,78
+681,Amaranth Leaves (Chaulai),Geewin Exim,24.65,170,80
+682,Tindora (Tinday),Dhanlaxmi international,25.18,76,54
+683,Carrot (Gajar),Geewin Exim,21.74,188,167
+684,Ridge Gourd (Turai),Pisum Foods,28.73,54,118
+685,Curry Leaves (Kadi Patta),Essar Exports,21.83,189,149
+686,Fenugreek Leaves (Methi),Essar Exports,22.62,172,186
+687,Bottle Gourd (Lauki),Pisum Foods,21.44,101,78
+688,Mint Leaves (Pudina),Geewin Exim,21.3,103,52
+689,Potato (Aloo),Dhanlaxmi international,21.24,35,128
+690,Bottle Gourd (Lauki),Essar Exports,23.54,36,77
+691,Mint Leaves (Pudina),Mukund Exports,29.96,88,194
+692,Drumstick (Sahjan),Pisum Foods,29.34,161,147
+693,Ridge Gourd (Turai),Dhanlaxmi international,25.03,57,78
+694,Cabbage (Patta Gobi),Essar Exports,23.84,63,189
+695,Cabbage (Patta Gobi),Jay agro-exports,25.64,163,192
+696,Radish (Muli),Pisum Foods,21.75,178,125
+697,Radish (Muli),Pisum Foods,21.7,148,137
+698,Tindora (Tinday),Dhanlaxmi international,20.04,29,129
+699,Pumpkin (Kaddu),Mukund Exports,28.8,82,82
+700,Green Beans (French Beans),Dhanlaxmi international,24.0,132,166
+701,Cauliflower (Gobi),Jay agro-exports,28.06,112,128
+702,Tomato (Tamatar),Mukund Exports,21.16,93,182
+703,Cauliflower (Gobi),Geewin Exim,22.93,144,128
+704,Snake Gourd (Chura),Dhanlaxmi international,29.03,28,64
+705,Ridge Gourd (Turai),Geewin Exim,25.42,156,141
+706,Kohlrabi (Gogri),Jay agro-exports,21.97,153,63
+707,Snake Gourd (Chura),Mukund Exports,22.34,196,69
+708,Radish (Muli),Dhanlaxmi international,23.0,95,49
+709,Peas (Matar),Mukund Exports,22.56,151,43
+710,Bitter Gourd (Karela),Sai Vegetables Pvt Ltd,21.69,130,47
+711,Fenugreek Leaves (Methi),Essar Exports,22.33,187,66
+712,Tomato (Tamatar),Essar Exports,24.11,152,131
+713,Bitter Gourd (Karela),Yuvaraju Agro Impex,23.35,158,136
+714,Onion (Pyaaz),Mukund Exports,20.75,106,175
+715,Spinach (Palak),Sai Vegetables Pvt Ltd,20.95,67,134
+716,Okra (Bhindi),Mukund Exports,29.38,167,168
+717,Amaranth Leaves (Chaulai),Sai Vegetables Pvt Ltd,25.51,86,167
+718,Pumpkin (Kaddu),Dhanlaxmi international,26.23,101,132
+719,Fenugreek Leaves (Methi),Dhanlaxmi international,22.34,157,167
+720,Snake Gourd (Chura),Dhanlaxmi international,20.39,30,96
+721,Pumpkin (Kaddu),Essar Exports,26.01,200,165
+722,Pumpkin (Kaddu),Pisum Foods,24.38,110,140
+723,Onion (Pyaaz),Dhanlaxmi international,26.13,171,165
+724,Peas (Matar),Mukund Exports,28.19,134,64
+725,Drumstick (Sahjan),Dhanlaxmi international,26.14,137,110
+726,Amaranth Leaves (Chaulai),Pisum Foods,20.22,113,57
+727,Mint Leaves (Pudina),Sai Vegetables Pvt Ltd,24.02,84,172
+728,Ash Gourd (Petha),Geewin Exim,20.11,84,149
+729,Fenugreek Leaves (Methi),Pisum Foods,28.45,36,95
+730,Ash Gourd (Petha),Essar Exports,24.45,189,129
+731,Curry Leaves (Kadi Patta),Essar Exports,24.01,104,78
+732,Ridge Gourd (Turai),Geewin Exim,28.73,174,171
+733,Sweet Potato (Shakarkandi),Jay agro-exports,20.06,173,28
+734,Carrot (Gajar),Sai Vegetables Pvt Ltd,22.26,114,158
+735,Amaranth Leaves (Chaulai),Pisum Foods,28.07,163,197
+736,Carrot (Gajar),Geewin Exim,27.65,176,195
+737,Bitter Gourd (Karela),Mukund Exports,24.88,99,189
+738,Bottle Gourd (Lauki),Pisum Foods,24.5,117,167
+739,Pumpkin (Kaddu),Jay agro-exports,26.54,165,47
+740,Spinach (Palak),Yuvaraju Agro Impex,22.94,82,91
+741,Sweet Potato (Shakarkandi),Essar Exports,25.88,148,164
+742,Coriander Leaves (Dhaniya),Mukund Exports,20.05,104,123
+743,Amaranth Leaves (Chaulai),Yuvaraju Agro Impex,25.2,173,131
+744,Cabbage (Patta Gobi),Yuvaraju Agro Impex,21.95,77,35
+745,Mint Leaves (Pudina),Geewin Exim,24.5,28,39
+746,Green Beans (French Beans),Essar Exports,22.56,129,112
+747,Potato (Aloo),Essar Exports,24.19,113,26
+748,Tindora (Tinday),Essar Exports,22.37,69,175
+749,Sweet Potato (Shakarkandi),Pisum Foods,29.02,200,74
+750,Brinjal (Baingan),Essar Exports,27.11,180,170
+751,Amaranth Leaves (Chaulai),Pisum Foods,23.39,61,52
+752,Cauliflower (Gobi),Yuvaraju Agro Impex,26.84,116,84
+753,Sweet Potato (Shakarkandi),Essar Exports,21.68,193,35
+754,Okra (Bhindi),Essar Exports,29.8,179,136
+755,Carrot (Gajar),Mukund Exports,28.53,39,187
+756,Radish (Muli),Mukund Exports,28.61,32,158
+757,Tindora (Tinday),Pisum Foods,24.33,158,94
+758,Pumpkin (Kaddu),Jay agro-exports,26.1,127,65
+759,Bottle Gourd (Lauki),Essar Exports,20.72,194,79
+760,Kohlrabi (Gogri),Sai Vegetables Pvt Ltd,20.14,200,179
+761,Bottle Gourd (Lauki),Pisum Foods,28.53,84,119
+762,Cabbage (Patta Gobi),Jay agro-exports,28.35,108,71
+763,Brinjal (Baingan),Pisum Foods,28.3,77,114
+764,Amaranth Leaves (Chaulai),Mukund Exports,20.48,92,100
+765,Pumpkin (Kaddu),Yuvaraju Agro Impex,29.46,72,112
+766,Brinjal (Baingan),Jay agro-exports,24.08,158,64
+767,Sweet Potato (Shakarkandi),Pisum Foods,25.77,176,183
+768,Ridge Gourd (Turai),Jay agro-exports,27.64,114,38
+769,Potato (Aloo),Dhanlaxmi international,23.16,132,31
+770,Snake Gourd (Chura),Yuvaraju Agro Impex,26.25,140,33
+771,Spinach (Palak),Pisum Foods,25.9,84,152
+772,Onion (Pyaaz),Jay agro-exports,25.94,99,148
+773,Spinach (Palak),Mukund Exports,27.9,68,197
+774,Drumstick (Sahjan),Geewin Exim,25.86,152,76
+775,Ash Gourd (Petha),Sai Vegetables Pvt Ltd,23.73,36,197
+776,Ridge Gourd (Turai),Geewin Exim,27.94,159,55
+777,Radish (Muli),Essar Exports,27.04,26,88
+778,Curry Leaves (Kadi Patta),Essar Exports,25.57,76,96
+779,Ash Gourd (Petha),Dhanlaxmi international,22.39,85,89
+780,Snake Gourd (Chura),Dhanlaxmi international,29.16,144,137
+781,Tindora (Tinday),Essar Exports,22.46,169,157
+782,Cabbage (Patta Gobi),Jay agro-exports,26.69,32,184
+783,Curry Leaves (Kadi Patta),Sai Vegetables Pvt Ltd,25.78,154,130
+784,Potato (Aloo),Geewin Exim,25.35,57,159
+785,Coriander Leaves (Dhaniya),Jay agro-exports,24.85,144,42
+786,Kohlrabi (Gogri),Sai Vegetables Pvt Ltd,22.49,60,124
+787,Coriander Leaves (Dhaniya),Sai Vegetables Pvt Ltd,27.65,162,30
+788,Amaranth Leaves (Chaulai),Jay agro-exports,22.56,86,152
+789,Bitter Gourd (Karela),Jay agro-exports,23.94,158,46
+790,Onion (Pyaaz),Geewin Exim,26.53,112,57
+791,Ridge Gourd (Turai),Pisum Foods,25.88,49,32
+792,Cauliflower (Gobi),Sai Vegetables Pvt Ltd,24.79,172,171
+793,Green Beans (French Beans),Jay agro-exports,28.92,67,163
+794,Onion (Pyaaz),Geewin Exim,27.98,101,34
+795,Tomato (Tamatar),Essar Exports,27.91,128,142
+796,Snake Gourd (Chura),Mukund Exports,28.38,91,57
+797,Cauliflower (Gobi),Sai Vegetables Pvt Ltd,28.91,170,127
+798,Brinjal (Baingan),Jay agro-exports,27.35,84,119
+799,Tomato (Tamatar),Essar Exports,28.04,70,68
+800,Kohlrabi (Gogri),Mukund Exports,26.46,93,81
+801,Sweet Potato (Shakarkandi),Mukund Exports,29.46,66,43
+802,Tomato (Tamatar),Mukund Exports,26.9,31,96
+803,Potato (Aloo),Mukund Exports,23.5,70,73
+804,Onion (Pyaaz),Yuvaraju Agro Impex,20.37,126,138
+805,Potato (Aloo),Jay agro-exports,24.04,113,185
+806,Fenugreek Leaves (Methi),Geewin Exim,22.2,101,183
+807,Carrot (Gajar),Essar Exports,20.39,89,58
+808,Colocasia (Arbi),Sai Vegetables Pvt Ltd,22.83,42,102
+809,Sweet Potato (Shakarkandi),Dhanlaxmi international,29.51,186,72
+810,Onion (Pyaaz),Dhanlaxmi international,22.53,25,117
+811,Amaranth Leaves (Chaulai),Essar Exports,26.98,119,64
+812,Green Beans (French Beans),Jay agro-exports,27.16,100,32
+813,Mint Leaves (Pudina),Essar Exports,20.66,160,136
+814,Mint Leaves (Pudina),Yuvaraju Agro Impex,25.1,174,138
+815,Peas (Matar),Geewin Exim,24.27,65,118
+816,Okra (Bhindi),Sai Vegetables Pvt Ltd,25.66,199,165
+817,Radish (Muli),Geewin Exim,20.49,103,137
+818,Amaranth Leaves (Chaulai),Yuvaraju Agro Impex,21.49,93,87
+819,Brinjal (Baingan),Jay agro-exports,28.73,124,72
+820,Fenugreek Leaves (Methi),Jay agro-exports,25.19,174,145
+821,Cabbage (Patta Gobi),Yuvaraju Agro Impex,20.84,59,104
+822,Colocasia (Arbi),Essar Exports,23.5,170,172
+823,Snake Gourd (Chura),Yuvaraju Agro Impex,26.22,63,102
+824,Ash Gourd (Petha),Mukund Exports,27.53,158,127
+825,Okra (Bhindi),Yuvaraju Agro Impex,26.04,179,174
+826,Curry Leaves (Kadi Patta),Jay agro-exports,28.32,85,140
+827,Tindora (Tinday),Dhanlaxmi international,26.05,140,120
+828,Brinjal (Baingan),Yuvaraju Agro Impex,28.03,124,101
+829,Tindora (Tinday),Jay agro-exports,27.81,142,161
+830,Sweet Potato (Shakarkandi),Mukund Exports,21.89,104,128
+831,Tomato (Tamatar),Dhanlaxmi international,27.72,69,107
+832,Okra (Bhindi),Jay agro-exports,29.01,166,146
+833,Okra (Bhindi),Yuvaraju Agro Impex,24.96,40,39
+834,Colocasia (Arbi),Essar Exports,29.79,156,95
+835,Snake Gourd (Chura),Mukund Exports,22.86,128,27
+836,Drumstick (Sahjan),Mukund Exports,20.07,193,35
+837,Tindora (Tinday),Essar Exports,25.37,181,152
+838,Sweet Potato (Shakarkandi),Sai Vegetables Pvt Ltd,27.99,35,103
+839,Brinjal (Baingan),Jay agro-exports,23.45,46,83
+840,Bitter Gourd (Karela),Geewin Exim,29.82,79,50
+841,Spinach (Palak),Geewin Exim,29.12,84,66
+842,Amaranth Leaves (Chaulai),Geewin Exim,28.46,28,151
+843,Mint Leaves (Pudina),Sai Vegetables Pvt Ltd,27.26,104,147
+844,Amaranth Leaves (Chaulai),Essar Exports,23.92,71,77
+845,Radish (Muli),Essar Exports,25.56,66,162
+846,Peas (Matar),Geewin Exim,21.09,36,84
+847,Bitter Gourd (Karela),Yuvaraju Agro Impex,26.28,143,70
+848,Potato (Aloo),Yuvaraju Agro Impex,23.43,72,62
+849,Pumpkin (Kaddu),Geewin Exim,24.22,92,190
+850,Sweet Potato (Shakarkandi),Yuvaraju Agro Impex,22.68,132,95
+851,Ridge Gourd (Turai),Pisum Foods,22.34,107,136
+852,Cabbage (Patta Gobi),Geewin Exim,28.46,121,152
+853,Fenugreek Leaves (Methi),Dhanlaxmi international,24.85,151,147
+854,Tomato (Tamatar),Jay agro-exports,26.04,80,86
+855,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,28.71,197,150
+856,Bitter Gourd (Karela),Essar Exports,28.45,186,47
+857,Peas (Matar),Yuvaraju Agro Impex,21.03,89,54
+858,Cabbage (Patta Gobi),Mukund Exports,20.43,103,188
+859,Pumpkin (Kaddu),Sai Vegetables Pvt Ltd,28.69,79,66
+860,Amaranth Leaves (Chaulai),Yuvaraju Agro Impex,25.99,125,67
+861,Spinach (Palak),Yuvaraju Agro Impex,22.71,77,147
+862,Tindora (Tinday),Yuvaraju Agro Impex,23.15,118,35
+863,Amaranth Leaves (Chaulai),Jay agro-exports,22.43,85,35
+864,Drumstick (Sahjan),Yuvaraju Agro Impex,21.27,175,184
+865,Peas (Matar),Geewin Exim,21.48,156,128
+866,Curry Leaves (Kadi Patta),Dhanlaxmi international,23.7,58,50
+867,Bottle Gourd (Lauki),Dhanlaxmi international,25.74,122,113
+868,Potato (Aloo),Essar Exports,24.07,26,161
+869,Colocasia (Arbi),Pisum Foods,28.99,44,150
+870,Peas (Matar),Mukund Exports,20.9,52,149
+871,Ridge Gourd (Turai),Dhanlaxmi international,21.4,97,80
+872,Amaranth Leaves (Chaulai),Pisum Foods,24.54,30,97
+873,Sweet Potato (Shakarkandi),Pisum Foods,21.41,105,51
+874,Spinach (Palak),Pisum Foods,24.47,55,67
+875,Tindora (Tinday),Geewin Exim,22.95,29,103
+876,Green Beans (French Beans),Mukund Exports,24.52,199,99
+877,Peas (Matar),Mukund Exports,27.72,102,70
+878,Tindora (Tinday),Mukund Exports,25.16,98,176
+879,Brinjal (Baingan),Yuvaraju Agro Impex,20.11,80,129
+880,Tindora (Tinday),Pisum Foods,28.69,162,29
+881,Colocasia (Arbi),Pisum Foods,20.21,179,116
+882,Mint Leaves (Pudina),Yuvaraju Agro Impex,25.45,186,43
+883,Green Beans (French Beans),Jay agro-exports,22.58,133,99
+884,Colocasia (Arbi),Dhanlaxmi international,25.0,50,166
+885,Peas (Matar),Jay agro-exports,24.19,127,104
+886,Spinach (Palak),Mukund Exports,21.53,31,144
+887,Ridge Gourd (Turai),Mukund Exports,22.6,161,190
+888,Potato (Aloo),Mukund Exports,23.35,107,101
+889,Cabbage (Patta Gobi),Yuvaraju Agro Impex,25.18,83,188
+890,Kohlrabi (Gogri),Dhanlaxmi international,24.47,40,137
+891,Cauliflower (Gobi),Geewin Exim,24.24,149,177
+892,Amaranth Leaves (Chaulai),Mukund Exports,20.14,178,85
+893,Spinach (Palak),Mukund Exports,25.96,164,198
+894,Spinach (Palak),Sai Vegetables Pvt Ltd,26.13,179,140
+895,Carrot (Gajar),Jay agro-exports,24.09,76,112
+896,Carrot (Gajar),Dhanlaxmi international,26.31,91,126
+897,Ash Gourd (Petha),Dhanlaxmi international,27.1,66,161
+898,Colocasia (Arbi),Yuvaraju Agro Impex,25.64,196,59
+899,Ash Gourd (Petha),Dhanlaxmi international,26.46,112,134
+900,Pumpkin (Kaddu),Dhanlaxmi international,23.04,191,174
+901,Mint Leaves (Pudina),Mukund Exports,28.9,52,141
+902,Carrot (Gajar),Jay agro-exports,26.8,67,165
+903,Bitter Gourd (Karela),Essar Exports,25.87,93,199
+904,Curry Leaves (Kadi Patta),Pisum Foods,23.22,56,162
+905,Colocasia (Arbi),Jay agro-exports,20.68,76,167
+906,Amaranth Leaves (Chaulai),Geewin Exim,27.54,25,44
+907,Green Beans (French Beans),Geewin Exim,23.98,50,139
+908,Green Beans (French Beans),Dhanlaxmi international,25.66,35,37
+909,Okra (Bhindi),Yuvaraju Agro Impex,26.23,160,177
+910,Peas (Matar),Mukund Exports,28.45,48,157
+911,Curry Leaves (Kadi Patta),Geewin Exim,25.65,187,194
+912,Carrot (Gajar),Yuvaraju Agro Impex,25.07,135,168
+913,Mint Leaves (Pudina),Sai Vegetables Pvt Ltd,26.36,181,116
+914,Bitter Gourd (Karela),Jay agro-exports,22.49,25,52
+915,Potato (Aloo),Sai Vegetables Pvt Ltd,22.05,126,181
+916,Brinjal (Baingan),Pisum Foods,22.51,121,28
+917,Drumstick (Sahjan),Pisum Foods,25.24,102,67
+918,Peas (Matar),Geewin Exim,24.17,193,134
+919,Potato (Aloo),Dhanlaxmi international,27.57,118,146
+920,Ash Gourd (Petha),Essar Exports,24.03,42,55
+921,Fenugreek Leaves (Methi),Mukund Exports,21.75,60,106
+922,Tindora (Tinday),Geewin Exim,27.72,34,164
+923,Potato (Aloo),Essar Exports,25.06,66,130
+924,Peas (Matar),Pisum Foods,22.68,119,70
+925,Curry Leaves (Kadi Patta),Dhanlaxmi international,26.8,173,165
+926,Potato (Aloo),Mukund Exports,25.08,73,129
+927,Fenugreek Leaves (Methi),Essar Exports,29.72,51,133
+928,Cauliflower (Gobi),Essar Exports,28.03,138,72
+929,Potato (Aloo),Geewin Exim,20.98,154,26
+930,Green Beans (French Beans),Jay agro-exports,24.62,110,156
+931,Colocasia (Arbi),Yuvaraju Agro Impex,25.03,134,78
+932,Tomato (Tamatar),Mukund Exports,22.84,133,162
+933,Okra (Bhindi),Pisum Foods,23.17,132,185
+934,Bottle Gourd (Lauki),Pisum Foods,24.7,78,180
+935,Radish (Muli),Essar Exports,26.81,132,131
+936,Radish (Muli),Jay agro-exports,24.06,42,162
+937,Spinach (Palak),Sai Vegetables Pvt Ltd,24.31,27,78
+938,Kohlrabi (Gogri),Pisum Foods,25.17,156,36
+939,Fenugreek Leaves (Methi),Jay agro-exports,25.86,107,151
+940,Ash Gourd (Petha),Geewin Exim,28.07,102,135
+941,Radish (Muli),Essar Exports,29.1,68,71
+942,Cabbage (Patta Gobi),Sai Vegetables Pvt Ltd,24.77,41,200
+943,Bottle Gourd (Lauki),Dhanlaxmi international,23.53,144,41
+944,Onion (Pyaaz),Sai Vegetables Pvt Ltd,26.5,114,125
+945,Drumstick (Sahjan),Geewin Exim,25.53,75,107
+946,Fenugreek Leaves (Methi),Yuvaraju Agro Impex,28.01,94,53
+947,Sweet Potato (Shakarkandi),Essar Exports,24.81,68,47
+948,Green Beans (French Beans),Essar Exports,28.85,155,112
+949,Amaranth Leaves (Chaulai),Jay agro-exports,20.59,82,59
+950,Ridge Gourd (Turai),Dhanlaxmi international,21.99,37,190
+951,Coriander Leaves (Dhaniya),Jay agro-exports,22.72,101,80
+952,Spinach (Palak),Essar Exports,27.68,140,195
+953,Tomato (Tamatar),Essar Exports,26.91,39,84
+954,Snake Gourd (Chura),Essar Exports,27.08,182,76
+955,Potato (Aloo),Mukund Exports,22.7,67,75
+956,Coriander Leaves (Dhaniya),Essar Exports,30.0,77,100
+957,Potato (Aloo),Yuvaraju Agro Impex,26.63,175,165
+958,Fenugreek Leaves (Methi),Pisum Foods,23.71,72,186
+959,Mint Leaves (Pudina),Geewin Exim,26.19,159,71
+960,Carrot (Gajar),Essar Exports,22.15,168,177
+961,Mint Leaves (Pudina),Dhanlaxmi international,25.93,86,151
+962,Colocasia (Arbi),Geewin Exim,25.3,172,147
+963,Mint Leaves (Pudina),Pisum Foods,24.54,171,181
+964,Spinach (Palak),Yuvaraju Agro Impex,29.38,120,151
+965,Onion (Pyaaz),Sai Vegetables Pvt Ltd,24.53,123,181
+966,Colocasia (Arbi),Yuvaraju Agro Impex,22.55,157,198
+967,Okra (Bhindi),Dhanlaxmi international,27.04,140,110
+968,Mint Leaves (Pudina),Sai Vegetables Pvt Ltd,21.35,168,98
+969,Drumstick (Sahjan),Yuvaraju Agro Impex,23.24,103,171
+970,Ash Gourd (Petha),Dhanlaxmi international,22.67,84,155
+971,Amaranth Leaves (Chaulai),Mukund Exports,25.51,61,49
+972,Carrot (Gajar),Sai Vegetables Pvt Ltd,26.43,67,129
+973,Drumstick (Sahjan),Dhanlaxmi international,24.45,166,52
+974,Tindora (Tinday),Pisum Foods,28.48,121,81
+975,Tindora (Tinday),Dhanlaxmi international,28.07,97,103
+976,Coriander Leaves (Dhaniya),Geewin Exim,29.53,26,150
+977,Drumstick (Sahjan),Mukund Exports,21.71,54,199
+978,Tomato (Tamatar),Mukund Exports,23.49,189,166
+979,Cauliflower (Gobi),Essar Exports,21.78,52,152
+980,Cauliflower (Gobi),Pisum Foods,21.3,182,65
+981,Onion (Pyaaz),Mukund Exports,20.45,121,145
+982,Coriander Leaves (Dhaniya),Pisum Foods,23.93,183,183
+983,Cabbage (Patta Gobi),Dhanlaxmi international,25.93,179,150
+984,Tomato (Tamatar),Yuvaraju Agro Impex,24.64,131,41
+985,Ridge Gourd (Turai),Mukund Exports,20.26,134,68
+986,Colocasia (Arbi),Sai Vegetables Pvt Ltd,20.51,133,91
+987,Snake Gourd (Chura),Jay agro-exports,23.37,28,78
+988,Brinjal (Baingan),Jay agro-exports,23.55,129,94
+989,Coriander Leaves (Dhaniya),Essar Exports,27.45,168,104
+990,Bottle Gourd (Lauki),Pisum Foods,27.42,129,102
+991,Drumstick (Sahjan),Geewin Exim,20.7,65,80
+992,Ash Gourd (Petha),Jay agro-exports,20.35,104,79
+993,Okra (Bhindi),Mukund Exports,22.07,147,157
+994,Potato (Aloo),Dhanlaxmi international,21.76,141,155
+995,Peas (Matar),Essar Exports,21.69,189,125
+996,Bitter Gourd (Karela),Yuvaraju Agro Impex,29.85,53,188
+997,Bitter Gourd (Karela),Pisum Foods,23.26,45,140
+998,Peas (Matar),Mukund Exports,26.9,190,146
+999,Green Beans (French Beans),Pisum Foods,27.33,99,105
+1000,Kohlrabi (Gogri),Geewin Exim,24.26,25,43
